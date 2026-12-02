@@ -162,8 +162,8 @@ strong { color: var(--ink); }
 .card h3 { color: var(--ink); font-size: 20px; margin-bottom: .5em; }
 .card p, .card li { color: var(--muted); font-size: 15px; line-height: 1.55; }
 .card p:last-child { margin-bottom: 0; }
-.card p > a:only-child { font-weight: 600; text-decoration: none; color: var(--accent); }
-.card p > a:only-child::after { content: ' \2192'; }
+.card p.card-link > a { font-weight: 600; text-decoration: none; color: var(--accent); }
+.card p.card-link > a::after { content: ' \2192'; }
 .card .btn { margin-top: 6px; }
 
 /* What it is / Why it matters / What you get: plain columns on cream */

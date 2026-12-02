@@ -497,6 +497,8 @@ export default function rehypeTerrayn() {
         inner.forEach((n) => visit(n, 'element', (e) => {
           if (e.tagName === 'div' && (e.properties.className || []).includes('card') && !(e.properties.className || []).includes('no-ico')) {
             const hd = e.children.find((k) => isEl(k, 'h3'));
+            // Paragraphs that are only a link become the card's bold arrow CTA.
+            e.children.forEach((k) => { if (isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'a')) cls(k, 'card-link'); });
             // A single image right under the card title is the partner logo; it replaces the icon.
             const logo = e.children.find((k) => (isEl(k, 'div') && (k.properties.className || []).includes('logos') && k.children.filter((c) => isEl(c, 'img')).length === 1) || (isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'img')));
             if (logo) {
