@@ -405,3 +405,4 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
 .kind-quotes .container > p { max-width: 64ch; }
 .kind-results.tone-dark .result-card { border-color: var(--line); }
 .quotes blockquote p:last-child { font-weight: 700; }
+.tone-cream strong { color: var(--cream-ink); }

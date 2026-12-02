@@ -43,9 +43,7 @@ Pick a slot on Kevin's calendar and we will review your market, your search visi
 
 ## Come see us
 
-**Terrayn, Co.**
-334 Budfield Street, Suite 134
-Johnstown, PA 15904
+**Terrayn, Co -** 334 Budfield Street, Suite 134, Johnstown, PA 15904
 
 ## Partnerships
 
