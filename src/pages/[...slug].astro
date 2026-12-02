@@ -1,0 +1,62 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { laneFor, isPost, CTA_LINES } from '../lib/lanes.mjs';
+import { SITE_URL } from '../config/site';
+import posts from '../data/posts.json';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('pages');
+  const seen = new Set<string>();
+  return entries.map((entry) => {
+    const s = entry.data.slug;
+    if (seen.has(s)) throw new Error(`Duplicate slug ${s} (${entry.id})`);
+    seen.add(s);
+    return { params: { slug: s === '/' ? undefined : s.replace(/^\/|\/$/g, '') }, props: { entry } };
+  });
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content, remarkPluginFrontmatter: rf } = await render(entry);
+const lane = laneFor(d.slug, d.schema);
+const post = isPost(d.slug, d.schema);
+const meta = (posts as Record<string, any>)[d.slug] || {};
+const published = d.published ? d.published.toISOString().slice(0, 10) : meta.published;
+const updated = d.updated ? d.updated.toISOString().slice(0, 10) : meta.updated;
+const image = d.hero_image || meta.image;
+
+let endCta: { heading: string; line?: string; label?: string } = { heading: CTA_LINES.end[lane] };
+if (post) endCta = { heading: CTA_LINES.blogEnd[lane] };
+if (d.slug === '/') endCta = { heading: "Ready To Grow? Let's Find Out.", line: "Get a free growth plan: where you stand, what's holding you back, and what we'd do first. No obligation." };
+if (d.slug === '/case-studies/bloom/') endCta = { heading: "Want results like these? Let's look at your market." };
+if (d.slug === '/lsa-ads/') endCta = { heading: "Paying for leads you can't trace?", line: "We'll audit your Local Service Ads and tell you what to change.", label: 'Book an LSA Review' };
+if (d.slug === '/strategy-session/') endCta = { heading: 'Pick a time with Kevin Haller.', line: "We review your market, your search visibility, and your revenue levers, then tell you what we'd do first." };
+
+if (rf.endsWithCta) endCta = null as any;
+
+// Breadcrumbs for nested pages.
+const parts = d.slug.split('/').filter(Boolean);
+const crumbs = parts.length > 1
+  ? [{ name: 'Home', url: SITE_URL + '/' }, ...parts.map((p, i) => ({ name: i === parts.length - 1 ? d.meta_title.replace(/\s*\|\s*Terrayn$/, '') : p.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), url: SITE_URL + '/' + parts.slice(0, i + 1).join('/') + '/' }))]
+  : [];
+---
+<Base
+  title={d.meta_title}
+  description={d.meta_description}
+  canonical={d.canonical}
+  schema={d.schema}
+  faqs={rf.faqs}
+  faqJsonLd={d.faq_json_ld}
+  image={image}
+  published={published}
+  updated={updated}
+  noindex={d.noindex}
+  endCta={endCta}
+  current={d.slug}
+  breadcrumbs={crumbs}
+>
+  <Content />
+  {d.slug === '/blog/' && <PostList />}
+</Base>

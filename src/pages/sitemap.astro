@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { isPost } from '../lib/lanes.mjs';
+const all = (await getCollection('pages')).filter((e) => !e.data.noindex);
+const name = (e: any) => e.data.meta_title.replace(/\s*\|\s*Terrayn$/, '');
+const groups = [
+  { title: 'Company', items: all.filter((e) => !isPost(e.data.slug, e.data.schema) && !/^\/(services|industries|case-studies)\//.test(e.data.slug)) },
+  { title: 'Services', items: all.filter((e) => e.data.slug.startsWith('/services/')) },
+  { title: 'Industries', items: all.filter((e) => e.data.slug.startsWith('/industries/')) },
+  { title: 'Case studies', items: all.filter((e) => e.data.slug.startsWith('/case-studies/')) },
+  { title: 'Blog', items: all.filter((e) => isPost(e.data.slug, e.data.schema)) },
+].map((g) => ({ ...g, items: g.items.sort((a, b) => a.data.slug.localeCompare(b.data.slug)) }));
+---
+<Base title="Site Map | Terrayn" description="Every page on terrayn.com: services, industries, case studies, blog posts, and company pages." canonical="https://www.terrayn.com/sitemap/">
+  <header class="hero"><div class="container hero-grid"><div class="hero-text"><h1>Site map</h1><p>Every page on terrayn.com, grouped by section.</p></div></div></header>
+  {groups.map((g, i) => (
+    <section class={`band ${i % 2 ? 'band-b' : 'band-a'}`}>
+      <div class="container">
+        <h2>{g.title}</h2>
+        <ul>{g.items.map((e) => <li><a href={e.data.slug}>{name(e)}</a></li>)}</ul>
+      </div>
+    </section>
+  ))}
+</Base>

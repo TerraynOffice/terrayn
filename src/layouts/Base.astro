@@ -1,0 +1,156 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import {
+  CALENDAR_URL, CTA_LABEL, SITE_URL, SITE_NAME, LEGAL_NAME, CONTACT, SOCIALS, ORG_DESCRIPTION, LOGO_DARK, GTM_ID,
+} from '../config/site';
+
+interface Faq { q: string; a: string }
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  schema?: string;
+  faqs?: Faq[];
+  faqJsonLd?: boolean;
+  image?: string;
+  published?: string;
+  updated?: string;
+  noindex?: boolean;
+  endCta?: { heading: string; line?: string; label?: string } | null;
+  current?: string;
+  breadcrumbs?: { name: string; url: string }[];
+}
+const {
+  title, description, canonical, schema = 'WebPage', faqs = [], faqJsonLd = false, image, published, updated,
+  noindex = false, endCta = { heading: "Ready to grow? Let's find out." }, current = '', breadcrumbs = [],
+} = Astro.props;
+
+const isHome = canonical === SITE_URL + '/';
+const ogImage = new URL(image || '/assets/brand/og-default.png', SITE_URL).href;
+const orgId = SITE_URL + '/#organization';
+
+const graph: Record<string, unknown>[] = [
+  {
+    '@type': ['Organization', 'ProfessionalService'],
+    '@id': orgId,
+    name: SITE_NAME,
+    legalName: LEGAL_NAME,
+    url: SITE_URL + '/',
+    logo: SITE_URL + LOGO_DARK,
+    image: SITE_URL + LOGO_DARK,
+    description: ORG_DESCRIPTION,
+    email: CONTACT.email,
+    telephone: CONTACT.phoneE164,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: CONTACT.street,
+      addressLocality: CONTACT.city,
+      addressRegion: CONTACT.region,
+      postalCode: CONTACT.postalCode,
+      addressCountry: CONTACT.country,
+    },
+    contactPoint: { '@type': 'ContactPoint', telephone: CONTACT.phoneE164, email: CONTACT.email, contactType: 'sales' },
+    sameAs: SOCIALS.map((s) => s.url),
+  },
+  { '@type': 'WebSite', '@id': SITE_URL + '/#website', url: SITE_URL + '/', name: SITE_NAME, publisher: { '@id': orgId } },
+];
+
+const pageNode: Record<string, unknown> = {
+  '@id': canonical + '#page',
+  url: canonical,
+  name: title,
+  description,
+  isPartOf: { '@id': SITE_URL + '/#website' },
+};
+if (schema === 'Article') {
+  Object.assign(pageNode, {
+    '@type': 'Article',
+    headline: title,
+    author: { '@id': orgId },
+    publisher: { '@id': orgId },
+    mainEntityOfPage: canonical,
+    image: ogImage,
+    ...(published ? { datePublished: published } : {}),
+    ...(updated || published ? { dateModified: updated || published } : {}),
+  });
+} else if (schema === 'Service') {
+  Object.assign(pageNode, { '@type': 'WebPage' });
+  graph.push({
+    '@type': 'Service',
+    '@id': canonical + '#service',
+    name: title.replace(/\s*\|\s*Terrayn$/, ''),
+    description,
+    provider: { '@id': orgId },
+    areaServed: { '@type': 'Country', name: 'United States' },
+    url: canonical,
+  });
+} else {
+  Object.assign(pageNode, { '@type': schema === 'FAQPage' ? 'WebPage' : schema });
+}
+graph.push(pageNode);
+if (faqJsonLd && faqs.length) {
+  graph.push({
+    '@type': 'FAQPage',
+    '@id': canonical + '#faq',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+if (breadcrumbs.length) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: b.url })),
+  });
+}
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:type" content={schema === 'Article' ? 'article' : 'website'} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@terrayndigital1" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" />
+    <link rel="icon" href="/assets/brand/favicon-256.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <script type="application/ld+json" set:html={jsonLd} />
+    {GTM_ID && (
+      <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`} />
+    )}
+  </head>
+  <body>
+    <Header isHome={isHome} current={current} />
+    <main id="main">
+      <slot />
+    </main>
+    {endCta && (
+      <section class="end-cta" aria-labelledby="end-cta-title">
+        <div class="container">
+          <h2 id="end-cta-title">{endCta.heading}</h2>
+          {endCta.line && <p>{endCta.line}</p>}
+          <p class="cta-actions"><a class="btn btn-primary" href={CALENDAR_URL} rel="noopener">{endCta.label || CTA_LABEL}</a></p>
+        </div>
+      </section>
+    )}
+    <Footer />
+  </body>
+</html>

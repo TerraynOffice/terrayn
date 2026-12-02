@@ -1,0 +1,98 @@
+---
+slug: /faq/
+legacy_urls:
+  - /faq/
+redirects_from:
+  - /faq-2/
+meta_title: "FAQ: Working With Terrayn | Services & Pricing"
+meta_description: Answers on HyperLocal SEO, websites, reviews, SMS, paid ads, pricing, and what happens on a strategy session. For local and cannabis businesses.
+canonical: https://www.terrayn.com/faq/
+schema: FAQPage
+faq_json_ld: true
+primary_keyword: terrayn faq
+internal_links:
+  - path: /services/
+    anchor: Services
+  - path: /services/hyperlocal/
+    anchor: HyperLocal
+  - path: /strategy-session/
+    anchor: Strategy session
+  - path: /contact/
+    anchor: Contact
+cta_block:
+  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_label: Book a Strategy Session
+  embed_on: /strategy-session/
+---
+
+# Frequently Asked Questions
+
+Straight answers to the questions we hear before someone books a call. Can't find yours? [Contact](/contact/) us or book a [Strategy session](/strategy-session/).
+
+## Working with Terrayn FAQ
+
+### Who do you work with?
+
+Two kinds of businesses. Local and growth-stage businesses whose customers search nearby, like waste removal, radon mitigation, concrete and contractors, and other home-service companies. And cannabis and regulated brands, where we built our playbook because ad platforms restrict them.
+
+### What is a strategy session?
+
+A free call with Kevin Haller. We review your market, your search visibility, and your revenue levers, then tell you what we would do first. You decide whether to go further.
+
+### What does it cost to work with Terrayn?
+
+It depends on the services and the number of locations. [TODO: Kevin confirm: the live pricing page lists Lite $500, Pro $1,500, and Elite $3,500 per location per month; publish only if current] We give you a clear number after the strategy session.
+
+### Who owns the website you build?
+
+[TODO: Kevin confirm: ownership and hosting terms for the static, agentically built sites]
+
+### What services do you offer?
+
+Eight: HyperLocal, Organic SEO, Website Design & Development, Content Marketing, eCommerce & Menu Optimization, Reputation Management, SMS & Loyalty Programs, and Paid Advertising. See all of them on our [Services](/services/) page.
+
+## HyperLocal and local search FAQ
+
+### What is HyperLocal SEO?
+
+A strategy focused on optimizing your online presence for highly specific geographic areas, connecting you with customers searching "near me." Learn more about [HyperLocal](/services/hyperlocal/).
+
+### How is HyperLocal different from traditional local SEO?
+
+Local SEO focuses on your greater market region, while HyperLocal SEO focuses on specific areas within your local market.
+
+### How long does SEO take to work?
+
+It's hard to put a timeframe on SEO results. We've seen results in as little as 14 days in some markets. Earning rankings can take longer than buying them, but the results last longer.
+
+## Websites FAQ
+
+### Can you integrate my existing booking tool, menu, or store?
+
+Yes. We can use your existing POS, booking, or eCommerce solution, built directly into your new website.
+
+### How long does a website take to build?
+
+[TODO: Kevin confirm: build time for the agentically built sites; the live page says less than one week]
+
+## Reviews and reputation FAQ
+
+### Can you remove negative reviews?
+
+We can't remove legitimate reviews. We respond well, flag reviews that break platform policy, and outweigh them with volume from happy customers.
+
+### Which review platforms do you monitor?
+
+Your Google Business Profile, Yelp, and Facebook reviews, along with any other platform where you collect reviews or ratings.
+
+## SMS and loyalty FAQ
+
+### Is SMS marketing compliant?
+
+Yes, as long as customers have opted in to messages from your business, through a form or another sign-up method.
+
+## Paid advertising FAQ
+
+### Which ad channels do you run?
+
+We run campaigns on all major channels, including Google, Meta, and others. For businesses in restricted categories, we only use channels that allow your type of business.

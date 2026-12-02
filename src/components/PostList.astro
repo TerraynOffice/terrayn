@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import { isPost, postLane, postMeta } from '../lib/lanes.mjs';
+
+const entries = (await getCollection('pages')).filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex);
+const items = entries
+  .map((e) => {
+    const m = postMeta(e.data.slug);
+    const date = (e.data.updated || e.data.published)?.toISOString?.().slice(0, 10) || m.updated || m.published || '';
+    return {
+      slug: e.data.slug,
+      title: e.data.meta_title.replace(/\s*\|\s*Terrayn$/, ''),
+      excerpt: e.data.meta_description,
+      date,
+      image: e.data.hero_image || m.image,
+      alt: e.data.hero_alt || m.alt || '',
+      lane: postLane(e.data.slug),
+    };
+  })
+  .sort((a, b) => (a.date < b.date ? 1 : -1));
+// The Local tab stays hidden until the first Local post is published (content brief §4.1.5).
+const hasLocal = items.some((i) => i.lane === 'local');
+const fmt = (s: string) => (s ? new Date(s + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }) : '');
+---
+<section class="band band-b" aria-labelledby="all-posts">
+  <div class="container">
+    <h2 id="all-posts">All posts</h2>
+    <div class="tabs" role="group" aria-label="Filter posts">
+      <button class="tab" type="button" data-lane="all" aria-pressed="true">All</button>
+      {hasLocal && <button class="tab" type="button" data-lane="local" aria-pressed="false">Local & Growth-Stage</button>}
+      <button class="tab" type="button" data-lane="cannabis" aria-pressed="false">Cannabis & Regulated</button>
+    </div>
+    <ul class="post-list">
+      {items.map((p) => (
+        <li class="post-card" data-lane={p.lane}>
+          {p.image && <img src={p.image} alt={p.alt} loading="lazy" decoding="async" width="640" height="360" />}
+          <div class="pc-body">
+            {p.date && <time datetime={p.date}>{fmt(p.date)}</time>}
+            <h3><a href={p.slug}>{p.title}</a></h3>
+            <p>{p.excerpt}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+<script>
+  {
+    const tabs = document.querySelectorAll<HTMLButtonElement>('.tab[data-lane]');
+    const cards = document.querySelectorAll<HTMLElement>('.post-card');
+    tabs.forEach((t) => t.addEventListener('click', () => {
+      tabs.forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
+      const lane = t.dataset.lane;
+      cards.forEach((c) => { c.hidden = !(lane === 'all' || c.dataset.lane === lane || (lane === 'local' && c.dataset.lane === 'general')); });
+    }));
+  }
+</script>

@@ -1,0 +1,43 @@
+---
+import { NAV, CALENDAR_URL, HEADER_CTA_LABEL, LOGO } from '../config/site';
+interface Props { isHome?: boolean; current?: string }
+const { isHome = false, current = '' } = Astro.props;
+const logoAlt = isHome ? 'Terrayn Dispensary Marketing logo' : 'Terrayn';
+---
+<header class="site-header">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="container header-row">
+    <a class="brand" href="/" aria-label="Terrayn home"><img src={LOGO} alt={logoAlt} width="132" height="35" /></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        {NAV.map((item) => (
+          <li>
+            <a class="top" href={item.href} aria-current={current === item.href ? 'page' : undefined}>
+              {item.label}{item.children && <span class="chev" aria-hidden="true"></span>}
+            </a>
+            {item.children && (
+              <ul class="sub">
+                {item.children.map((c) => <li><a href={c.href} aria-current={current === c.href ? 'page' : undefined}>{c.label}</a></li>)}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ul>
+      <a class="btn btn-primary header-cta" href={CALENDAR_URL} rel="noopener">{HEADER_CTA_LABEL}</a>
+    </nav>
+  </div>
+</header>
+<script>
+  {
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('site-nav');
+    if (btn && nav) {
+      btn.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+        btn.textContent = open ? 'Close' : 'Menu';
+      });
+    }
+  }
+</script>
