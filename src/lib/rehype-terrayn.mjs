@@ -74,7 +74,7 @@ function buttonRow(p) {
   const row = h('p', { className: ['cta-actions'] }, []);
   links.forEach((a, i) => {
     const href = a.properties.href;
-    const variant = isCalendar(href) || (i === 0 && links.length > 1 && !links.some((l) => isCalendar(l.properties.href)))
+    const variant = isCalendar(href) || (/^mailto:/.test(href || '') && links.length === 1) || (i === 0 && links.length > 1 && !links.some((l) => isCalendar(l.properties.href)))
       ? 'primary'
       : isCalendar(href) ? 'primary' : 'secondary';
     cls(a, 'btn', `btn-${variant}`);
@@ -145,10 +145,10 @@ function groupQuotes(nodes) {
 function decorate(nodes) {
   return groupQuotes(nodes.filter((n) => !isWs(n))).map((n) => {
     if (isEl(n, 'p') && imagesOnly(n)) return h('div', { className: ['logos'] }, n.children.filter((k) => isEl(k, 'img')));
-    if (isEl(n, 'p') && linksOnly(n) && n.children.some((k) => isEl(k, 'a') && (isCalendar(k.properties.href) || /\/$/.test(k.properties.href || '')))) {
+    if (isEl(n, 'p') && linksOnly(n) && n.children.some((k) => isEl(k, 'a') && (isCalendar(k.properties.href) || (/^mailto:/.test(k.properties.href || '') && !toString(k).includes('@')) || /\/$/.test(k.properties.href || '')))) {
       const links = n.children.filter((k) => isEl(k, 'a'));
       // A lone internal link stays a link; button rows need a calendar link or 2+ links.
-      if (links.length === 1 && !isCalendar(links[0].properties.href)) return n;
+      if (links.length === 1 && !isCalendar(links[0].properties.href) && !(/^mailto:/.test(links[0].properties.href || '') && !toString(links[0]).includes('@'))) return n;
       return buttonRow(n);
     }
     if (isEl(n, 'p') && /^\s*\[IMAGE TODO/.test(toString(n))) return cls(n, 'image-todo');
@@ -378,7 +378,7 @@ export default function rehypeTerrayn() {
         let body = decorate(s.body);
         const h3s = h3sOf(body);
         const isLast = idx === sections.length - 1;
-        const endsWithCta = isLast && !s.faq && hasCalendar(s.body.slice(-2));
+        const endsWithCta = isLast && !s.faq && (hasCalendar(s.body.slice(-2)) || body.length > 1 && isEl(body[body.length - 1], 'p') && (body[body.length - 1].properties.className || []).includes('cta-actions'));
         if (endsWithCta) {
           fm.endsWithCta = true;
           out.push(h('section', { className: ['band', 'end-cta', 'band-end'], 'aria-labelledby': s.h2.properties.id }, [

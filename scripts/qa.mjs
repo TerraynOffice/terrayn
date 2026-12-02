@@ -83,7 +83,9 @@ for (const f of html) {
   const desc = decode(s.match(/<meta name="description" content="([^"]*)"/)?.[1] || '');
   if (!desc) err(u, 'missing meta description'); else if (desc.length > 155) err(u, `description ${desc.length} chars`);
   const cal = s.split(`href="${CAL}"`).length - 1;
-  if (cal < 2) err(u, `${cal} calendar CTA links (need 2+)`);
+  // /careers/ buttons email Kevin instead (Dec 2 2026); the header CTA still books a call.
+  const calMin = u === '/careers/' ? 1 : 2;
+  if (cal < calMin) err(u, `${cal} calendar CTA links (need ${calMin}+)`);
   if (!/<link rel="canonical" href="https:\/\/www\.terrayn\.com/.test(s)) err(u, 'missing canonical');
   // Internal links
   for (const m of s.matchAll(/href="(\/[^"#?]*)(?:[#?][^"]*)?"/g)) {

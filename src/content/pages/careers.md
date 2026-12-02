@@ -47,6 +47,6 @@ We have employees across the US, just like our clients.
 
 ## Open roles
 
-We don't have any open roles right now. If you'd like to be considered when that changes, send a note and your work to [office@terrayn.com](mailto:office@terrayn.com). Learn more about [who we are](/who-we-are/).
+We don't have any open roles right now. If you'd like to be considered when that changes, send a note and your work to [kevin.haller@terrayn.com](mailto:kevin.haller@terrayn.com). Learn more about [who we are](/who-we-are/).
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Interested in Joining the Team](mailto:kevin.haller@terrayn.com?subject=Interested%20in%20Joining%20the%20Team)
