@@ -2,7 +2,7 @@
 import { NAV, CALENDAR_URL, HEADER_CTA_LABEL, LOGO } from '../config/site';
 interface Props { isHome?: boolean; current?: string }
 const { isHome = false, current = '' } = Astro.props;
-const logoAlt = isHome ? 'Terrayn Dispensary Marketing logo' : 'Terrayn';
+const logoAlt = 'Terrayn';
 ---
 <header class="site-header">
   <a class="skip" href="#main">Skip to content</a>

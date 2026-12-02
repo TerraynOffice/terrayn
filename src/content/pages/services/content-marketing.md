@@ -4,21 +4,21 @@ legacy_urls:
   - /services/content-marketing/
 redirects_from:
   - /dispensary-marketing-agency-services/copywriting/
-meta_title: Content Marketing for Local & Cannabis Businesses | Terrayn
-meta_description: Compliant, expert content for your site, blog, and campaigns. Content that educates, ranks, and converts for local and cannabis businesses.
+meta_title: Content Marketing Services for Local Businesses | Terrayn
+meta_description: Expert content for your site, blog, and campaigns. Content marketing that educates buyers, ranks in search, and converts for local businesses.
 canonical: https://www.terrayn.com/services/content-marketing/
 schema: Service
 faq_json_ld: true
-primary_keyword: content marketing for small business
+primary_keyword: content marketing services
 internal_links:
   - path: /services/organic-seo/
     anchor: Organic SEO
   - path: /blog/
     anchor: Terrayn Growth Blog
-  - path: /industries/cannabis-regulated-brands/
-    anchor: Cannabis & Regulated Brands
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,13 +29,13 @@ Content Marketing
 
 Compliant, expert copy for your site, blog, pages, and campaigns. We write content that answers real customer questions and moves them toward a purchase or a call.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What we write
 
 - **Blog and education:** own the questions buyers ask
 - **Product, service, and menu copy:** descriptions that convert
-- **Compliance-safe copy:** written for regulated markets
+- **Compliance-safe copy:** written to your industry's rules
 - **Search-driven pieces:** every piece has a keyword job
 
 ## What content marketing is
@@ -74,17 +74,6 @@ Track rankings, traffic, and assisted conversions, then double down on what perf
 
 Each article is tracked from publish to pageview to lead or order, so you know which topics bring customers in. Content and [Organic SEO](/services/organic-seo/) work as one program: we pick topics from search data and write the pages that earn the rankings. You can see our own approach on the [Terrayn Growth Blog](/blog/).
 
-## Cannabis content writing services
-
-Cannabis and CBD brands need copy that sells without crossing compliance lines. Our cannabis content writing services cover SEO blog posts, location pages, product descriptions, email copy, and social updates, written by people who know the industry and its rules.
-
-- **Website content:** keyword-rich pages that still read like your brand
-- **Product descriptions:** clear, appealing copy that helps shoppers choose and keeps you compliant
-- **Blog posts and education:** articles that answer the questions newcomers and regulars ask
-- **CBD content writing:** copy about CBD products that educates and converts within the legal guidelines
-
-Every engagement starts with your brand and goals, then keyword research, then copy that is reviewed for compliance with state and platform rules. See everything we do for [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/).
-
 ## Content marketing results
 
 ### Big Buck Gun Shop
@@ -95,7 +84,7 @@ Content traffic rose 191% in the first 6 months as new content specific to the b
 
 ### Is content marketing compliant?
 
-Yes. We write to state and platform rules: no false claims, no fluff, age-gated where required. You review every piece before it ships.
+Yes. We write to your industry's and each platform's rules: no false claims, no fluff. You review every piece before it ships.
 
 ### How often should a business publish content?
 
@@ -104,10 +93,6 @@ Aim for new content monthly at a minimum. The right cadence depends on your busi
 ### Do you write product titles and descriptions?
 
 Yes. We write optimized product titles and descriptions, focused on what your customers are looking for.
-
-### What do cannabis content writing services include?
-
-SEO blog posts, location pages, product descriptions, email copy, and social updates, all reviewed for compliance with cannabis rules.
 
 ## Pairs well with
 

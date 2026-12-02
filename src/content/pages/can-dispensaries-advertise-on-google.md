@@ -7,7 +7,7 @@ meta_description: Can dispensaries advertise on Google? Explore the laws, guidel
 canonical: https://www.terrayn.com/can-dispensaries-advertise-on-google/
 schema: Article
 faq_json_ld: false
-primary_keyword: "[TODO: pull Semrush before finalizing]"
+primary_keyword: google ads for cannabis
 internal_links:
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
@@ -16,7 +16,7 @@ internal_links:
   - path: /case-studies/bloom/
     anchor: Bloom Montana case study
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---

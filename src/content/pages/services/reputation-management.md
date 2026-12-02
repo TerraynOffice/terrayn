@@ -4,12 +4,12 @@ legacy_urls:
   - /services/reputation-management/
 redirects_from:
   - /dispensary-marketing-agency-services/review-management/
-meta_title: Reputation Management & Review Strategy | Terrayn
-meta_description: Earn more Google reviews, respond well, and turn reviews into rankings and customers. Reputation management for local and cannabis businesses.
+meta_title: "Reputation Management Services & Review Strategy | Terrayn"
+meta_description: Earn more Google reviews, respond well, and turn reviews into rankings and customers. Reputation management for local businesses.
 canonical: https://www.terrayn.com/services/reputation-management/
 schema: Service
 faq_json_ld: true
-primary_keyword: google review management
+primary_keyword: reputation management services
 internal_links:
   - path: /services/hyperlocal/
     anchor: HyperLocal
@@ -17,8 +17,10 @@ internal_links:
     anchor: SMS & Loyalty Programs
   - path: /why-your-google-business-profile-is-your-biggest-asset/
     anchor: Why your Google Business Profile is your biggest asset
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +31,7 @@ Reputation Management
 
 Your Google rating is the first thing a new customer sees. We help you earn more reviews, respond to every one, and turn feedback into an edge over competitors.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What we improve
 
@@ -79,10 +81,6 @@ Your Google Business Profile is where most of those reviews live. Read [Why your
 ## Reviews for local service businesses
 
 For a contractor or service company, reviews often decide who gets the call. We set up a review request that goes out after each job, help your team answer every review in a consistent voice, and track how your rating and volume compare with the businesses you compete against.
-
-## Reviews for cannabis and regulated brands
-
-Dispensaries compete in crowded local markets where reviews carry extra weight. We build review requests that work alongside loyalty tools like SpringBig and Alpine IQ, respond to every review in a compliant way, and turn negative experiences into a chance to show how you treat customers.
 
 ## Reputation results
 

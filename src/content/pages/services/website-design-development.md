@@ -5,23 +5,23 @@ legacy_urls:
 redirects_from:
   - /dispensary-marketing-agency-services/web-design/
   - /dispensary-website-design/
-meta_title: Website Design & Development | Fast, Agentically Built Sites
-meta_description: Websites built to rank and convert. Terrayn designs and builds fast, owned sites for local businesses and cannabis brands, with GA4 tracking.
+meta_title: "Small Business Web Design & Development | Terrayn"
+meta_description: Websites built to rank and convert. Terrayn designs and builds fast, owned sites for local and growth-stage businesses, with GA4 tracking.
 canonical: https://www.terrayn.com/services/website-design-development/
 schema: Service
 faq_json_ld: true
-primary_keyword: small business website design
+primary_keyword: small business web design
 internal_links:
   - path: /services/hyperlocal/
     anchor: HyperLocal
   - path: /services/ecommerce-menu-optimization/
     anchor: eCommerce & Menu Optimization
-  - path: /dispensary-websites/
-    anchor: Dispensary website design guide
   - path: /case-studies/bloom/
     anchor: Bloom Montana case study
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -32,7 +32,7 @@ Website Design & Development
 
 Your website is your sales engine around the clock. We design and build fast, mobile-first websites that drive sales, leads, and conversions, and prove it with tracking.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What every build includes
 
@@ -81,24 +81,11 @@ Post-launch monitoring of speed, conversions, and revenue, with improvements as 
 
 Every Terrayn build ships with Google Analytics 4 and revenue attribution, so you see how many sessions turn into sales or leads, by page and by location. A site that pairs with [HyperLocal](/services/hyperlocal/) turns map clicks into booked jobs, and a store that pairs with [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/) turns visits into orders.
 
-## Cannabis web design and development
-
-Most dispensary websites are either stuck in the past or built for looks, not conversions. They load slowly, are hard to navigate, miss compliance requirements, and aren't built with Google in mind. As a cannabis web design agency, we build sites that do the opposite:
-
-- **Strategy-first planning:** a strategic audit, sitemap architecture, and conversion pathways before any design work
-- **Custom UX and design:** your brand voice, mobile-first and accessibility-aware
-- **Speed and SEO built in:** clean heading structure, schema, metadata, and fast load times
-- **Compliance in place:** age gates, disclaimers, and policy content, worked through with your compliance team
-- **Menu and POS integration:** Dutchie, Jane, Weedmaps, and other menu providers, built into the site
-- **Launch support:** analytics, loyalty integrations, and online ordering ready on day one
-
-Your website is the foundation of everything else, not a one-time project. After launch we help you choose the landing pages to build, the blog topics that will rank, and the technical fixes that move the numbers. Read our [Dispensary website design guide](/dispensary-websites/) for the full playbook.
-
 ## Web design results
 
 ### $6,540 per day
 
-A mobile-first rebuild with an embedded menu turned a Missouri dispensary partner's website into a sales engine. [TODO: Kevin confirm: the $6,540/day figure and its time frame]
+A mobile-first rebuild with built-in online ordering turned a Missouri retail partner's website into a sales engine. [TODO: Kevin confirm: the $6,540/day figure and its time frame]
 
 See the full story in the [Bloom Montana case study](/case-studies/bloom/), where web development was part of the program.
 
@@ -118,7 +105,7 @@ Yes. We can use your existing POS, booking, or eCommerce solution, built directl
 
 ### Do you handle compliance for regulated businesses?
 
-Yes. We work with your compliance team, or ours, to make sure the site includes the required disclaimers, age gates, and policy content.
+Yes. We work with your compliance team, or ours, to make sure the site includes the required disclaimers and policy content.
 
 ## Pairs well with
 

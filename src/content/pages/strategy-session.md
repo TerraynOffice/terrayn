@@ -19,8 +19,10 @@ internal_links:
     anchor: Read the case studies
   - path: /faq/
     anchor: More questions
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,15 +31,19 @@ cta_block:
 
 Pick a time with Kevin Haller. We review your market, your search visibility, and your revenue levers, then tell you what we'd do first.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
-Calendar not opening? Use this direct link to [Kevin's Personal Calendar](https://calendar.app.google/DtZt8FYnpjyS3RTK9): https://calendar.app.google/DtZt8FYnpjyS3RTK9
+## Pick a time
+
+<div class="cal-embed"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Au8ltx3wRjn2Lt0lCk0WcAo9KYUh4gJMAzwdEAijiiDioyE77mYKJ7ELybOP7zpet2q-4tqFw?gv=true" title="Book a strategy session with Terrayn" loading="lazy"></iframe></div>
+
+Calendar not loading? Open the [booking calendar](https://calendar.app.google/Gs3wwT6qpSmenUoq9) in a new tab.
 
 ## What happens on the call
 
 We audit your market position, search visibility, and revenue levers. You get findings, not a sales pitch.
 
-Kevin Haller runs the call himself. The session is free. [TODO: Kevin confirm: call length]
+Kevin Haller runs the call himself. The session is free and runs 45 minutes on Google Meet.
 
 ## How it works
 
@@ -59,13 +65,7 @@ You decide which strategies make sense for your business, or whether we work tog
 
 ## Who this is for
 
-### Local & Growth-Stage Businesses
-
-Service companies and local businesses that win or lose in local search: waste removal, radon mitigation, concrete and contractors, and other businesses whose customers search nearby.
-
-### Cannabis & Regulated Brands
-
-Dispensaries and regulated brands that can't buy their way to the top because ad platforms restrict them.
+Service companies and local businesses that win or lose in local search: waste removal, radon mitigation, concrete and contractors, and other businesses whose customers search nearby. See how we work with [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/) or browse all [industries](/industries/).
 
 ## Before you book
 
@@ -89,7 +89,7 @@ Nothing. The session is free, and there is no obligation to work with us afterwa
 
 ### How long is the call?
 
-[TODO: Kevin confirm: call length]
+45 minutes, on Google Meet.
 
 ### Who joins the call?
 

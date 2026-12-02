@@ -5,7 +5,7 @@ legacy_urls:
 redirects_from:
   - /get-in-touch/
 meta_title: Contact Terrayn | Pittsburgh, PA
-meta_description: Book a strategy session, email office@terrayn.com, or call (412) 844-5353. Terrayn, 606 Liberty Ave Suite 300, Pittsburgh, PA 15222.
+meta_description: Book a strategy session, email office@terrayn.com, or call (412) 844-5353. Terrayn, 334 Budfield Street, Suite 134, Johnstown, PA 15904.
 canonical: https://www.terrayn.com/contact/
 schema: WebPage
 faq_json_ld: false
@@ -18,7 +18,7 @@ internal_links:
   - path: /faq/
     anchor: FAQ
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,13 +27,13 @@ cta_block:
 
 Three ways to reach us: book a time, email, or call. Booking is the fastest way to get a real answer.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Book a time
 
 Pick a slot on Kevin's calendar and we will review your market, your search visibility, and what we would do first. Prefer to read first? See what happens when you [Book a strategy session](/strategy-session/).
 
-[Kevin's Personal Calendar](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Kevin's Personal Calendar](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Email or call
 
@@ -44,8 +44,8 @@ Pick a slot on Kevin's calendar and we will review your market, your search visi
 ## Come see us
 
 **Terrayn, Co.**
-606 Liberty Ave, Suite 300
-Pittsburgh, PA 15222
+334 Budfield Street, Suite 134
+Johnstown, PA 15904
 
 ## Partnerships
 

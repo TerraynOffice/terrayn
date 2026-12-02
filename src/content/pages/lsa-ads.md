@@ -16,7 +16,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,7 +27,7 @@ Local Service Ads · Updated December 2026
 
 A complete analysis for home service providers: what is driving lead costs up, what other businesses pay, and how to protect your margins.
 
-[Book an LSA Review](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book an LSA Review](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## TL;DR
 
@@ -91,7 +91,7 @@ National franchises add to the pressure. Larger companies can sustain higher lea
 
 Google made several structural changes in late 2025 and 2026 that directly affect LSA costs.
 
-**Google Verified badge.** Google unified its trust badges, including the Google Guarantee, Google Screened, and License Verified badges, into a single [Google Verified badge](https://blog.google/products/ads-commerce/google-verified-august-2025/). [TODO: Kevin confirm: rollout date, the live article says October 2025 and the linked announcement is from August 2025] Verification has become more rigorous: background checks, insurance validation, licensing checks, and sometimes business registration, depending on business type. In markets where fewer providers meet every requirement, the smaller eligible pool raises prices.
+**Google Verified badge.** Google unified its trust badges, including the Google Guarantee, Google Screened, and License Verified badges, into a single [Google Verified badge](https://blog.google/products/ads-commerce/google-verified-august-2025/) in August 2025. Verification has become more rigorous: background checks, insurance validation, licensing checks, and sometimes business registration, depending on business type. In markets where fewer providers meet every requirement, the smaller eligible pool raises prices.
 
 **Value-based message lead pricing.** Google introduced [value-based pricing for message leads](https://www.seroundtable.com/google-local-service-ads-message-leads-value-based-pricing-40414.html) in November 2025, replacing the flat discount. Message leads are now priced on estimated value: urgency, the service requested, and whether the customer contacted several businesses. Exclusive, high-intent leads cost more. Lower-value inquiries may cost less. Monthly budgets are less predictable as a result.
 
@@ -141,7 +141,7 @@ Rising costs don't mean Local Service Ads stopped working. They still reach cust
 
 Paying for leads you can't trace? We'll audit your Local Service Ads and tell you what to change.
 
-[Book an LSA Review](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book an LSA Review](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ### Lead quality optimization
 

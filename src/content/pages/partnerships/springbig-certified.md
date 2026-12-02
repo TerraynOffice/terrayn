@@ -16,7 +16,7 @@ internal_links:
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,7 +27,7 @@ Partnerships · SpringBig
 
 Rewards and loyalty management for dispensaries. We're former dispensary marketing managers, retail operations leaders, and digital marketers. Partnering with SpringBig came naturally: we've supported many of our dispensary clients inside the platform.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Our SpringBig management process
 

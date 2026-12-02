@@ -1,7 +1,7 @@
 // Single source of truth for site-wide values.
 // Every booking CTA on the site reads CALENDAR_URL from here (handoff §3.4).
 
-export const CALENDAR_URL = 'https://calendar.app.google/DtZt8FYnpjyS3RTK9';
+export const CALENDAR_URL = 'https://calendar.app.google/Gs3wwT6qpSmenUoq9';
 export const CTA_LABEL = 'Book a Strategy Session';
 export const HEADER_CTA_LABEL = 'Get Your Growth Strategy';
 
@@ -13,10 +13,10 @@ export const CONTACT = {
   email: 'office@terrayn.com',
   phoneDisplay: '(412) 844-5353',
   phoneE164: '+14128445353',
-  street: '606 Liberty Ave Suite 300',
-  city: 'Pittsburgh',
+  street: '334 Budfield Street, Suite 134',
+  city: 'Johnstown',
   region: 'PA',
-  postalCode: '15222',
+  postalCode: '15904',
   country: 'US',
 };
 
@@ -31,7 +31,7 @@ export const SOCIALS = [
 // Organization / LocalBusiness description (content brief §3.6, suggested wording).
 // Listed in TODO-KEVIN.md for approval; it is not visible copy, so it is not an inline TODO.
 export const ORG_DESCRIPTION =
-  'Terrayn is a growth partner for local businesses and cannabis brands, offering HyperLocal SEO, websites, reviews, and paid search.';
+  'Terrayn is a growth marketing partner for local and growth-stage businesses, offering HyperLocal SEO, websites, reviews, and paid search.';
 
 export const LOGO = '/assets/brand/terrayn-logo-white.png';
 export const LOGO_DARK = '/assets/brand/terrayn-logo-black.png';
@@ -39,7 +39,7 @@ export const LOGO_DARK = '/assets/brand/terrayn-logo-black.png';
 // Analytics: off until Kevin confirms which tags carry over (handoff §1.5, §7 item 5).
 // Set GTM_ID to 'GTM-WPNNCP3' to enable Google Tag Manager; GA4, Meta, LinkedIn and
 // Lucky Orange should then be fired from GTM rather than hard-coded.
-export const GTM_ID: string | null = null;
+export const GTM_ID: string | null = 'GTM-WPNNCP3';
 
 export type NavItem = { label: string; href: string; children?: { label: string; href: string }[] };
 

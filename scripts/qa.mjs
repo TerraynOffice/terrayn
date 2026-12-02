@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const DIST = path.resolve('dist');
 const STRICT = process.argv.includes('--strict');
-const CAL = 'https://calendar.app.google/DtZt8FYnpjyS3RTK9';
+const CAL = 'https://calendar.app.google/Gs3wwT6qpSmenUoq9';
 const BANNED = ['leadconnectorhq', 'gohighlevel', 'msgsndr', 'hubspot', 'hs-meeting', 'jack-shirk', 'trevor-shirk',
   'intro-call-q3-2024', 'kevin-haller-personal-calendar'];
 // Local lane pages. The five B.2 generic-SEO posts keep their original body (content brief B.2), so only
@@ -18,6 +18,12 @@ const B2_POSTS = ['/why-clicks-actually-matter/', '/boost-seo-community-content-
 // The local industry page links to the cannabis lane and tells the proving-ground story (handoff exemption).
 const LOCAL_EXEMPT = { '/industries/local-growth-stage-businesses/': 6 };
 const SKIP = new Set(['/404.html']);
+// Industry-agnostic pages (Kevin, Dec 2 2026): cannabis lives on its own industry page, case studies, and posts.
+// Links to the cannabis page and testimonial attributions don't count; the homepage keeps one
+// "dispensary marketing company" sentence to hold that ranking.
+const AGNOSTIC = { '/': 2, '/services/': 0, '/industries/': 3, // hub keeps the one card that is the door to the cannabis page
+  '/strategy-session/': 0, '/faq/': 0, '/who-we-are/': 0,
+  '/contact/': 0, '/pricing/': 0, '/careers/': 0, '/case-studies/': -1 };
 
 const errors = [], warnings = [];
 const err = (p, m) => errors.push(`${p}  ${m}`);
@@ -91,6 +97,14 @@ for (const f of html) {
     const hits = (main.match(/dispensar(y|ies)|cannabis/gi) || []).length;
     const allowed = LOCAL_EXEMPT[u] || 0;
     if (hits > allowed) err(u, `${hits} dispensary/cannabis mentions on a Local page (allowed ${allowed})`);
+  }
+  const agn = u.startsWith('/services/') ? 0 : AGNOSTIC[u];
+  if (agn !== undefined && agn >= 0) {
+    let main = s.match(/<main[\s\S]*?<\/main>/)?.[0] || '';
+    main = main.replace(/<blockquote[\s\S]*?<\/blockquote>/g, ' ').replace(/<figure class="quote[\s\S]*?<\/figure>/g, ' ')
+      .replace(/<a [^>]*href="\/industries\/cannabis-regulated-brands\/"[^>]*>[\s\S]*?<\/a>/g, ' ');
+    const hits = (strip(main).match(/dispensar(y|ies)|cannabis|marijuana/gi) || []).length;
+    if (hits > agn) err(u, `${hits} cannabis/dispensary mentions on an industry-agnostic page (allowed ${agn})`);
   }
   if (B2_POSTS.includes(u)) {
     const block = s.match(/id="for-local-businesses"[\s\S]*?<\/section>/)?.[0];

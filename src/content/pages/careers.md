@@ -16,7 +16,7 @@ internal_links:
   - path: /contact/
     anchor: Contact
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -51,4 +51,4 @@ We have employees across the US, just like our clients.
 
 No fit right now? Send a note to [office@terrayn.com](mailto:office@terrayn.com). Learn more about [who we are](/who-we-are/).
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

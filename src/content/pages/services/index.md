@@ -5,12 +5,12 @@ legacy_urls:
 redirects_from:
   - /marketplace/
   - /main-nav-service-page-v2/
-meta_title: Local Growth & Cannabis Marketing Services | Terrayn
-meta_description: HyperLocal SEO, organic SEO, websites, content, reviews, SMS, and paid ads for local businesses and cannabis brands. Book a strategy session.
+meta_title: "Marketing Services for Small Business | Terrayn"
+meta_description: HyperLocal SEO, organic SEO, websites, content, reviews, SMS, and paid ads for local and growth-stage businesses. Book a strategy session.
 canonical: https://www.terrayn.com/services/
 schema: Service
 faq_json_ld: true
-primary_keyword: terrayn services
+primary_keyword: marketing services for small business
 internal_links:
   - path: /services/hyperlocal/
     anchor: HyperLocal
@@ -28,14 +28,14 @@ internal_links:
     anchor: SMS & Loyalty Programs
   - path: /services/paid-advertising/
     anchor: Paid Advertising
-  - path: /case-studies/green-solution-dispensaries/
-    anchor: The Green Solution
   - path: /case-studies/from-the-earth/
     anchor: From the Earth
   - path: /lsa-ads/
     anchor: Local Service Ads guide
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -44,9 +44,9 @@ Our services
 
 # Everything a local business needs to be found, chosen, and remembered.
 
-Former marketing managers, operators, and digital specialists. We build ROI-driven growth systems, proven first in cannabis, now for any business that wins locally.
+Former marketing managers, operators, and digital specialists. We build ROI-driven growth systems for any business that wins locally.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Our suite of growth services
 
@@ -100,11 +100,9 @@ Paid reach where it's allowed: Local Service Ads, paid search, and Meta, judged 
 
 [Paid Advertising](/services/paid-advertising/)
 
-## Generic marketing breaks in regulated, saturated markets.
+## Generic marketing breaks in saturated local markets.
 
-Strict regulations, advertising restrictions, and shifting demand make standard playbooks ineffective. Without a strategy built for the market, businesses struggle to build awareness, keep customers, and compete in a crowded field.
-
-The same is true for local service businesses. When three companies show up for the same search, the one with the stronger profile, the better reviews, and the faster site gets the call.
+Crowded categories, rising ad costs, and shifting demand make standard playbooks ineffective. Without a strategy built for your market, businesses struggle to build awareness, keep customers, and compete. When three companies show up for the same search, the one with the stronger profile, the better reviews, and the faster site gets the call.
 
 ## Data-driven, compliant, and personal.
 
@@ -112,7 +110,7 @@ We optimize every part of your online presence, from SEO to local listings, so y
 
 > "Terrayn was immediately impactful to our retail operation. We saw significant improvements right away, including increases in search exposure, as well as new customer engagement."
 >
-> Dispensary client
+> Retail client
 
 ## Questions we hear most
 
@@ -138,13 +136,13 @@ More answers on the [FAQ](/faq/) page.
 
 ### 14 → 21 stores, then a $140M exit
 
-With expansion and a profitable exit in mind, The Green Solution used Terrayn's customer acquisition capabilities to increase its value. [TODO: Kevin confirm: public disclosure of the $140M exit and permission to name the client]
+With expansion and a profitable exit in mind, The Green Solution, a multi-location retailer, used Terrayn's customer acquisition capabilities to increase its value. [TODO: Kevin confirm: public disclosure of the $140M exit and permission to name the client]
 
 [The Green Solution](/case-studies/green-solution-dispensaries/)
 
-### Established before Missouri went adult-use
+### Top of the map pack, ahead of a market shift
 
-From the Earth grew quickly when the market transitioned. Terrayn helped build its local search presence before the switch.
+From the Earth, a multi-location retailer in Missouri, grew quickly when its market opened up. Terrayn built its local search presence before the change.
 
 [From the Earth](/case-studies/from-the-earth/)
 
@@ -152,4 +150,4 @@ From the Earth grew quickly when the market transitioned. Terrayn helped build i
 
 Start with a free strategy session. We'll tell you what we'd do first, and what we wouldn't.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

@@ -16,7 +16,7 @@ internal_links:
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -54,7 +54,5 @@ From the Earth ranks in the top spot in the maps pack for its key local searches
 > "My Terrayn team is a dream. They are constantly finding ways to improve our sites and bring new recommendations to the table."
 >
 > David Craig, From The Earth
-
-[TODO: Kevin confirm: testimonial approved to republish]
 
 See more work for [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/), or browse [All case studies](/case-studies/).

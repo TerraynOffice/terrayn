@@ -2,12 +2,12 @@
 slug: /services/paid-advertising/
 legacy_urls:
   - /services/paid-advertising/
-meta_title: Paid Advertising for Local Businesses | Terrayn
+meta_title: "PPC Management & Local Service Ads | Terrayn"
 meta_description: Google Local Service Ads, paid search, and Meta, judged on cost per new customer, not clicks. Paid advertising for local and regulated businesses.
 canonical: https://www.terrayn.com/services/paid-advertising/
 schema: Service
 faq_json_ld: true
-primary_keyword: local services ads agency
+primary_keyword: ppc management services
 internal_links:
   - path: /lsa-ads/
     anchor: Local Service Ads cost guide
@@ -18,7 +18,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Paid Advertising
 
 Google and Meta don't make it easy. We know which channels, formats, and platforms are open to your business, and how to run them so the spend pays for itself.
 
-[Book an LSA Review](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book an LSA Review](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What we manage
 
@@ -75,10 +75,6 @@ Weekly optimization and monthly reporting on spend, cost per acquisition, and at
 For home-service businesses, Google Local Service Ads (LSA) often sit at the very top of the results, above the map. You pay per lead, so lead quality and dispute handling matter as much as the bid. We manage your LSA profile, budget, reviews, and lead disputes, and run paid search alongside it for the services LSA doesn't cover. [TODO: Kevin confirm: LSA management scope]
 
 Lead costs keep rising. Our [Local Service Ads cost guide](/lsa-ads/) explains why, and what to do about it. Ads work best on top of a strong organic presence, so most clients pair paid with [HyperLocal](/services/hyperlocal/) and a site built to convert from [Website Design & Development](/services/website-design-development/). See all of our work for [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/).
-
-## Paid media for regulated brands
-
-Regulated businesses can't advertise everywhere, and the rules change often. We run compliant campaigns only on the channels, formats, and networks that allow your license type. Operators kept asking what actually works, so we wrote it down in our [dispensary advertising reference guide](/dispensary-advertising-reference-guide/).
 
 ## Spend you can defend
 

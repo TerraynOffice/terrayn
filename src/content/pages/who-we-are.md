@@ -18,7 +18,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case studies
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Who we are
 
 Our core values aren't words we put on a website. Our team lives by them every day. No exceptions.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 [IMAGE TODO: Kevin supplies a candid team photo]
 
@@ -55,9 +55,9 @@ Whatever it takes. Between what's legal and moral, we'll do whatever it takes to
 
 The strength of the wolf is the pack. We live and die as a team. We cover each other's backs.
 
-## Cannabis experts, turned growth partners
+## Hard-market specialists, turned growth partners
 
-We started in cannabis digital marketing, working with hundreds of dispensaries across every major market. That discipline, earning growth where ads are banned, is what we now bring to any business that wins locally.
+We started in an industry where ads are banned, working with hundreds of businesses across every major market. That discipline, earning growth without paid ads, is what we now bring to any business that wins locally.
 
 [IMAGE TODO: Kevin supplies a founders or early days photo]
 
@@ -71,4 +71,4 @@ We work together in a close, communicative way that lets us deliver for our clie
 
 Tell us about your business and we'll show you where you stand in local search.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

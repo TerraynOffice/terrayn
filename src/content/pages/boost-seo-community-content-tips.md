@@ -7,7 +7,7 @@ meta_description: Learn how community-inspired content boosts SEO. Discover auth
 canonical: https://www.terrayn.com/boost-seo-community-content-tips/
 schema: Article
 faq_json_ld: false
-primary_keyword: "[TODO: pull Semrush before finalizing]"
+primary_keyword: local content seo
 internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
@@ -16,7 +16,7 @@ internal_links:
   - path: /lsa-ads/
     anchor: Local Service Ads cost guide
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -69,7 +69,7 @@ Embrace the power of community-inspired content to drive sustained growth and SE
 
 The same principles apply to any business that wins customers in a set service area: contractors, home services, professional services, and neighborhood stores. See how we help [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/), or read our [Local Service Ads cost guide](/lsa-ads/).
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 
 ## Keep reading

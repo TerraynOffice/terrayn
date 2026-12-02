@@ -12,7 +12,7 @@ internal_links:
   - path: /contact/
     anchor: Contact
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -153,10 +153,10 @@ Contacting Us If there are any questions regarding this privacy policy, you may 
 
 www.terrayn.com
 
-66 S Logan St, Suite 101 Denver, CO 80209 USA [TODO: Kevin confirm: legal address; the site NAP is 606 Liberty Ave Suite 300, Pittsburgh, PA 15222]
+334 Budfield Street, Suite 134, Johnstown, PA 15904 USA
 
 [office@terrayn.com](mailto:office@terrayn.com)
 
 Last Edited on 2020-09-16
 
-Questions? [Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9) or email [office@terrayn.com](mailto:office@terrayn.com).
+Questions? [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) or email [office@terrayn.com](mailto:office@terrayn.com).

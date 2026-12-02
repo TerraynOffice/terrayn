@@ -24,7 +24,7 @@ internal_links:
   - path: /lsa-ads/
     anchor: Local Service Ads guide
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -35,7 +35,7 @@ HyperLocal
 
 Get found by the people searching near you, then turn those searches into new customers and a loyal local base.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What we measure
 
@@ -90,19 +90,15 @@ Your business name, address, and phone number need to match everywhere customers
 
 When a homeowner searches for junk removal, radon testing, or a concrete contractor, the map results decide most of the calls. We build your Google Business Profile, reviews, and service-area pages so you are one of the three businesses they see. See how this works for [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/), and how reviews feed rankings in [Reputation Management](/services/reputation-management/).
 
-## For cannabis and regulated brands
-
-We built this system in cannabis, where ads are restricted and the map pack is where buyers choose a store. The same work applies to any regulated business that can't buy its way to the top.
-
 ## HyperLocal results
 
 ### The Green Solution
 
-Grew from 14 to 21 stores, then a $140M exit. [TODO: Kevin confirm: public disclosure and permission to name the client]
+A multi-location retailer that grew from 14 to 21 stores, then sold for $140M. [TODO: Kevin confirm: public disclosure and permission to name the client]
 
-### Bloom Montana, a cannabis example
+### Bloom Montana
 
-In a 13-store pilot: Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales through Dutchie menus rose 23.7%. Read the [Bloom Montana case study](/case-studies/bloom/). [TODO: Kevin confirm: client permission to publish named results]
+In a pilot across a 13-store retail chain: Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%. Read the [Bloom Montana case study](/case-studies/bloom/). [TODO: Kevin confirm: client permission to publish named results]
 
 ## HyperLocal SEO FAQs
 

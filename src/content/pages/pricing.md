@@ -16,7 +16,7 @@ internal_links:
   - path: /strategy-session/
     anchor: Strategy session
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,7 +27,7 @@ Pricing
 
 Monthly packages per location, or individual services a la carte. Every plan starts with a strategy session so we can scope what your business needs. [TODO: Kevin confirm: all prices on this page are current; they are carried over from the live page]
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Packages
 
@@ -68,4 +68,4 @@ Add any of these to a package, or buy them on their own.
 
 Our services are available a la carte or as add-ons to a package at any time. See everything in [HyperLocal](/services/hyperlocal/) and our full list of [services](/services/).
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

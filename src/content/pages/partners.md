@@ -18,7 +18,7 @@ internal_links:
   - path: /services/sms-loyalty-programs/
     anchor: SMS & Loyalty Programs
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Partnerships
 
 We partner with the platforms businesses already run on, so our clients get tighter integrations, better data, and more revenue from every channel.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Partners and integrations
 
@@ -75,4 +75,4 @@ Our strategists get certified on your product, so your customers get an agency t
 
 We review your platform and our shared customer base, set up a 30-minute intro call, and build a referral, integration, or content plan together. Prefer email? Write to [office@terrayn.com](mailto:office@terrayn.com). [TODO: Kevin confirm: partner inquiries go to office@ or to your own address]
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

@@ -7,7 +7,7 @@ meta_description: Unlock the full potential of your dispensary with an event cal
 canonical: https://www.terrayn.com/using-an-event-calendar-to-maximize-your-dispensarys-reach/
 schema: Article
 faq_json_ld: false
-primary_keyword: "[TODO: pull Semrush before finalizing]"
+primary_keyword: dispensary events
 internal_links:
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
@@ -16,7 +16,7 @@ internal_links:
   - path: /case-studies/bloom/
     anchor: Bloom Montana case study
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---

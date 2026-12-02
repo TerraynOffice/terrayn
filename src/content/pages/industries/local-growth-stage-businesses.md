@@ -25,7 +25,7 @@ internal_links:
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -36,7 +36,7 @@ Local & Growth-Stage Businesses
 
 Waste removal, radon mitigation, concrete, and contractors: when a homeowner searches, you have one shot to be the obvious call.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## How we grow businesses online
 
@@ -140,4 +140,4 @@ If your customers find you through search, maps, and reviews, our playbook appli
 
 Book a session to see how your business can grow with Terrayn.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

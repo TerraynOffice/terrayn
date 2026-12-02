@@ -5,20 +5,20 @@ legacy_urls:
 redirects_from:
   - /dispensary-marketing-agency-services/loyalty/
 meta_title: SMS & Loyalty Programs That Bring Customers Back | Terrayn
-meta_description: Loyalty and SMS programs tied to transactions so you know which texts pay for themselves. For local businesses and cannabis retailers.
+meta_description: Loyalty and SMS programs tied to transactions so you know which texts pay for themselves. For local businesses, retailers, and service companies.
 canonical: https://www.terrayn.com/services/sms-loyalty-programs/
 schema: Service
 faq_json_ld: true
 primary_keyword: sms marketing for small business
 internal_links:
-  - path: /cannabis-dispensary-loyalty-program-strategies/
-    anchor: Dispensary loyalty program strategies
   - path: /services/reputation-management/
     anchor: Reputation Management
   - path: /partners/
     anchor: Partners
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,9 +27,9 @@ SMS & Loyalty Programs
 
 # Loyalty and SMS that bring customers back
 
-Getting a new customer is expensive. Keeping one is where the margin is. We design and run loyalty and text programs on AlpineIQ, SpringBig, and other platforms that raise visit frequency and basket size.
+Getting a new customer is expensive. Keeping one is where the margin is. We design and run loyalty and text programs that raise visit frequency and basket size, on the platform you already use or one we set up.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What we improve
 
@@ -78,15 +78,11 @@ With platform and POS integrations, we report loyalty and SMS performance in rev
 
 Appointment-based and repeat-service businesses run on return visits: seasonal service reminders, maintenance check-ins, and a thank-you text that asks for a review. We set up the platform, write the messages, and report on what each one brings back.
 
-## For cannabis and regulated brands
-
-Dispensaries live on repeat customers. We design points-based and tiered programs, connect them to your POS so tracking and redemption are simple at the counter, and keep every message compliant. [TODO: Kevin confirm: SpringBig Certified Partner wording] For a deeper playbook, read our guide to [Dispensary loyalty program strategies](/cannabis-dispensary-loyalty-program-strategies/).
-
 ## Loyalty results
 
-### Key Cannabis
+### 10X+ return on SMS spend
 
-A 10X+ return on SMS spend in a partner program. [TODO: Kevin confirm: 10X+ figure and permission to name the client]
+A multi-location retail partner's text program returned more than 10 times its cost. [TODO: Kevin confirm: 10X+ figure]
 
 See the platforms we certify on and integrate with on our [Partners](/partners/) page.
 
@@ -94,7 +90,7 @@ See the platforms we certify on and integrate with on our [Partners](/partners/)
 
 ### Which loyalty platforms do you support?
 
-We work within any CRM, retention, or loyalty platform, from AlpineIQ and SpringBig to others.
+We work within most CRM, retention, and loyalty platforms, and can recommend one if you don't have one yet.
 
 ### How often should a business text customers?
 

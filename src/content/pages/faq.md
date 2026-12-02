@@ -19,8 +19,10 @@ internal_links:
     anchor: Strategy session
   - path: /contact/
     anchor: Contact
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -33,7 +35,7 @@ Straight answers to the questions we hear before someone books a call. Can't fin
 
 ### Who do you work with?
 
-Two kinds of businesses. Local and growth-stage businesses whose customers search nearby, like waste removal, radon mitigation, concrete and contractors, and other home-service companies. And cannabis and regulated brands, where we built our playbook because ad platforms restrict them.
+Local and growth-stage businesses whose customers search nearby, like waste removal, radon mitigation, concrete and contractors, and other home-service companies. We also work with regulated brands; see our [Industries](/industries/) page.
 
 ### What is a strategy session?
 

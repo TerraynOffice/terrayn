@@ -5,25 +5,21 @@ legacy_urls:
 redirects_from:
   - /dispensary-marketing-agency-services/seo/
   - /marketplace/dispensary-seo-services/
-meta_title: Organic SEO for Local & Cannabis Businesses | Terrayn
-meta_description: Rank for the searches that bring buyers, beyond near me. Organic SEO for local service businesses and cannabis brands, tracked to revenue.
+meta_title: Organic SEO Services for Local Businesses | Terrayn
+meta_description: Rank for the searches that bring buyers, beyond near me. Organic SEO for local service and growth-stage businesses, tracked to revenue.
 canonical: https://www.terrayn.com/services/organic-seo/
 schema: Service
 faq_json_ld: true
 primary_keyword: small business seo
 internal_links:
-  - path: /dispensary-seo/
-    anchor: Dispensary SEO guide
   - path: /services/hyperlocal/
     anchor: HyperLocal
   - path: /services/content-marketing/
     anchor: Content Marketing
-  - path: /case-studies/house-of-green-dispensary/
-    anchor: House of Green case study
-  - path: /industries/cannabis-regulated-brands/
-    anchor: Cannabis & Regulated Brands
+  - path: /industries/local-growth-stage-businesses/
+    anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -34,7 +30,7 @@ Organic SEO
 
 Rank for the searches that matter beyond "near me." We build the authority, content, and technical foundation that compounds month over month, without paying for every click.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## What we measure
 
@@ -51,7 +47,7 @@ A long-term strategy that earns visibility in Google for product, service, brand
 
 ### Why it matters
 
-Organic search keeps working when ad budgets stop. It is also where 700+ of our campaigns have proven their value. [TODO: Kevin confirm: 700+ campaigns]
+Organic search keeps working when ad budgets stop. It is also where 700+ of our campaigns have proven their value.
 
 ### What you get
 
@@ -83,26 +79,11 @@ We report organic performance the way you run the business: sessions, leads, boo
 
 Most local service companies rank for their own name and little else. We map the services you sell to the searches people actually run, like "concrete driveway replacement" or "radon testing cost," then build pages and content that earn those rankings in your service area. Pair it with [HyperLocal](/services/hyperlocal/) for the map results and [Content Marketing](/services/content-marketing/) for the steady flow of pages that keep traffic growing.
 
-## For cannabis and regulated brands
-
-Local search decides where people buy cannabis. Your dispensary should show up in Google Maps and Apple Maps for local cannabis searches, and your website should rank for the products and questions shoppers search before they visit.
-
-We tie your profiles and website together to drive local traffic and rankings:
-
-- **Google Business Profile optimization:** complete setup, content updates, category targeting, and a posting strategy
-- **Apple Maps, Yelp, and more:** we optimize every place local search happens
-- **Keyword and proximity targeting:** rank for the searches that drive revenue, like "[brand] near me" or "recreational dispensary [city]"
-- **Cannabis-specific on-page SEO:** we know what works and what gets flagged
-
-Supporting content reinforces local relevance and captures long-tail, high-intent searches, like "where to buy [product] near me" or "dispensary open late in [city]." Every page is built around search data, your inventory, and real shopping behavior.
-
-Go deeper in our [Dispensary SEO guide](/dispensary-seo/), or see everything we do for [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/).
-
 ## Organic SEO results
 
 ### House of Green
 
-Organic exposure and clicks turned into additional revenue by earning high-volume rankings the store was missing before working with Terrayn. Read the [House of Green case study](/case-studies/house-of-green-dispensary/).
+For this Anchorage retailer, organic exposure and clicks turned into additional revenue by earning high-volume rankings the store was missing before working with Terrayn. Read the [House of Green case study](/case-studies/house-of-green-dispensary/).
 
 ## Organic SEO FAQs
 
@@ -118,9 +99,9 @@ HyperLocal SEO focuses on market-level searches, like "near me." Organic SEO foc
 
 Yes. We review your pages, identify the keywords each one should target, and optimize them for HyperLocal or organic search terms.
 
-### What's the difference between local SEO and organic SEO for a dispensary?
+### What's the difference between local SEO and organic SEO?
 
-Local SEO helps your dispensary appear in map results, like Google Business Profile and Apple Maps, for searches such as "dispensary near me." Organic SEO ranks your website in traditional search results for broader, content-driven searches. We combine both.
+Local SEO helps your business appear in map results, like Google Business Profile and Apple Maps, for searches such as "plumber near me." Organic SEO ranks your website in traditional search results for broader, content-driven searches. We combine both.
 
 ### Why do competitors farther away rank above me?
 

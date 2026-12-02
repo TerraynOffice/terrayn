@@ -14,7 +14,7 @@ meta_description: "Marketing for dispensaries and cannabis brands: SEO, websites
 canonical: https://www.terrayn.com/industries/cannabis-regulated-brands/
 schema: WebPage
 faq_json_ld: false
-primary_keyword: "[TODO: pull Semrush before finalizing]"
+primary_keyword: dispensary marketing agency
 internal_links:
   - path: /services/organic-seo/
     anchor: Organic SEO
@@ -31,7 +31,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -42,7 +42,7 @@ Cannabis & Regulated Industries
 
 Terrayn builds ROI-generating marketing systems, SEO, web, and reputation for dispensaries and brands ready to lead, not follow.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## By the numbers
 
@@ -50,7 +50,7 @@ Terrayn builds ROI-generating marketing systems, SEO, web, and reputation for di
 - **700+** campaigns
 - **10 years** in cannabis digital marketing
 
-[TODO: Kevin confirm: $100M+, 700+, and 10 years before these ship]
+[TODO: Kevin confirm: $100M+ influenced sales and 10 years]
 
 ## We help sophisticated dispensary operators win the digital battleground.
 
@@ -68,47 +68,55 @@ Start with our [Dispensary SEO guide](/dispensary-seo/), our [Dispensary website
 
 ## How we grow dispensaries online
 
+Every service we offer, tuned for cannabis: restricted ad platforms, state compliance rules, and menus that live on Dutchie, Jane, and similar providers.
+
 ### Website Development
 
-Conversion-focused dispensary websites built to rank and convert, with your menu built in.
+Dispensary websites built to rank and convert, with your menu built in, an age gate that search engines can read past, and the disclaimers your state requires. Read the [dispensary website design guide](/dispensary-websites/).
 
 [Website Design & Development](/services/website-design-development/)
 
 ### Reputation Management
 
-Turn reviews into revenue with proactive reputation management.
+Review requests that work alongside loyalty tools like SpringBig and AlpineIQ, and compliant responses to every review. Read how to earn more [dispensary Google reviews](/dispensary-google-reviews/).
 
 [Reputation Management](/services/reputation-management/)
 
 ### Organic SEO
 
-Own the search results your customers are already using.
+Rank for "recreational dispensary [city]", brand and product searches, and the questions shoppers ask before they visit. Read the [dispensary SEO guide](/dispensary-seo/).
 
 [Organic SEO](/services/organic-seo/)
 
 ### HyperLocal & Local SEO
 
-Win the map pack and nearby, high-intent shoppers.
+Win the map pack for "dispensary near me" in every market you operate. We built HyperLocal in cannabis, where the map pack decides which store a shopper picks. Read our [dispensary SEO best practices](/dispensary-seo-best-practices/).
 
 [HyperLocal](/services/hyperlocal/)
 
 ### eCommerce Optimization
 
-Optimize menus and checkout to lift online order value.
+Dutchie, Jane, and other cannabis menus tuned so more sessions end in an order, with product pages that act as a virtual budtender. Read the [dispensary eCommerce optimization guide](/dispensary-ecommerce-optimization/).
 
 [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/)
 
 ### Content Creation
 
-Cannabis-savvy copy that educates, ranks, and drives sales.
+Cannabis content writing: SEO blog posts, location pages, product descriptions, email, and social copy, reviewed against state and platform rules.
 
 [Content Marketing](/services/content-marketing/)
 
 ### SMS & Loyalty
 
-Loyalty and text programs that turn first visits into habits.
+Points-based and tiered programs connected to your POS, with every message kept compliant. We are a [SpringBig certified partner](/partnerships/springbig-certified/). Read our [dispensary loyalty program strategies](/cannabis-dispensary-loyalty-program-strategies/).
 
 [SMS & Loyalty Programs](/services/sms-loyalty-programs/)
+
+### Paid Advertising
+
+Compliant campaigns only on the channels and networks that allow your license type. Read the [dispensary advertising reference guide](/dispensary-advertising-reference-guide/).
+
+[Paid Advertising](/services/paid-advertising/)
 
 ## How a multi-faceted approach put From The Earth on top
 
@@ -172,18 +180,13 @@ Book a free strategy session. We assess your business and your market, then buil
 >
 > Nick Hughes, Rair Cannabis Co.
 
-> "My Terrayn team is a dream. They are constantly finding ways to improve our sites and bring new recommendations to the table."
->
-> David Craig, From The Earth
 
 > "TRUE PARTNERS. Terrayn does a phenomenal job and always goes above and beyond to ensure you're getting the value you pay for. Easy to work with and extremely solution-oriented. Thank you!"
 >
 > Alex Thomas, Bloom Montana
 
-[TODO: Kevin confirm: testimonials approved to republish]
-
 Not a dispensary? See how the same system works for [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/).
 
 ## Ready to dominate your local cannabis market?
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

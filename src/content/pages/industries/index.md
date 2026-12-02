@@ -5,8 +5,8 @@ legacy_urls:
   - /industries/
 redirects_from:
   - /industries-2/
-meta_title: Industries We Grow | Local Businesses & Cannabis | Terrayn
-meta_description: Two kinds of hard, one playbook. HyperLocal growth for local service businesses and cannabis and regulated brands. Pick your door.
+meta_title: Industries We Grow | Terrayn
+meta_description: "The industries Terrayn grows: home services, contractors, retail, fitness, pet care, and regulated brands. One HyperLocal playbook. Pick your door."
 canonical: https://www.terrayn.com/industries/
 schema: WebPage
 faq_json_ld: false
@@ -19,7 +19,7 @@ internal_links:
   - path: /services/
     anchor: Services
 cta_block:
-  primary_url: https://calendar.app.google/DtZt8FYnpjyS3RTK9
+  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -28,9 +28,9 @@ Industries
 
 # Two kinds of hard. One playbook.
 
-We earned our stripes in cannabis, where ads are banned and rules change monthly. The same HyperLocal system now grows any business whose customers search locally. Pick your door.
+We built our playbook where ads are restricted and rules change often. The same HyperLocal system now grows any business whose customers search locally. Pick your door.
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
 ## Pick your lane
 
@@ -42,7 +42,7 @@ Waste removal and dumpster rental, radon mitigation, concrete and contractors, h
 
 ### Cannabis & Regulated Brands
 
-Dispensaries, cannabis brands, and cannabis eCommerce. No paid ads, saturated local markets, and rules that change monthly. This is where we built the playbook.
+Our dedicated practice for dispensaries and cannabis brands, where we built the playbook over 10 years.
 
 [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/)
 
@@ -86,26 +86,14 @@ Local search visibility, reputation, and a site that converts, tuned to how your
 
 [Explore Local Growth](/industries/local-growth-stage-businesses/)
 
-### Dispensaries
-
-Map pack visibility, reviews, and menus that convert, for single stores and multi-location operators.
-
-[Explore Cannabis Growth](/industries/cannabis-regulated-brands/)
-
-### Cannabis Brands
-
-Content, SEO, and retail visibility for brands that can't rely on paid ads.
-
-[Explore Cannabis Growth](/industries/cannabis-regulated-brands/)
-
 ### eCommerce
 
-Online menus and stores tuned so more sessions end in an order.
+Online stores, menus, and booking flows tuned so more sessions end in an order.
 
-[Explore Cannabis Growth](/industries/cannabis-regulated-brands/)
+[Explore eCommerce](/services/ecommerce-menu-optimization/)
 
 ## Don't see your industry?
 
 If your customers find you through search, maps, and reviews, our playbook applies. Tell us what you do and we'll tell you honestly whether we're the right fit, and what we'd do first. Or browse our [Services](/services/).
 
-[Book a Strategy Session](https://calendar.app.google/DtZt8FYnpjyS3RTK9)
+[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
