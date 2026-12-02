@@ -219,11 +219,11 @@ strong { color: var(--ink); }
 .logos img { height: 64px; width: auto; max-width: 200px; object-fit: contain; border-radius: 0; }
 
 /* testimonials */
-blockquote.quote { margin: 18px 0; padding: 30px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
-blockquote.quote p { color: var(--ink); font-size: 16px; line-height: 1.55; }
-blockquote.quote p:last-child { margin: 0; color: var(--ink); font-weight: 600; font-size: 15px; }
+.quotes blockquote, blockquote.quote { margin: 18px 0; padding: 30px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.quotes blockquote p, blockquote.quote p { color: var(--ink); font-size: 16px; line-height: 1.55; }
+.quotes blockquote p:last-child, blockquote.quote p:last-child { margin: 0; color: var(--ink); font-weight: 700; font-size: 15px; }
 .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; margin: 28px 0; }
-.quotes blockquote.quote { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.quotes blockquote { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
 
 .table-wrap { overflow-x: auto; margin: 18px 0 24px; }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
@@ -369,9 +369,9 @@ mark.todo { background: #ffab00; color: #1d1600; padding: 1px 6px; border-radius
 .duo-col p { color: var(--ink-2); }
 .tone-cream .duo-col p { color: var(--cream-text); font-weight: 500; }
 .kind-duo .quotes { grid-template-columns: 1fr; margin-top: 36px; }
-.tone-cream .kind-duo blockquote.quote, .kind-duo.tone-cream blockquote.quote { background: #fff; border-color: var(--cream-line); }
-.kind-duo.tone-cream blockquote.quote p { color: var(--forest); font-size: 18px; font-weight: 500; }
-.kind-duo.tone-cream blockquote.quote p:last-child { color: #6b6a68; font-size: 14px; }
+.kind-duo.tone-cream blockquote { background: #fff; border-color: var(--cream-line); }
+.kind-duo.tone-cream blockquote p { color: var(--forest); font-size: 18px; font-weight: 500; }
+.kind-duo.tone-cream blockquote p:last-child { color: #6b6a68; font-size: 14px; font-weight: 500; }
 @media (max-width: 760px) { .duo { grid-template-columns: 1fr; } }
 /* linked hero cards (services hub); first one highlighted as on the live site */
 a.hero-card { text-decoration: none; display: block; transition: border-color .15s, background .15s; }
@@ -380,3 +380,28 @@ a.hero-card:first-child { background: var(--accent); border-color: var(--accent)
 a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-card:first-child .hero-card-text { color: var(--bg); }
 .hero-cards:has(a.hero-card) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .band .container > ul.post-list { max-width: none; }
+
+/* Homepage "Two kinds of hard. One playbook." (live layout) */
+.playbook { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 30px; }
+.playbook-card { display: flex; flex-direction: column; background: linear-gradient(180deg, #0c5528 0%, #0b3a1c 55%, #133a1e 100%); border: 1px solid #2f6b3a; border-radius: 16px; padding: 16px; }
+.playbook-inner { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 26px 28px; margin-top: auto; }
+.playbook-inner h3 { font-size: 22px; margin-bottom: .5em; color: var(--ink); }
+.playbook-inner p { color: var(--muted); font-size: 15px; }
+.playbook-inner p:last-child { margin: 0; }
+.playbook-inner a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.playbook-inner a::after { content: ' \2192'; color: var(--accent); }
+.playbook-inner a:hover { color: var(--accent); }
+/* single-logo carousel: one logo at a time, cross-fading */
+.logo-carousel { position: relative; height: 170px; margin: 8px 0 16px; }
+.logo-carousel img { position: absolute; inset: 0; margin: auto; max-height: 96px; max-width: 70%; width: auto; height: auto; object-fit: contain; border-radius: 0; opacity: 0; animation: logo-cycle 15s infinite; }
+.logo-carousel img:nth-child(1) { animation-delay: 0s; }
+.logo-carousel img:nth-child(2) { animation-delay: 3s; }
+.logo-carousel img:nth-child(3) { animation-delay: 6s; }
+.logo-carousel img:nth-child(4) { animation-delay: 9s; }
+.logo-carousel img:nth-child(5) { animation-delay: 12s; }
+@keyframes logo-cycle { 0% { opacity: 0; } 4% { opacity: 1; } 18% { opacity: 1; } 22% { opacity: 0; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .logo-carousel img { animation: none; } .logo-carousel img:first-child { opacity: 1; } }
+@media (max-width: 760px) { .playbook { grid-template-columns: 1fr; } }
+.kind-quotes .container > p { max-width: 64ch; }
+.kind-results.tone-dark .result-card { border-color: var(--line); }
+.quotes blockquote p:last-child { font-weight: 700; }

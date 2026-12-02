@@ -54,15 +54,12 @@ We built our playbook in markets where ads are restricted and competition is fie
 - **700+** growth campaigns
 - **10 yrs** in restricted ad industries
 
-## If your customers search locally, we make you the obvious choice
+## Two kinds of hard. One playbook.
 
-![VETS Junk Removal logo](/assets/images/logos/vets-junk-removal.png) ![K9 Nanni logo](/assets/images/logos/k9-nanni.png) ![Big Buck Gun Shop logo](/assets/images/logos/big-buck-gun-shop.png) ![English Rentals logo](/assets/images/logos/english-rentals.png) ![InkBlasters logo](/assets/images/logos/inkblasters.png)
-
-Home services, contractors, retailers, and professional services all win or lose in the same place: the map pack, the first page of search, and the reviews a buyer reads before calling. Our growth system is proven in competitive categories and works for any business serious about growing. See how it works for [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/).
-
-Terrayn is also a dispensary marketing company with 10 years in cannabis; that work lives on our [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) page.
-
-[Explore Local Growth](/industries/local-growth-stage-businesses/)
+<div class="playbook">
+<div class="playbook-card"><div class="logo-carousel" aria-label="Cannabis and regulated brand clients"><img src="/assets/images/logos/higher-love.png" alt="Higher Love logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/cloud-cannabis.png" alt="Cloud Cannabis logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/timber-cannabis.png" alt="Timber Cannabis logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/native-roots.png" alt="Native Roots logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/key-cannabis.png" alt="Key Cannabis logo" width="240" height="96" loading="lazy"></div><div class="playbook-inner"><h3>Cannabis &amp; Regulated Brands</h3><p>No paid ads. Saturated local markets. Rules that change monthly. As a dispensary marketing company, we've launched 700+ dispensary campaigns by winning where it counts.</p><p><a href="/industries/cannabis-regulated-brands/">Explore Cannabis Growth</a></p></div></div>
+<div class="playbook-card"><div class="logo-carousel" aria-label="Local and growth-stage clients"><img src="/assets/images/logos/k9-nanni.png" alt="K9 Nanni logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/big-buck-gun-shop.png" alt="Big Buck Gun Shop logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/vets-junk-removal.png" alt="VETS Junk Removal logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/english-rentals.png" alt="English Rentals logo" width="240" height="96" loading="lazy"><img src="/assets/images/logos/inkblasters.png" alt="InkBlasters logo" width="240" height="96" loading="lazy"></div><div class="playbook-inner"><h3>Local and Growth Stage Companies</h3><p>If your customers search locally, we make you the obvious choice. Our growth system is proven in competitive categories &amp; works for any business serious about growing.</p><p><a href="/industries/local-growth-stage-businesses/">Explore Local Growth</a></p></div></div>
+</div>
 
 ## We grow businesses in the places growth is hardest.
 
@@ -153,16 +150,16 @@ Bloom Montana, a 13-store retail chain, worked with us from 2022 to 2024. Across
 
 ## Called Partners For a Reason
 
-Terrayn isn't just a marketing vendor. We're growth partners. We get inside the business and help you grow it as if it were our own.
-
-> "TRUE PARTNERS. Terrayn does a phenomenal job and always goes above and beyond to ensure you're getting the value you pay for. Easy to work with and extremely solution-oriented. Thank you!"
->
-> Alex Thomas, Bloom Montana
-
-> "My Terrayn team is a dream. They are constantly finding ways to improve our sites and bring new recommendations to the table."
->
-> David Craig, From The Earth
+Terrayn isn't just a marketing vendor, we're growth partners. We inject ourselves into the business and help you grow it as if it was our own.
 
 > "Excellent partner! We couldn't be more pleased with the results Terrayn have given us. We look forward to the continued partnership and highly recommend the level of service Terrayn provides!"
 >
-> Nick Hughes, Rair Cannabis Co.
+> Nick Hughes
+
+> "My Terrayn team is a dream. They are constantly finding ways to improve our sites and bring new recommendations to the table."
+>
+> David Craig
+
+> "TRUE PARTNERS. Terrayn does a phenomenal job and always goes above and beyond to ensure you're getting the value you pay for. Easy to work with and extremely solution-oriented. Thank you!"
+>
+> Alex Thomas

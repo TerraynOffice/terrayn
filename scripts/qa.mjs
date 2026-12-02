@@ -20,8 +20,9 @@ const LOCAL_EXEMPT = { '/industries/local-growth-stage-businesses/': 6 };
 const SKIP = new Set(['/404.html']);
 // Industry-agnostic pages (Kevin, Dec 2 2026): cannabis lives on its own industry page, case studies, and posts.
 // Links to the cannabis page and testimonial attributions don't count; the homepage keeps one
-// "dispensary marketing company" sentence to hold that ranking.
-const AGNOSTIC = { '/': 2, '/services/': 0, '/industries/': 3, // hub keeps the one card that is the door to the cannabis page
+// "dispensary marketing company" sentence to hold that ranking, plus the live
+// "Two kinds of hard" card for cannabis (Kevin, Dec 2 2026).
+const AGNOSTIC = { '/': 8, '/services/': 0, '/industries/': 3, // hub keeps the one card that is the door to the cannabis page
   '/strategy-session/': 0, '/faq/': 0, '/who-we-are/': 0,
   '/contact/': 0, '/pricing/': 0, '/careers/': 0 };
 

@@ -350,7 +350,8 @@ export default function rehypeTerrayn() {
       for (let k = 0; k < sections.length - 1; k++) {
         const a = sections[k], b = sections[k + 1];
         if (k + 1 === sections.length - 1 && hasCalendar(b.body)) continue;
-        if (textOnly(a) && textOnly(b) && !a.body.some((n) => isEl(n, 'blockquote'))) {
+        const noDuo = (x) => /results?|success stor|^proof$/i.test(toString(x.h2).trim());
+        if (textOnly(a) && textOnly(b) && !a.body.some((n) => isEl(n, 'blockquote')) && b.body.filter((n) => isEl(n, 'blockquote')).length <= 1 && !noDuo(a) && !noDuo(b)) {
           const quotes = b.body.filter((n) => isEl(n, 'blockquote'));
           const colB = b.body.filter((n) => !isEl(n, 'blockquote'));
           sections.splice(k, 2, { h2: a.h2, duo: [a, { h2: b.h2, body: colB }], quotes, body: [] });
@@ -394,7 +395,7 @@ export default function rehypeTerrayn() {
         else if (s.faq) { kind = 'faq'; tone = 'dark'; }
         else if (h3s.length >= 3 && h3s.length <= 6 && h3s.every((x) => /^\d+\.\s/.test(toString(x)))) { kind = 'steps'; tone = 'dark'; }
         else if (h3s.length === 3 && h3s.some((x) => /^what (it is|you get)$/i.test(toString(x).trim()))) { kind = 'triad'; tone = 'cream'; }
-        else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; tone = 'cream'; }
+        else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; }
         else if (hasQuotes) { kind = 'quotes'; tone = 'cream'; }
         else if (soloImg && !h3s.length) { kind = 'split'; }
         if (!tone) tone = prevTone === 'dark' ? 'cream' : 'dark';
