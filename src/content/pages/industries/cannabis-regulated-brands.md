@@ -36,11 +36,13 @@ cta_block:
 
 Cannabis & Regulated Industries
 
-# Dominate your Local Cannabis Market
+# <span class="hl">Dominate your</span> Local Cannabis Market
 
 Terrayn builds ROI-generating marketing systems, SEO, web, and reputation for dispensaries and brands ready to lead, not follow.
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+
+![Dispensary growth dashboard](/assets/images/2026/10/Image-1.webp)
 
 ## By the numbers
 

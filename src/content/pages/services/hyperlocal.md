@@ -76,6 +76,8 @@ Ongoing tracking of rankings and local traffic, with adjustments to improve resu
 
 ## Track the true impact with both clicks and transactions
 
+![Transactions and total revenue tracked over time](/assets/images/2026/10/hyperlocal_revenue-transactions.webp)
+
 Rankings are only useful if they turn into customers. Every HyperLocal program is built on solid SEO and tied to real-world results: calls, direction requests, bookings, and sales.
 
 We connect Google Analytics 4 and conversion tracking to your site, so you can see which searches and which locations bring in revenue. Mobile is where people discover, compare, and review local businesses, so we manage your presence on every surface they use.

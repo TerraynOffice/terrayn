@@ -37,15 +37,22 @@ cta_block:
   embed_on: /strategy-session/
 ---
 
-Growth marketing for local businesses
+Growth marketing partners for local businesses
 
-# Growth Partners For Businesses in Hard Markets
+# <span class="hl">Growth Partners</span> For Businesses in Hard Markets
 
 We built our playbook in markets where ads are restricted and competition is fierce. Now we use it to grow local and growth-stage businesses everywhere.
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [Explore Local Growth](/industries/local-growth-stage-businesses/) [See our services](/services/)
 
 ![Growth dashboard showing a rising market growth index across eight quarters](/assets/images/home/growth-dashboard.webp)
+
+## By the numbers
+
+- **4.7/5** Google rating
+- **$100M+** influenced sales
+- **700+** growth campaigns
+- **10 yrs** in restricted ad industries
 
 ## If your customers search locally, we make you the obvious choice
 
@@ -140,10 +147,6 @@ We deploy HyperLocal SEO, conversion, content systems, and retention tuned to yo
 We track revenue impact monthly, double down on what's working, and grow the asset, not the ad bill.
 
 ## Proof
-
-- **$100M+** influenced sales
-- **700+** growth campaigns
-- **10 yrs** in restricted ad industries
 
 Bloom Montana, a 13-store retail chain, worked with us from 2022 to 2024. Across all 13 stores, Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%.
 

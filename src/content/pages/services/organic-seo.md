@@ -73,6 +73,8 @@ Rank, traffic, and conversion tracking each month, with the plan adjusted to wha
 
 ## Rankings are the lead indicator. Revenue is the result.
 
+![Keyword rankings improving over time](/assets/images/2026/10/rankings_terrayn-site.webp)
+
 We report organic performance the way you run the business: sessions, leads, bookings, and attributed orders, not just positions on a page.
 
 ## For local businesses

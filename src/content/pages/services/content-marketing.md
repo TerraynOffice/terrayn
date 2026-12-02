@@ -72,6 +72,8 @@ Track rankings, traffic, and assisted conversions, then double down on what perf
 
 ## Content that earns traffic and keeps earning it
 
+![Organic search impressions rising after new content](/assets/images/2026/10/organic-impressions_terrayn-site.webp)
+
 Each article is tracked from publish to pageview to lead or order, so you know which topics bring customers in. Content and [Organic SEO](/services/organic-seo/) work as one program: we pick topics from search data and write the pages that earn the rankings. You can see our own approach on the [Terrayn Growth Blog](/blog/).
 
 ## Content marketing results

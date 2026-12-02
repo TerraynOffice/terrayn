@@ -83,6 +83,8 @@ Post-launch monitoring of speed, conversions, and revenue, with improvements as 
 
 ## A site that converts users and proves it
 
+![Website revenue tracking in Google Analytics 4](/assets/images/2026/10/revenue-tracking_terrayn-site.webp)
+
 Every Terrayn build ships with Google Analytics 4 and revenue attribution, so you see how many sessions turn into sales or leads, by page and by location. A site that pairs with [HyperLocal](/services/hyperlocal/) turns map clicks into booked jobs, and a store that pairs with [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/) turns visits into orders.
 
 ## Web design results

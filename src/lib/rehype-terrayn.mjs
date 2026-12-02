@@ -19,6 +19,7 @@ import { toString } from 'hast-util-to-string';
 import { h } from 'hastscript';
 import { CALENDAR_URL, CTA_LABEL } from '../config/site.ts';
 import { laneFor, isPost, CTA_LINES } from './lanes.mjs';
+import { icon, iconFor } from './icons.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -207,6 +208,7 @@ export default function rehypeTerrayn() {
       eyebrow = cls(kids[0], 'eyebrow');
       i = 1;
     }
+    if (!eyebrow && post) eyebrow = h('p', { className: ['eyebrow'] }, lane === 'cannabis' ? 'Cannabis Marketing' : 'Local Growth');
     const h1 = kids.findIndex((n) => isEl(n, 'h1'));
     const firstH2 = kids.findIndex((n) => isEl(n, 'h2'));
     const heroEnd = firstH2 === -1 ? kids.length : firstH2;
@@ -230,6 +232,30 @@ export default function rehypeTerrayn() {
     for (const n of rest) {
       if (isEl(n, 'h2')) sections.push({ h2: n, body: [] });
       else if (sections.length) sections[sections.length - 1].body.push(n);
+    }
+
+    // Hero cards: a first section that is only a list of "**Title:** text" items moves into
+    // the hero's right column as icon cards (live service-page hero).
+    let heroCards = null;
+    if (!article && sections.length) {
+      const b = sections[0].body.filter((n) => !isWs(n));
+      if (b.length === 1 && isEl(b[0], 'ul') && !isStatList(b[0])) {
+        const lis = b[0].children.filter((k) => isEl(k, 'li'));
+        const ok = lis.length >= 2 && lis.length <= 6 && lis.every((li) => { const f = (isEl(li.children[0], 'p') ? li.children[0].children : li.children).find((k) => !isWs(k)); return isEl(f, 'strong'); });
+        if (ok) {
+          heroCards = h('div', { className: ['hero-cards'] }, lis.map((li) => {
+            const flat = isEl(li.children[0], 'p') ? li.children[0].children : li.children;
+            const st = flat.find((k) => isEl(k, 'strong'));
+            const t = toString(st).replace(/:\s*$/, '');
+            const link = st.children.find((k) => isEl(k, 'a'));
+            const rest = flat.filter((k) => k !== st).map((r) => (r.type === 'text' ? { ...r, value: r.value.replace(/^\s*[:–-]?\s*/, '') } : r));
+            const d = rest.length && rest[0].type === 'text' ? [{ ...rest[0], value: rest[0].value.charAt(0).toUpperCase() + rest[0].value.slice(1) }, ...rest.slice(1)] : rest;
+            const parts = [icon(iconFor(t)), h('p', { className: ['hero-card-title'] }, t), h('p', { className: ['hero-card-text'] }, d)];
+            return link ? h('a', { className: ['hero-card', 'is-link'], href: link.properties.href }, parts) : h('div', { className: ['hero-card'] }, parts);
+          }));
+          sections.shift();
+        }
+      }
     }
 
     // FAQ extraction (FAQPage JSON-LD must equal the visible text, content brief §3.6).
@@ -284,8 +310,9 @@ export default function rehypeTerrayn() {
       if (img) heroNodes.push(h('figure', { className: ['post-hero-img'] }, [h('img', { src: img, alt: fm.hero_alt || m.alt || '', width: m.w, height: m.h, loading: 'eager', fetchpriority: 'high', decoding: 'async' })]));
     }
     const heroText = h('div', { className: ['hero-text'] }, [eyebrow, ...heroNodes].filter(Boolean));
-    const hero = h('header', { className: ['hero', heroImg ? 'hero-split' : '', article ? 'hero-article' : ''].filter(Boolean) }, [
-      h('div', { className: ['container', 'hero-grid'] }, [heroText, heroImg ? h('figure', { className: ['hero-figure'] }, [heroImg]) : null].filter(Boolean)),
+    const side = heroImg ? h('figure', { className: ['hero-figure'] }, [heroImg]) : heroCards;
+    const hero = h('header', { className: ['hero', side ? 'hero-split' : '', article ? 'hero-article' : '', post ? 'hero-post' : ''].filter(Boolean) }, [
+      h('div', { className: ['container', 'hero-grid'] }, [heroText, side].filter(Boolean)),
     ]);
 
     // ---------- body ----------
@@ -302,27 +329,156 @@ export default function rehypeTerrayn() {
           col.children.push(ctaBlock(post ? CTA_LINES.blogInline[lane] : CTA_LINES.mid[lane], slug === '/lsa-ads/' ? 'Book an LSA Review' : CTA_LABEL, 'cta-mid'));
         }
       });
-      if (post && toc.length >= 4) {
-        col.children.unshift(h('details', { className: ['toc'] }, [
-          h('summary', 'On this page'),
-          h('ol', toc.map((t) => h('li', [h('a', { href: '#' + t.id }, t.text)]))),
-        ]));
-      }
-      out.push(h('div', { className: ['container', 'article-body'] }, [col]));
+      const tocNav = toc.length >= 3 ? h('nav', { className: ['toc-side'], ariaLabel: 'On this page' }, [
+        h('p', { className: ['toc-title'] }, 'On This Page'),
+        h('ol', toc.filter((t) => !/^keep reading$/i.test(t.text)).map((t) => h('li', [h('a', { href: '#' + t.id }, t.text)]))),
+      ]) : null;
+      out.push(h('div', { className: ['article-wrap'] }, [
+        h('div', { className: ['container', 'article-body', tocNav ? 'has-toc' : ''].filter(Boolean) }, [tocNav, col].filter(Boolean)),
+      ]));
     } else {
+      // Section kinds mirror the live site's page patterns (Dec 2026 design):
+      // cream and dark bands, numbered process steps, white result cards, FAQ accordions
+      // with a "Pairs well with" card, image/text splits and a light-green closing band.
+      const h3sOf = (b) => b.filter((n) => isEl(n, 'h3'));
+      let prevTone = 'dark';
+      let pairs = null;
+      const pairsIdx = sections.findIndex((s) => /^pairs well with/i.test(toString(s.h2).trim()));
+      if (pairsIdx > 0 && sections[pairsIdx - 1].faq) { pairs = sections[pairsIdx]; sections.splice(pairsIdx, 1); }
+      // Two short text-only sections in a row sit side by side (live "The problem / Our approach").
+      const textOnly = (s) => !s.faq && s.body.filter((n) => !isWs(n)).every((n) => isEl(n, 'p') && !linksOnly(n) && !heroImage(n) && !imagesOnly(n) || isEl(n, 'blockquote')) && s.body.filter((n) => isEl(n, 'p')).length <= 3 && s.body.some((n) => isEl(n, 'p'));
+      for (let k = 0; k < sections.length - 1; k++) {
+        const a = sections[k], b = sections[k + 1];
+        if (k + 1 === sections.length - 1 && hasCalendar(b.body)) continue;
+        if (textOnly(a) && textOnly(b) && !a.body.some((n) => isEl(n, 'blockquote'))) {
+          const quotes = b.body.filter((n) => isEl(n, 'blockquote'));
+          const colB = b.body.filter((n) => !isEl(n, 'blockquote'));
+          sections.splice(k, 2, { h2: a.h2, duo: [a, { h2: b.h2, body: colB }], quotes, body: [] });
+        }
+      }
       sections.forEach((s, idx) => {
+        if (s.duo) {
+          const tone = prevTone === 'dark' ? 'cream' : 'dark';
+          prevTone = tone;
+          const cols = s.duo.map((c) => { c.h2.tagName = 'h2'; return h('div', { className: ['duo-col'] }, [c.h2, ...decorate(c.body)]); });
+          const qs = s.quotes.length ? decorate(s.quotes) : [];
+          out.push(h('section', { className: ['band', `tone-${tone}`, 'kind-duo'], 'aria-labelledby': s.h2.properties.id }, [
+            h('div', { className: ['container'] }, [h('div', { className: ['duo'] }, cols), ...qs]),
+          ]));
+          return;
+        }
+        const title = toString(s.h2).trim();
         let body = decorate(s.body);
-        const h3s = body.filter((n) => isEl(n, 'h3')).length;
-        const longText = body.some((n) => isEl(n, 'p') && toString(n).length > 600);
-        if ((h3s >= 2 && !longText) || s.faq) body = cardify(body);
+        const h3s = h3sOf(body);
         const isLast = idx === sections.length - 1;
         const endsWithCta = isLast && !s.faq && hasCalendar(s.body.slice(-2));
-        if (endsWithCta) fm.endsWithCta = true;
-        const variant = endsWithCta
-          ? ['band', 'end-cta', 'band-end']
-          : ['band', idx % 2 === 0 ? 'band-a' : 'band-b', s.faq ? 'faq' : '', h3s >= 2 ? 'has-cards' : ''].filter(Boolean);
-        out.push(h('section', { className: variant, 'aria-labelledby': s.h2.properties.id }, [
-          h('div', { className: ['container'] }, [s.h2, ...body]),
+        if (endsWithCta) {
+          fm.endsWithCta = true;
+          out.push(h('section', { className: ['band', 'end-cta', 'band-end'], 'aria-labelledby': s.h2.properties.id }, [
+            h('div', { className: ['container', 'end-cta-row'] }, [
+              h('div', { className: ['end-cta-text'] }, [s.h2, ...body.filter((n) => !(isEl(n, 'p') && (n.properties.className || []).includes('cta-actions')))]),
+              ...body.filter((n) => isEl(n, 'p') && (n.properties.className || []).includes('cta-actions')),
+            ]),
+          ]));
+          return;
+        }
+        const stats = body.filter((n) => isEl(n, 'div') && (n.properties.className || []).includes('stats'));
+        const onlyStats = stats.length === 1 && body.length === 1;
+        const hasLogos = body.some((n) => isEl(n, 'div') && (n.properties.className || []).includes('logos'));
+        const hasQuotes = body.some((n) => isEl(n, 'div') && (n.properties.className || []).includes('quotes'));
+        const soloImg = body.find((n) => isEl(n, 'p') && heroImage(n));
+        let kind = 'default';
+        let tone = null;
+        if (onlyStats) { kind = 'statband'; tone = 'cream'; }
+        else if (hasLogos) { kind = 'logos'; tone = 'dark'; }
+        else if (s.faq) { kind = 'faq'; tone = 'dark'; }
+        else if (h3s.length >= 3 && h3s.length <= 6 && h3s.every((x) => /^\d+\.\s/.test(toString(x)))) { kind = 'steps'; tone = 'dark'; }
+        else if (h3s.length === 3 && h3s.some((x) => /^what (it is|you get)$/i.test(toString(x).trim()))) { kind = 'triad'; tone = 'cream'; }
+        else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; tone = 'cream'; }
+        else if (hasQuotes) { kind = 'quotes'; tone = 'cream'; }
+        else if (soloImg && !h3s.length) { kind = 'split'; }
+        if (!tone) tone = prevTone === 'dark' ? 'cream' : 'dark';
+        prevTone = tone;
+
+        let inner;
+        if (kind === 'steps') {
+          const steps = [];
+          let cur = null;
+          for (const n of body) {
+            if (isEl(n, 'h3')) {
+              const m = toString(n).match(/^(\d+)\.\s*(.*)$/);
+              n.children = [{ type: 'text', value: m[2] }];
+              cur = h('li', { className: ['step'] }, [h('span', { className: ['step-num'] }, m[1]), n]);
+              steps.push(cur);
+            } else if (cur) cur.children.push(n);
+          }
+          const lead = body.slice(0, Math.max(0, body.findIndex((k) => isEl(k, 'h3') || (isEl(k, 'li') && (k.properties.className || []).includes('step')))));
+          inner = [s.h2, ...lead.filter((n) => !isEl(n, 'h3')), h('ol', { className: ['steps'] }, steps)];
+        } else if (kind === 'triad') {
+          inner = [s.h2, ...cardify(body)];
+          inner.forEach((n) => { if (isEl(n, 'div') && (n.properties.className || []).includes('cards')) cls(n, 'triad'); });
+        } else if (kind === 'results') {
+          const groups = h3s.length ? cardify(body) : [h('div', { className: ['cards'] }, [h('div', { className: ['card'] }, body)])];
+          inner = [s.h2];
+          for (const g of groups) {
+            if (!(isEl(g, 'div') && (g.properties.className || []).includes('cards'))) { inner.push(g); continue; }
+            for (const card of g.children) {
+              const hd = card.children.find((k) => isEl(k, 'h3'));
+              const rest = card.children.filter((k) => k !== hd);
+              const statsIn = rest.find((k) => isEl(k, 'div') && (k.properties.className || []).includes('stats'));
+              const txt = rest.map((k) => toString(k)).join(' ');
+              const big = (hd && /^[$+\d]/.test(toString(hd).trim()) && toString(hd).trim().length <= 12) ? toString(hd).trim() : (hd && /^[$+\d]/.test(toString(hd).trim())) ? (toString(hd).match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|\d+X\+|\d+\s?→\s?\d+/) || [null])[0] : (txt.match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|\d+X\+|\d+\s?→\s?\d+/) || [null])[0];
+              const eyebrowTxt = title.toUpperCase() + (hd && !/^[$+\d]/.test(toString(hd).trim()) ? ' · ' + toString(hd).trim() : '');
+              inner.push(h('div', { className: ['result-card'] }, [
+                big && !statsIn ? h('div', { className: ['result-big'] }, [h('span', { className: ['result-num'] }, big)]) : null,
+                h('div', { className: ['result-text'] }, [h('p', { className: ['result-eyebrow'] }, eyebrowTxt), ...rest]),
+              ].filter(Boolean)));
+            }
+          }
+          s.h2.properties.className = ['sr-only'];
+        } else if (kind === 'faq') {
+          const items = [];
+          let cur = null;
+          for (const n of body) {
+            if (isEl(n, 'h3')) { cur = h('details', { className: ['acc'] }, [h('summary', [toString(n)]), h('div', { className: ['acc-body'] }, [])]); items.push(cur); }
+            else if (cur) cur.children[1].children.push(n);
+          }
+          if (items[0]) items[0].properties.open = true;
+          const lead = body.filter((n) => body.indexOf(n) < body.findIndex((k) => isEl(k, 'h3')));
+          const main = h('div', { className: ['faq-main'] }, [s.h2, ...lead, ...items]);
+          let aside = null;
+          if (pairs) {
+            const pb = decorate(pairs.body);
+            pb.forEach((n) => { if (isEl(n, 'ul')) cls(n, 'dots'); });
+            aside = h('aside', { className: ['pairs-card'] }, [
+              h('p', { className: ['pairs-eyebrow'] }, 'Pairs well with'),
+              h('p', { className: ['pairs-title'] }, 'Most partners also run:'),
+              ...pb,
+              h('p', { className: ['cta-actions'] }, [ctaButton(CTA_LABEL)]),
+            ]);
+            pairs = null;
+          }
+          inner = [h('div', { className: aside ? ['faq-grid'] : ['faq-grid', 'faq-solo'] }, [main, aside].filter(Boolean))];
+        } else if (kind === 'split') {
+          const img = soloImg.children.find((k) => isEl(k, 'img'));
+          const text = body.filter((n) => n !== soloImg);
+          inner = [h('div', { className: ['split'] }, [h('figure', { className: ['split-figure'] }, [img]), h('div', { className: ['split-text'] }, [s.h2, ...text])])];
+        } else if (kind === 'statband') {
+          s.h2.properties.className = ['sr-only'];
+          inner = [s.h2, ...body];
+        } else {
+          if ((h3s.length >= 2 && !body.some((n) => isEl(n, 'p') && toString(n).length > 600)) || s.faq) body = cardify(body);
+          inner = [s.h2, ...body];
+        }
+        // Icons on card titles (live site style).
+        inner.forEach((n) => visit(n, 'element', (e) => {
+          if (e.tagName === 'div' && (e.properties.className || []).includes('card') && !(e.properties.className || []).includes('no-ico')) {
+            const hd = e.children.find((k) => isEl(k, 'h3'));
+            if (hd && kind !== 'triad') e.children.unshift(icon(iconFor(toString(hd))));
+          }
+        }));
+        out.push(h('section', { className: ['band', `tone-${tone}`, `kind-${kind}`], 'aria-labelledby': s.h2.properties.id }, [
+          h('div', { className: ['container'] }, inner),
         ]));
       });
     }

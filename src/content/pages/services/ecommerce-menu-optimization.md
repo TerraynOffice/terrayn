@@ -74,6 +74,8 @@ Track conversion rate, average order value, and revenue by source, then keep wor
 
 ## Measured where it matters: at the register
 
+![Online transactions and total revenue tracked over time](/assets/images/2026/10/hyperlocal_revenue-transactions.webp)
+
 Because we connect Google Analytics 4 to your menu or store provider, every optimization is judged by orders and revenue, not page views. Often the fastest win is the site around the store, which is where [Website Design & Development](/services/website-design-development/) comes in.
 
 ## For local businesses

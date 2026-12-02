@@ -144,9 +144,11 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     </main>
     {endCta && (
       <section class="end-cta" aria-labelledby="end-cta-title">
-        <div class="container">
-          <h2 id="end-cta-title">{endCta.heading}</h2>
-          {endCta.line && <p>{endCta.line}</p>}
+        <div class="container end-cta-row">
+          <div class="end-cta-text">
+            <h2 id="end-cta-title">{endCta.heading}</h2>
+            {endCta.line && <p>{endCta.line}</p>}
+          </div>
           <p class="cta-actions"><a class="btn btn-primary" href={CALENDAR_URL} rel="noopener">{endCta.label || CTA_LABEL}</a></p>
         </div>
       </section>

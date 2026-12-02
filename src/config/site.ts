@@ -77,10 +77,17 @@ export const NAV: NavItem[] = [
       { label: 'FAQ', href: '/faq/' },
     ],
   },
-  { label: 'Who We Are', href: '/who-we-are/' },
-  { label: 'Partners', href: '/partners/' },
-  { label: 'Pricing', href: '/pricing/' },
-  { label: 'Contact', href: '/contact/' },
+  {
+    label: 'About',
+    href: '/who-we-are/',
+    children: [
+      { label: 'Who We Are', href: '/who-we-are/' },
+      { label: 'Partners', href: '/partners/' },
+      { label: 'Pricing', href: '/pricing/' },
+      { label: 'Careers', href: '/careers/' },
+      { label: 'Contact', href: '/contact/' },
+    ],
+  },
 ];
 
 export const SERVICES = NAV[0].children!;

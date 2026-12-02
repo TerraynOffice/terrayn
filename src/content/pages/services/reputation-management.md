@@ -74,6 +74,8 @@ Monthly reporting on rating, volume, sentiment, and their effect on local rankin
 
 ## Better reviews, better rankings, more visits
 
+![Google review volume and rating growth](/assets/images/2026/10/reviews_terrayn-site.webp)
+
 Review signals feed directly into your local rankings, so reputation work shows up as more visibility in the map results and more clicks for directions and calls. It works hand in hand with [HyperLocal](/services/hyperlocal/), and the best time to ask for a review is right after a good experience, which is where [SMS & Loyalty Programs](/services/sms-loyalty-programs/) help.
 
 Your Google Business Profile is where most of those reviews live. Read [Why your Google Business Profile is your biggest asset](/why-your-google-business-profile-is-your-biggest-asset/).

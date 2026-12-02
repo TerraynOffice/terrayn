@@ -72,6 +72,8 @@ Track enrollment, redemption, SMS-attributed revenue, and repeat rate, and refin
 
 ## Every text tied to a transaction
 
+![Revenue attributed to loyalty and SMS campaigns](/assets/images/2026/10/loyalty-revenue_terrayn-site.webp)
+
 With platform and POS integrations, we report loyalty and SMS performance in revenue, so you know which campaigns pay for themselves. Texts also drive reviews: a request sent after a good visit is the easiest review you'll get, which ties this work to [Reputation Management](/services/reputation-management/).
 
 ## For local businesses

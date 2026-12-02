@@ -46,6 +46,15 @@ Former marketing managers, operators, and digital specialists. We build ROI-driv
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
+## Services at a glance
+
+- **[HyperLocal & Local SEO](/services/hyperlocal/):** own "near me" and Maps
+- **[Organic SEO](/services/organic-seo/):** rank for what buyers search
+- **[Website Design & Dev](/services/website-design-development/):** storefronts that convert 24/7
+- **[Content Marketing](/services/content-marketing/):** SEO copy that educates and sells
+- **[eCommerce & Menu](/services/ecommerce-menu-optimization/):** fewer clicks to checkout
+- **[Reputation Management](/services/reputation-management/):** earn and answer reviews
+
 ## Our suite of growth services
 
 Eight services that work as one system. Most partners start with HyperLocal and add the rest as the numbers justify it.

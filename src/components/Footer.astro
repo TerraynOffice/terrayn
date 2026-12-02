@@ -19,11 +19,6 @@ const year = 2026;
         <a href={`tel:${CONTACT.phoneE164}`}>{CONTACT.phoneDisplay}</a><br />
         {CONTACT.street}<br />{CONTACT.city}, {CONTACT.region} {CONTACT.postalCode}
       </address>
-      <ul class="socials" aria-label="Terrayn on social media">
-        {SOCIALS.map((s) => (
-          <li><a href={s.url} rel="noopener" aria-label={`Terrayn on ${s.name}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icons[s.name]} /></svg></a></li>
-        ))}
-      </ul>
     </div>
     {FOOTER_COLUMNS.map((col) => (
       <nav aria-label={col.title}>
@@ -33,7 +28,11 @@ const year = 2026;
     ))}
   </div>
   <div class="container footer-bottom">
-    <span>© {year} · {LEGAL_NAME} All rights reserved</span>
-    <ul>{LEGAL_LINKS.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    <p class="footer-legal">© {year} | {LEGAL_NAME} All rights reserved{LEGAL_LINKS.map((l) => <> | <a href={l.href}>{l.label}</a></>)}</p>
+    <ul class="socials" aria-label="Terrayn on social media">
+      {SOCIALS.map((s) => (
+        <li><a href={s.url} rel="noopener" aria-label={`Terrayn on ${s.name}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icons[s.name]} /></svg></a></li>
+      ))}
+    </ul>
   </div>
 </footer>

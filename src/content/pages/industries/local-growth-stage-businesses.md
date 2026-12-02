@@ -32,11 +32,13 @@ cta_block:
 
 Local & Growth-Stage Businesses
 
-# Growth partnerships for services companies
+# <span class="hl">Growth partnerships</span> for services companies
 
 Waste removal, radon mitigation, concrete, and contractors: when a homeowner searches, you have one shot to be the obvious call.
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+
+![A Terrayn client in front of his service truck](/assets/images/2026/10/image-4.webp)
 
 ## How we grow businesses online
 
