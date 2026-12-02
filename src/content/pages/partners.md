@@ -61,6 +61,8 @@ Reporting integration. Every client gets a live dashboard with rankings, Google 
 
 ### Revenue Kit
 
+![Revenue Kit logo](/assets/images/partners/revenuekit.png)
+
 Commerce media and attribution. Tooling that connects marketing spend to in-store sales. [Visit Revenue Kit](https://www.revenuekit.com/)
 
 ## Why partner with Terrayn
