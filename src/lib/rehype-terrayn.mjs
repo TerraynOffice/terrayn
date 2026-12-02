@@ -62,10 +62,10 @@ function ctaButton(label, href = CALENDAR_URL, variant = 'primary') {
   return h('a', props, label);
 }
 
-function ctaBlock(line, label = CTA_LABEL, extraClass = '') {
+function ctaBlock(line, label = CTA_LABEL, extraClass = '', href = CALENDAR_URL) {
   return h('div', { className: ['cta-inline', extraClass].filter(Boolean) }, [
     line ? h('p', { className: ['cta-line'] }, line) : null,
-    h('p', { className: ['cta-actions'] }, [ctaButton(label)]),
+    h('p', { className: ['cta-actions'] }, [ctaButton(label, href)]),
   ].filter(Boolean));
 }
 
@@ -293,7 +293,13 @@ export default function rehypeTerrayn() {
     });
     if (heroImg) { heroImg.properties.loading = 'eager'; heroImg.properties.fetchpriority = 'high'; }
     heroNodes = decorate(heroNodes);
-    if (!hasCalendar(heroNodes) && !post) {
+    // Page-specific hero buttons that replace the calendar CTA (Kevin, Dec 2 2026).
+    const HERO_OVERRIDE = {
+      '/careers/': { label: 'Interested in Joining the Team', href: 'mailto:kevin.haller@terrayn.com?subject=' + encodeURIComponent('Interested in Joining the Team') },
+    };
+    if (HERO_OVERRIDE[slug] && !post) {
+      heroNodes.push(ctaBlock(null, HERO_OVERRIDE[slug].label, 'cta-hero', HERO_OVERRIDE[slug].href));
+    } else if (!hasCalendar(heroNodes) && !post) {
       heroNodes.push(ctaBlock(CTA_LINES.hero[lane], slug.startsWith('/lsa-ads/') ? 'Book an LSA Review' : CTA_LABEL, 'cta-hero'));
     }
     // Post meta (date line) and featured image, from frontmatter or src/data/posts.json.
