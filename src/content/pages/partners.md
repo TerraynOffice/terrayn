@@ -79,10 +79,6 @@ Send us a business; we send you a business. We direct our clients to partners wh
 
 Our strategists get certified on your product, so your customers get an agency that knows the tool.
 
-> "TRUE PARTNERS. Terrayn does a phenomenal job and always goes above and beyond to ensure you're getting the value you pay for. Easy to work with and extremely solution-oriented."
->
-> Alex Thomas, Bloom Montana
-
 ## Think we can help each other?
 
 We review your platform and our shared customer base, set up a 30-minute intro call, and build a referral, integration, or content plan together. Prefer email? Write to Kevin Haller at [kevin.haller@terrayn.com](mailto:kevin.haller@terrayn.com).
