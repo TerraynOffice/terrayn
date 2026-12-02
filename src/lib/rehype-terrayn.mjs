@@ -291,6 +291,12 @@ export default function rehypeTerrayn() {
       if (!heroImg && heroImage(n) && !article) { heroImg = n.children.find((k) => isEl(k, 'img')); return false; }
       return true;
     });
+    // Raw <div class="hero-aside"> in the hero becomes the right column (Dutchie partner page).
+    let heroAside = null;
+    heroNodes = heroNodes.filter((n) => {
+      if (!heroAside && ((isEl(n, 'div') && (n.properties.className || []).includes('hero-aside')) || (n.type === 'raw' && /class="hero-aside/.test(n.value)))) { heroAside = n; return false; }
+      return true;
+    });
     if (heroImg) { heroImg.properties.loading = 'eager'; heroImg.properties.fetchpriority = 'high'; }
     heroNodes = decorate(heroNodes);
     // Page-specific hero buttons that replace the calendar CTA (Kevin, Dec 2 2026).
@@ -316,7 +322,7 @@ export default function rehypeTerrayn() {
       if (img) heroNodes.push(h('figure', { className: ['post-hero-img'] }, [h('img', { src: img, alt: fm.hero_alt || m.alt || '', width: m.w, height: m.h, loading: 'eager', fetchpriority: 'high', decoding: 'async' })]));
     }
     const heroText = h('div', { className: ['hero-text'] }, [eyebrow, ...heroNodes].filter(Boolean));
-    const side = heroImg ? h('figure', { className: ['hero-figure'] }, [heroImg]) : heroCards;
+    const side = heroAside || (heroImg ? h('figure', { className: ['hero-figure'] }, [heroImg]) : heroCards);
     const hero = h('header', { className: ['hero', side ? 'hero-split' : '', article ? 'hero-article' : '', post ? 'hero-post' : ''].filter(Boolean) }, [
       h('div', { className: ['container', 'hero-grid'] }, [heroText, side].filter(Boolean)),
     ]);
@@ -481,7 +487,12 @@ export default function rehypeTerrayn() {
         inner.forEach((n) => visit(n, 'element', (e) => {
           if (e.tagName === 'div' && (e.properties.className || []).includes('card') && !(e.properties.className || []).includes('no-ico')) {
             const hd = e.children.find((k) => isEl(k, 'h3'));
-            if (hd && kind !== 'triad') e.children.unshift(icon(iconFor(toString(hd))));
+            // A single image right under the card title is the partner logo; it replaces the icon.
+            const logo = e.children.find((k) => (isEl(k, 'div') && (k.properties.className || []).includes('logos') && k.children.filter((c) => isEl(c, 'img')).length === 1) || (isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'img')));
+            if (logo) {
+              e.children = e.children.filter((k) => k !== logo);
+              e.children.unshift(h('div', { className: ['card-logo'] }, logo.children.filter((c) => isEl(c, 'img'))));
+            } else if (hd && kind !== 'triad') e.children.unshift(icon(iconFor(toString(hd))));
           }
         }));
         out.push(h('section', { className: ['band', `tone-${tone}`, `kind-${kind}`], 'aria-labelledby': s.h2.properties.id }, [

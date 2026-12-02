@@ -15,6 +15,8 @@ internal_links:
     anchor: eCommerce & Menu Optimization
   - path: /services/sms-loyalty-programs/
     anchor: SMS & Loyalty Programs
+  - path: /partners/dutchie/
+    anchor: Dutchie Preferred Marketing Partner
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -33,17 +35,27 @@ We partner with the platforms businesses already run on, so our clients get tigh
 
 ### Dutchie
 
+![Dutchie logo](/assets/images/partners/dutchie-mark.svg)
+
 Preferred marketing partner (eCommerce and POS). Dutchie Plus website builds, menu optimization, and order-level attribution through GA4 and Dutchie tracking. Find Terrayn under Marketing partners in the Dutchie integrations marketplace. [Visit Dutchie](https://dutchie.com/business/ecommerce/ecommerce-pro)
 
+[See our Dutchie partnership](/partners/dutchie/)
+
 ### AlpineIQ
+
+![AlpineIQ logo](/assets/images/partners/alpineiq.png)
 
 Loyalty and SMS. We build and run the text, loyalty, and win-back programs that bring customers back in AlpineIQ, and we also work within Dutchie Loyalty. See [SMS & Loyalty Programs](/services/sms-loyalty-programs/). [Visit AlpineIQ](https://aiq.com)
 
 ### Google
 
+![Google logo](/assets/images/partners/google.svg)
+
 Search, Business Profile, and Ads. Google Business Profile management is the core of our [HyperLocal](/services/hyperlocal/) work. [Visit Google](https://business.google.com/us/business-profile/)
 
 ### AgencyAnalytics
+
+![AgencyAnalytics logo](/assets/images/partners/agencyanalytics.svg)
 
 Reporting integration. Every client gets a live dashboard with rankings, Google Business Profile actions, traffic, and revenue, reported the same way every month. [Visit AgencyAnalytics](https://agencyanalytics.com/)
 

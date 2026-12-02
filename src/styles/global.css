@@ -406,3 +406,22 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
 .kind-results.tone-dark .result-card { border-color: var(--line); }
 .quotes blockquote p:last-child { font-weight: 700; }
 .tone-cream strong { color: var(--cream-ink); }
+
+/* Partner logos on cards */
+.card-logo { height: 48px; display: flex; align-items: center; margin-bottom: 18px; }
+.card-logo img { max-height: 48px; max-width: 160px; width: auto; height: auto; border-radius: 0; }
+
+/* Dutchie partner page hero card (live partners page layout) */
+.partner-feature { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+.partner-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(81,169,86,.15); color: var(--mint); font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin: 0 0 16px; }
+.partner-badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.partner-logo-box { background: #2a2827; border: 1px solid var(--line); border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 18px; margin-bottom: 18px; }
+.partner-logo-box img { width: 100%; max-width: 200px; height: auto; border-radius: 0; }
+.partner-feature h2.partner-sub, .partner-feature .partner-sub { font-size: 18px; font-weight: 700; color: var(--ink); margin: 0 0 10px; }
+.partner-feature p { color: var(--muted); font-size: 15px; }
+.partner-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.partner-stats div { background: #2a2827; border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.partner-stats strong { display: block; font-family: var(--display, inherit); font-size: 26px; color: var(--accent); line-height: 1.1; }
+.partner-stats span { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.hero .partner-feature { background: #211f1f; }
+@media (max-width: 520px) { .partner-stats { grid-template-columns: 1fr; } }
