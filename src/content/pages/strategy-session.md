@@ -15,8 +15,6 @@ primary_keyword: book a strategy session
 internal_links:
   - path: /services/
     anchor: See what we do
-  - path: /case-studies/
-    anchor: Read the case studies
   - path: /faq/
     anchor: More questions
   - path: /industries/local-growth-stage-businesses/
@@ -75,7 +73,7 @@ Have these ready so we can use the time on your market, not on setup:
 - A link to your Google Business Profile
 - One sentence on the goal you care about most this year
 
-Want context first? [See what we do](/services/), [Read the case studies](/case-studies/), or check [More questions](/faq/) on the FAQ page.
+Want context first? [See what we do](/services/), or check [More questions](/faq/) on the FAQ page.
 
 ## Prefer email?
 

@@ -20,8 +20,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/hyperlocal/
     anchor: HyperLocal
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -462,4 +460,4 @@ The strategies in this guide are **battle-tested across hundreds of dispensaries
 
 ## Keep reading
 
-[Organic SEO](/services/organic-seo/) · [Dispensary SEO best practices](/dispensary-seo-best-practices/) · [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [HyperLocal](/services/hyperlocal/) · [Bloom Montana case study](/case-studies/bloom/)
+[Organic SEO](/services/organic-seo/) · [Dispensary SEO best practices](/dispensary-seo-best-practices/) · [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [HyperLocal](/services/hyperlocal/)

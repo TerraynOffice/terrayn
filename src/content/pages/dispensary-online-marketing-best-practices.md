@@ -17,8 +17,6 @@ internal_links:
     anchor: Services
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis and regulated brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -104,4 +102,4 @@ Overwhelmed? [Terrayn](/) can help! Whether you’re starting from scratch with 
 
 ## Keep reading
 
-[Dispensary marketing strategies](/dispensary-marketing-strategies/) · [Cannabis marketing guide](/cannabis-marketing/) · [Services](/services/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/) · [Bloom Montana case study](/case-studies/bloom/)
+[Dispensary marketing strategies](/dispensary-marketing-strategies/) · [Cannabis marketing guide](/cannabis-marketing/) · [Services](/services/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/)

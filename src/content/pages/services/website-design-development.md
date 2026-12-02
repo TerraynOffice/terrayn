@@ -16,8 +16,6 @@ internal_links:
     anchor: HyperLocal
   - path: /services/ecommerce-menu-optimization/
     anchor: eCommerce & Menu Optimization
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
@@ -87,7 +85,7 @@ Every Terrayn build ships with Google Analytics 4 and revenue attribution, so yo
 
 A mobile-first rebuild with built-in online ordering turned a Missouri retail partner's website into a sales engine. [TODO: Kevin confirm: the $6,540/day figure and its time frame]
 
-See the full story in the [Bloom Montana case study](/case-studies/bloom/), where web development was part of the program.
+
 
 ## Website Design FAQs
 

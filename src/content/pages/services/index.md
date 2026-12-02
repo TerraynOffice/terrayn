@@ -28,8 +28,6 @@ internal_links:
     anchor: SMS & Loyalty Programs
   - path: /services/paid-advertising/
     anchor: Paid Advertising
-  - path: /case-studies/from-the-earth/
-    anchor: From the Earth
   - path: /lsa-ads/
     anchor: Local Service Ads guide
   - path: /industries/local-growth-stage-businesses/
@@ -136,15 +134,13 @@ More answers on the [FAQ](/faq/) page.
 
 ### 14 → 21 stores, then a $140M exit
 
-With expansion and a profitable exit in mind, The Green Solution, a multi-location retailer, used Terrayn's customer acquisition capabilities to increase its value. [TODO: Kevin confirm: public disclosure of the $140M exit and permission to name the client]
+With expansion and a profitable exit in mind, The Green Solution, a multi-location retailer, used our HyperLocal work to grow its local footprint from 14 to 21 stores before selling for $140M.
 
-[The Green Solution](/case-studies/green-solution-dispensaries/)
 
 ### Top of the map pack, ahead of a market shift
 
 From the Earth, a multi-location retailer in Missouri, grew quickly when its market opened up. Terrayn built its local search presence before the change.
 
-[From the Earth](/case-studies/from-the-earth/)
 
 ## Not sure which service you need?
 

@@ -13,8 +13,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/paid-advertising/
     anchor: Paid Advertising
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -85,4 +83,4 @@ Link: Examples include reports from BDS Analytics, [Brightfield Group](https://w
 
 ## Keep reading
 
-[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Paid Advertising](/services/paid-advertising/) · [Bloom Montana case study](/case-studies/bloom/)
+[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Paid Advertising](/services/paid-advertising/)

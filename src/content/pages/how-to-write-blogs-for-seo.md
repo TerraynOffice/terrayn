@@ -181,7 +181,7 @@ You can see that their organic search traffic has greatly increased, and the maj
 
 ‍
 
-These [case studies](/case-studies/) highlight the immense potential of blogging for small businesses. By creating valuable content, establishing a strong online presence, and leveraging your blog’s popularity, your small business can turn your passion into profit.
+These case studies highlight the immense potential of blogging for small businesses. By creating valuable content, establishing a strong online presence, and leveraging your blog’s popularity, your small business can turn your passion into profit.
 
 ‍
 

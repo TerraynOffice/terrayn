@@ -16,8 +16,6 @@ internal_links:
     anchor: Local & Growth-Stage
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated
-  - path: /case-studies/
-    anchor: Case studies
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -28,4 +26,4 @@ cta_block:
 
 Practical local growth tactics from people who run campaigns: HyperLocal SEO, Google Business Profile, reviews, websites, and the cannabis playbook where it all started. No fluff.
 
-Pick your lane: guides for [Local & Growth-Stage](/industries/local-growth-stage-businesses/) businesses, our archive for [Cannabis & Regulated](/industries/cannabis-regulated-brands/) brands, or the results behind them in our [Case studies](/case-studies/).
+Pick your lane: guides for [Local & Growth-Stage](/industries/local-growth-stage-businesses/) businesses, our archive for [Cannabis & Regulated](/industries/cannabis-regulated-brands/) brands.

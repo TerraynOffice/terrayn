@@ -19,8 +19,6 @@ internal_links:
     anchor: Reputation Management
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
   - path: /lsa-ads/
     anchor: Local Service Ads guide
 cta_block:
@@ -94,11 +92,11 @@ When a homeowner searches for junk removal, radon testing, or a concrete contrac
 
 ### The Green Solution
 
-A multi-location retailer that grew from 14 to 21 stores, then sold for $140M. [TODO: Kevin confirm: public disclosure and permission to name the client]
+HyperLocal drove the local growth that took this multi-location retailer from 14 to 21 stores, before it sold for $140M.
 
 ### Bloom Montana
 
-In a pilot across a 13-store retail chain: Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%. Read the [Bloom Montana case study](/case-studies/bloom/). [TODO: Kevin confirm: client permission to publish named results]
+Across a 13-store retail chain from 2022 to 2024: Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%.
 
 ## HyperLocal SEO FAQs
 

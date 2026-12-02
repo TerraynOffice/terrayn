@@ -79,12 +79,6 @@ We report organic performance the way you run the business: sessions, leads, boo
 
 Most local service companies rank for their own name and little else. We map the services you sell to the searches people actually run, like "concrete driveway replacement" or "radon testing cost," then build pages and content that earn those rankings in your service area. Pair it with [HyperLocal](/services/hyperlocal/) for the map results and [Content Marketing](/services/content-marketing/) for the steady flow of pages that keep traffic growing.
 
-## Organic SEO results
-
-### House of Green
-
-For this Anchorage retailer, organic exposure and clicks turned into additional revenue by earning high-volume rankings the store was missing before working with Terrayn. Read the [House of Green case study](/case-studies/house-of-green-dispensary/).
-
 ## Organic SEO FAQs
 
 ### How long does SEO take to work?

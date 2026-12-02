@@ -13,8 +13,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/reputation-management/
     anchor: Reputation Management
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -85,4 +83,4 @@ Dispensary reviews stand as more than just feedback, they shape perceptions and 
 
 ## Keep reading
 
-[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Reputation Management](/services/reputation-management/) · [Bloom Montana case study](/case-studies/bloom/)
+[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Reputation Management](/services/reputation-management/)

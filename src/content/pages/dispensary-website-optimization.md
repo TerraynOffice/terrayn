@@ -13,8 +13,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/website-design-development/
     anchor: Website Design & Development
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -184,4 +182,4 @@ Cannabis mobile optimization ensures your website is responsive and user-friendl
 
 ## Keep reading
 
-[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Website Design & Development](/services/website-design-development/) · [Bloom Montana case study](/case-studies/bloom/)
+[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Website Design & Development](/services/website-design-development/)

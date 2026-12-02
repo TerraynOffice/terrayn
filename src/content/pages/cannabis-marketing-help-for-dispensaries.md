@@ -17,8 +17,6 @@ internal_links:
     anchor: Dispensary marketing strategies
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis and regulated brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -87,4 +85,4 @@ Investing in the right marketing help is crucial for the success of your dispens
 
 ## Keep reading
 
-[Services](/services/) · [Strategy session](/strategy-session/) · [Dispensary marketing strategies](/dispensary-marketing-strategies/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/) · [Bloom Montana case study](/case-studies/bloom/)
+[Services](/services/) · [Strategy session](/strategy-session/) · [Dispensary marketing strategies](/dispensary-marketing-strategies/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/)

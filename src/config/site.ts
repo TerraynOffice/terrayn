@@ -73,7 +73,6 @@ export const NAV: NavItem[] = [
     href: '/blog/',
     children: [
       { label: 'Blog', href: '/blog/' },
-      { label: 'Case Studies', href: '/case-studies/' },
       { label: 'FAQ', href: '/faq/' },
     ],
   },
@@ -102,7 +101,6 @@ export const FOOTER_COLUMNS = [
     title: 'Company',
     links: [
       { label: 'Who We Are', href: '/who-we-are/' },
-      { label: 'Case Studies', href: '/case-studies/' },
       { label: 'Partners', href: '/partners/' },
       { label: 'Pricing', href: '/pricing/' },
       { label: 'Contact', href: '/contact/' },

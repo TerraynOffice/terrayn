@@ -15,8 +15,6 @@ internal_links:
     anchor: SMS & Loyalty Programs
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -305,4 +303,4 @@ At Terrayn, we’re here to help you unlock the full potential of your dispensar
 
 ## Keep reading
 
-[Dispensary marketing strategies](/dispensary-marketing-strategies/) · [SMS & Loyalty Programs](/services/sms-loyalty-programs/) · [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Bloom Montana case study](/case-studies/bloom/)
+[Dispensary marketing strategies](/dispensary-marketing-strategies/) · [SMS & Loyalty Programs](/services/sms-loyalty-programs/) · [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/)

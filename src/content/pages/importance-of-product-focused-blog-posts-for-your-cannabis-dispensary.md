@@ -13,8 +13,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/ecommerce-menu-optimization/
     anchor: eCommerce & Menu Optimization
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -123,4 +121,4 @@ To start creating effective product-specific content, **focus on understanding y
 
 ## Keep reading
 
-[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/) · [Bloom Montana case study](/case-studies/bloom/)
+[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/)

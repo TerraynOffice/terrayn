@@ -15,8 +15,6 @@ internal_links:
     anchor: Explore careers
   - path: /services/
     anchor: Services
-  - path: /case-studies/
-    anchor: Case studies
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -61,7 +59,7 @@ We started in an industry where ads are banned, working with hundreds of busines
 
 [IMAGE TODO: Kevin supplies a founders or early days photo]
 
-[See how we work](/services/) [Case studies](/case-studies/)
+[See how we work](/services/)
 
 ## A tight-knit team
 

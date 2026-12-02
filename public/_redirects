@@ -4,7 +4,7 @@
 # Review-flagged rules (handoff §5.1, §5.4) are marked REVIEW; confirm before the final deploy.
 
 # REVIEW: /case-studies/the-green-solution/
-/case-studies/the-green-solution/    /case-studies/green-solution-dispensaries/    301
+/case-studies/the-green-solution/    /industries/cannabis-regulated-brands/    302
 # REVIEW: /dispensary-marketing-agency-services/copywriting/
 /dispensary-marketing-agency-services/copywriting/    /services/content-marketing/    301
 # REVIEW: /dispensary-marketing-agency-services/ecommerce/
@@ -73,7 +73,7 @@
 /why-dispensaries-need-a-specialized-cannabis-marketing-agency/    /why-dispensaries-need-a-specialized-canna-marketing-agency/    301
 
 # Same rules without the trailing slash, so /about and /about/ both land in one hop.
-/case-studies/the-green-solution    /case-studies/green-solution-dispensaries/    301
+/case-studies/the-green-solution    /industries/cannabis-regulated-brands/    302
 /dispensary-marketing-agency-services/copywriting    /services/content-marketing/    301
 /dispensary-marketing-agency-services/ecommerce    /services/ecommerce-menu-optimization/    301
 /dispensary-marketing-agency-services/loyalty    /services/sms-loyalty-programs/    301
@@ -126,3 +126,5 @@
 /why-dispensaries-need-a-specialized-cannabis-marketing-agency    /why-dispensaries-need-a-specialized-canna-marketing-agency/    301
 /google-business-profile-suspension-for-dispensaries/    /dispensary-seo/    301
 /google-business-profile-suspension-for-dispensaries    /dispensary-seo/    301
+/case-studies/*    /industries/cannabis-regulated-brands/    302
+/case-studies    /industries/cannabis-regulated-brands/    302

@@ -17,8 +17,6 @@ internal_links:
     anchor: Cannabis marketing guide
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis and regulated brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -140,4 +138,4 @@ The cannabis holiday 4/20 has deep roots in cannabis culture, though its exact o
 
 ## Keep reading
 
-[SMS & Loyalty Programs](/services/sms-loyalty-programs/) · [Dispensary marketing strategies](/dispensary-marketing-strategies/) · [Cannabis marketing guide](/cannabis-marketing/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/) · [Bloom Montana case study](/case-studies/bloom/)
+[SMS & Loyalty Programs](/services/sms-loyalty-programs/) · [Dispensary marketing strategies](/dispensary-marketing-strategies/) · [Cannabis marketing guide](/cannabis-marketing/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/)

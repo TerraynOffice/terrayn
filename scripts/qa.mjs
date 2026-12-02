@@ -23,7 +23,7 @@ const SKIP = new Set(['/404.html']);
 // "dispensary marketing company" sentence to hold that ranking.
 const AGNOSTIC = { '/': 2, '/services/': 0, '/industries/': 3, // hub keeps the one card that is the door to the cannabis page
   '/strategy-session/': 0, '/faq/': 0, '/who-we-are/': 0,
-  '/contact/': 0, '/pricing/': 0, '/careers/': 0, '/case-studies/': -1 };
+  '/contact/': 0, '/pricing/': 0, '/careers/': 0 };
 
 const errors = [], warnings = [];
 const err = (p, m) => errors.push(`${p}  ${m}`);
@@ -48,7 +48,8 @@ for (const line of rtext.split('\n')) {
   const t = line.trim(); if (!t || t.startsWith('#')) continue;
   const [from, to, code] = t.split(/\s+/);
   redirects.set(from, to);
-  if (code !== '301') err('_redirects', `${from} uses ${code}, expected 301`);
+  // 302 only for case studies, parked until they are rebuilt (Kevin, Dec 2 2026).
+  if (code !== '301' && !(code === '302' && from.startsWith('/case-studies'))) err('_redirects', `${from} uses ${code}, expected 301`);
 }
 for (const [from, to] of redirects) {
   if (!pages.has(to)) err('_redirects', `${from} -> ${to}: target is not a built page`);

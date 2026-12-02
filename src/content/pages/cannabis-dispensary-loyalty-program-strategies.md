@@ -16,8 +16,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/sms-loyalty-programs/
     anchor: SMS & Loyalty Programs
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -135,4 +133,4 @@ Maximize revenue with our dispensary intelligence app. [Request free beta access
 
 ## Keep reading
 
-[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [SMS & Loyalty Programs](/services/sms-loyalty-programs/) · [Bloom Montana case study](/case-studies/bloom/)
+[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [SMS & Loyalty Programs](/services/sms-loyalty-programs/)

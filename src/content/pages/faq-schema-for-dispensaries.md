@@ -13,8 +13,6 @@ internal_links:
     anchor: Cannabis & Regulated Brands
   - path: /services/organic-seo/
     anchor: Organic SEO
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -101,4 +99,4 @@ For more [cannabis dispensary marketing ideas](/dispensary-marketing-ideas-for-b
 
 ## Keep reading
 
-[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Organic SEO](/services/organic-seo/) · [Bloom Montana case study](/case-studies/bloom/)
+[Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Organic SEO](/services/organic-seo/)

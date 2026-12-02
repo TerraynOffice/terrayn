@@ -26,8 +26,6 @@ internal_links:
     anchor: Dispensary websites guide
   - path: /dispensary-marketing-strategies/
     anchor: Dispensary marketing strategies
-  - path: /case-studies/
-    anchor: All case studies
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
@@ -126,35 +124,6 @@ From the Earth, a Missouri multi-location operator, grew quickly when the state 
 >
 > David Craig, From The Earth
 
-[Read the From the Earth case study](/case-studies/from-the-earth/)
-
-## Case studies
-
-### Bloom Montana
-
-A 13-store pilot across Montana. [Bloom Montana](/case-studies/bloom/)
-
-### The Green Solution
-
-Grew from 14 to 21 stores before a $140M exit. [The Green Solution](/case-studies/green-solution-dispensaries/) [TODO: Kevin confirm: public disclosure of the exit]
-
-### From the Earth
-
-Missouri multi-location operator. [From the Earth](/case-studies/from-the-earth/)
-
-### House of Green
-
-Anchorage dispensary. [House of Green](/case-studies/house-of-green-dispensary/)
-
-### Chalice Farms
-
-Oregon vertically integrated operator. [Chalice Farms](/case-studies/chalice-farms-dispensary/)
-
-### Cinder
-
-Dispensary partner. [Cinder](/case-studies/cinder-dispensary/)
-
-See [All case studies](/case-studies/). We are also a [SpringBig certified agency](/partnerships/springbig-certified/).
 
 ## Dispensary marketing services FAQ
 

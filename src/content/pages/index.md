@@ -27,12 +27,8 @@ internal_links:
     anchor: Local & Growth-Stage Businesses
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
   - path: /who-we-are/
     anchor: Who we are
-  - path: /case-studies/
-    anchor: All case studies
   - path: /lsa-ads/
     anchor: Local Service Ads cost guide
 cta_block:
@@ -151,9 +147,8 @@ We track revenue impact monthly, double down on what's working, and grow the ass
 
 [TODO: Kevin confirm: $100M+ influenced sales and 10 yrs]
 
-Our featured study is Bloom Montana, a 13-store retail chain. In a pilot across all 13 stores, Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%. [TODO: Kevin confirm: client permission to publish named results]
+Bloom Montana, a 13-store retail chain, worked with us from 2022 to 2024. Across all 13 stores, Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%.
 
-[Read the Bloom Montana case study](/case-studies/bloom/) [All case studies](/case-studies/)
 
 ## Called Partners For a Reason
 

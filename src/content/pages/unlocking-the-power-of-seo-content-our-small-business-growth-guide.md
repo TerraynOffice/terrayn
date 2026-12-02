@@ -125,7 +125,7 @@ If you understand the importance of SEO, but simply don’t have the time or kno
 
 ‍
 
-Our proven [HyperLocal](/services/hyperlocal/) and SEO content services make us the most trusted SEO content agency for small local businesses. [Check out some of our small business success stories](/case-studies/)!
+Our proven [HyperLocal](/services/hyperlocal/) and SEO content services make us the most trusted SEO content agency for small local businesses. Check out some of our small business success stories!
 
 ‍
 
@@ -133,7 +133,7 @@ Terrayn’s staff consists of experienced content marketing specialists who can 
 
 ‍
 
-So before you try to buy SEO content, hire an SEO content writer, or lose valuable time trying to write website copy on your own, reach out to Terrayn. Our strategic SEO content marketing services have brought [proven results](/case-studies/) to local businesses like cannabis dispensaries, home service pros, health & wellness companies, and more!
+So before you try to buy SEO content, hire an SEO content writer, or lose valuable time trying to write website copy on your own, reach out to Terrayn. Our strategic SEO content marketing services have brought proven results to local businesses like cannabis dispensaries, home service pros, health & wellness companies, and more!
 
 ‍
 

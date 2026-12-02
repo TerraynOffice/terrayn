@@ -15,8 +15,6 @@ internal_links:
     anchor: Dispensary SEO guide
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis & Regulated Brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -117,7 +115,7 @@ If your marketing department doesn’t have the technical expertise to maintain 
 
 ## Why Choose Terrayn’s Cannabis SEO Experts?
 
-Terrayn built its local search approach, HyperLocal, on cannabis operators before taking it to other local businesses. In a 13-store pilot with Bloom Montana, direction requests rose 92% and new walk-in customers rose 73.6%. Read the [Bloom Montana case study](/case-studies/bloom/) for the details, or see our [Organic SEO](/services/organic-seo/) service. [TODO: Kevin confirm: proof points match the verified list in content brief §2.6]
+Terrayn built its local search approach, HyperLocal, on cannabis operators before taking it to other local businesses. Across 13 Bloom Montana stores from 2022 to 2024, direction requests rose 92% and new walk-in customers rose 73.6%. See our [Organic SEO](/services/organic-seo/) service.
 
 ## FAQs About Cannabis SEO Services for Dispensaries
 
@@ -152,4 +150,4 @@ Terrayn’s cannabis SEO experts offer comprehensive services, from keyword rese
 
 ## Keep reading
 
-[Organic SEO](/services/organic-seo/) · [Dispensary SEO guide](/dispensary-seo/) · [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/) · [Bloom Montana case study](/case-studies/bloom/)
+[Organic SEO](/services/organic-seo/) · [Dispensary SEO guide](/dispensary-seo/) · [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/)

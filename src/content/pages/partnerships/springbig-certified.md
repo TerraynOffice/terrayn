@@ -53,14 +53,12 @@ We're a certified SpringBig partner, but we're a digital marketing agency first,
 
 ### The Green Solution
 
-The Green Solution used Terrayn's customer acquisition work while growing from 14 to 21 stores, then sold for $140 million.
+Terrayn's HyperLocal work drove The Green Solution's growth from 14 to 21 stores, before it sold for $140 million.
 
-[The Green Solution case study](/case-studies/green-solution-dispensaries/)
 
 ### From the Earth
 
 Terrayn helped position From the Earth in local search before Missouri moved from medical to adult-use sales.
 
-[From the Earth case study](/case-studies/from-the-earth/)
 
-More: [all case studies](/case-studies/), our [Partners](/partners/), and our work for [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/).
+More: our [Partners](/partners/), and our work for [Cannabis & Regulated Brands](/industries/cannabis-regulated-brands/).

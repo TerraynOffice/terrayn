@@ -19,8 +19,6 @@ internal_links:
     anchor: HyperLocal
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis and regulated brands
-  - path: /case-studies/bloom/
-    anchor: Bloom Montana case study
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -150,4 +148,4 @@ Mobile optimization is critical for local SEO for cannabis dispensaries, as most
 
 ## Keep reading
 
-[Dispensary SEO guide](/dispensary-seo/) · [Organic SEO](/services/organic-seo/) · [HyperLocal](/services/hyperlocal/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/) · [Bloom Montana case study](/case-studies/bloom/)
+[Dispensary SEO guide](/dispensary-seo/) · [Organic SEO](/services/organic-seo/) · [HyperLocal](/services/hyperlocal/) · [Cannabis and regulated brands](/industries/cannabis-regulated-brands/)
