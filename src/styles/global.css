@@ -425,3 +425,16 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
 .partner-stats span { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
 .hero .partner-feature { background: #211f1f; }
 @media (max-width: 520px) { .partner-stats { grid-template-columns: 1fr; } }
+
+/* Four cards read as a 2x2 grid; one column on phones */
+.cards:not(.triad):has(> .card:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .cards:not(.triad):has(> .card:nth-child(4):last-child) { grid-template-columns: 1fr; } }
+
+/* Result card with client photo behind the number */
+.result-card:has(.result-big.has-photo) { padding: 16px 40px 16px 16px; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 40px; }
+.result-big.has-photo { position: relative; border-radius: 16px; overflow: hidden; min-height: 240px; display: flex; align-items: flex-end; padding: 24px; }
+.result-big.has-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.result-big.has-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.72) 100%); }
+.result-big.has-photo .result-num { position: relative; z-index: 1; color: #fff; }
+@media (max-width: 900px) { .result-card:has(.result-big.has-photo) { padding: 16px 16px 28px; grid-template-columns: 1fr; gap: 24px; } .result-card:has(.result-big.has-photo) .result-text { padding: 0 12px; } }
+.article-body .cards:not(.triad):has(> .card:nth-child(4):last-child), .prose .cards:not(.triad):has(> .card:nth-child(4):last-child) { grid-template-columns: 1fr; }

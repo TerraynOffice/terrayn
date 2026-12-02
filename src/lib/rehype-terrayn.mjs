@@ -407,6 +407,7 @@ export default function rehypeTerrayn() {
         else if (s.faq) { kind = 'faq'; tone = 'dark'; }
         else if (h3s.length >= 3 && h3s.length <= 6 && h3s.every((x) => /^\d+\.\s/.test(toString(x)))) { kind = 'steps'; tone = 'dark'; }
         else if (h3s.length === 3 && h3s.some((x) => /^what (it is|you get)$/i.test(toString(x).trim()))) { kind = 'triad'; tone = 'cream'; }
+        else if (/^proof$/i.test(title)) { kind = 'results'; }
         else if (soloImg && !h3s.length) { kind = 'split'; }
         else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; }
         else if (hasQuotes) { kind = 'quotes'; tone = 'cream'; }
@@ -431,6 +432,15 @@ export default function rehypeTerrayn() {
           inner = [s.h2, ...cardify(body)];
           inner.forEach((n) => { if (isEl(n, 'div') && (n.properties.className || []).includes('cards')) cls(n, 'triad'); });
         } else if (kind === 'results') {
+          // An image in a results section becomes the photo panel behind the big number.
+          let photo = null;
+          body = body.filter((n) => {
+            if (photo) return true;
+            const im = isEl(n, 'p') && n.children.filter((c) => !isWs(c)).length === 1 && isEl(n.children.find((c) => !isWs(c)), 'img') ? n.children.find((c) => !isWs(c))
+              : isEl(n, 'div') && (n.properties.className || []).includes('logos') && n.children.filter((c) => isEl(c, 'img')).length === 1 ? n.children.find((c) => isEl(c, 'img')) : null;
+            if (im) { photo = im; return false; }
+            return true;
+          });
           const groups = h3s.length ? cardify(body) : [h('div', { className: ['cards'] }, [h('div', { className: ['card'] }, body)])];
           inner = [s.h2];
           for (const g of groups) {
@@ -443,7 +453,7 @@ export default function rehypeTerrayn() {
               const big = (hd && /^[$+\d]/.test(toString(hd).trim()) && toString(hd).trim().length <= 12) ? toString(hd).trim() : (hd && /^[$+\d]/.test(toString(hd).trim())) ? (toString(hd).match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|\d+X\+|\d+\s?→\s?\d+/) || [null])[0] : (txt.match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|\d+X\+|\d+\s?→\s?\d+/) || [null])[0];
               const eyebrowTxt = title.toUpperCase() + (hd && !/^[$+\d]/.test(toString(hd).trim()) ? ' · ' + toString(hd).trim() : '');
               inner.push(h('div', { className: ['result-card'] }, [
-                big && !statsIn ? h('div', { className: ['result-big'] }, [h('span', { className: ['result-num'] }, big)]) : null,
+                big && !statsIn ? h('div', { className: ['result-big', photo ? 'has-photo' : ''].filter(Boolean) }, [photo, h('span', { className: ['result-num'] }, big)].filter(Boolean)) : null,
                 h('div', { className: ['result-text'] }, [h('p', { className: ['result-eyebrow'] }, eyebrowTxt), ...rest]),
               ].filter(Boolean)));
             }

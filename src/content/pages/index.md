@@ -145,6 +145,8 @@ We track revenue impact monthly, double down on what's working, and grow the ass
 
 ## Proof
 
+![Bloom dispensary storefront in Lolo, Montana](/assets/images/2024/01/bloom_lolo_fullres-8-scaled-1.webp)
+
 Bloom Montana, a 13-store retail chain, worked with us from 2022 to 2024. Across all 13 stores, Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%.
 
 
