@@ -395,9 +395,9 @@ export default function rehypeTerrayn() {
         else if (s.faq) { kind = 'faq'; tone = 'dark'; }
         else if (h3s.length >= 3 && h3s.length <= 6 && h3s.every((x) => /^\d+\.\s/.test(toString(x)))) { kind = 'steps'; tone = 'dark'; }
         else if (h3s.length === 3 && h3s.some((x) => /^what (it is|you get)$/i.test(toString(x).trim()))) { kind = 'triad'; tone = 'cream'; }
+        else if (soloImg && !h3s.length) { kind = 'split'; }
         else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; }
         else if (hasQuotes) { kind = 'quotes'; tone = 'cream'; }
-        else if (soloImg && !h3s.length) { kind = 'split'; }
         if (!tone) tone = prevTone === 'dark' ? 'cream' : 'dark';
         prevTone = tone;
 
