@@ -16,7 +16,6 @@ export const CANNABIS_SLUGS = new Set([
   '/case-studies/house-of-green-dispensary/',
   '/case-studies/chalice-farms-dispensary/',
   '/case-studies/cinder-dispensary/',
-  '/partnerships/springbig-certified/',
 ]);
 
 // Generic SEO posts that speak to local businesses (content brief Appendix B.2).
@@ -49,7 +48,7 @@ export function laneFor(slug, schema) {
 }
 
 export function isPost(slug, schema) {
-  return schema === 'Article' && !slug.startsWith('/case-studies/') && slug !== '/lsa-ads/';
+  return schema === 'Article' && !slug.startsWith('/case-studies/');
 }
 
 // CTA copy library (content brief §2.5). Lines above the button, by placement and lane.

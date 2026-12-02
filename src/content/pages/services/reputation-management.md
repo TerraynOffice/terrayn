@@ -84,9 +84,7 @@ For a contractor or service company, reviews often decide who gets the call. We 
 
 ## Reputation results
 
-Terrayn's own Google rating: 4.7 stars across 72 reviews. [TODO: Kevin confirm: show the current Google rating and count at publish]
-
-*[IMAGE TODO: review screenshots, supplied by Kevin]*
+Terrayn's own Google rating: 4.7 stars across 72 reviews.
 
 ## Reputation Management FAQs
 

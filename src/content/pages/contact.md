@@ -39,7 +39,7 @@ Pick a slot on Kevin's calendar and we will review your market, your search visi
 
 - Email: [office@terrayn.com](mailto:office@terrayn.com)
 - Phone: [(412) 844-5353](tel:+14128445353)
-- Hours: [TODO: Kevin confirm: office hours and time zone; the live page says 9 to 5 MST for a Pittsburgh office]
+- Hours: we work with clients from coast to coast, so our team keeps flexible hours across US time zones
 
 ## Come see us
 

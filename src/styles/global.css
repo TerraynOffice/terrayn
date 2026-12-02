@@ -249,3 +249,9 @@ mark.todo { background: #ffab00; color: #1d1600; padding: 1px 6px; border-radius
 .cal-embed{background:#fff;border-radius:14px;overflow:hidden;margin:8px 0 16px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .cal-embed iframe{display:block;width:100%;height:720px;border:0}
 @media(max-width:600px){.cal-embed iframe{height:860px}}
+
+/* Founder portrait on /who-we-are/ */
+.founder{display:flex;align-items:center;gap:20px;margin:24px 0;max-width:640px}
+.founder img{width:120px;height:120px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--accent,#51a956)}
+.founder figcaption{color:inherit;opacity:.85;line-height:1.5}
+@media(max-width:600px){.founder{flex-direction:column;align-items:flex-start}}

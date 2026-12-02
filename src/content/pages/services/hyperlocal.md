@@ -82,7 +82,7 @@ We connect Google Analytics 4 and conversion tracking to your site, so you can s
 
 ## Listings and citations
 
-Your business name, address, and phone number need to match everywhere customers and search engines look: Google, Apple Maps, Yelp, and the directories in your industry. We find and fix the mismatches that hold rankings back, then keep listings accurate as things change. [TODO: Kevin confirm: Yext offering, partner status, and wording]
+Your business name, address, and phone number need to match everywhere customers and search engines look: Google, Apple Maps, Yelp, and the directories in your industry. We find and fix the mismatches that hold rankings back, then keep listings accurate as things change. Our local listings tool keeps your details in sync across the directories that matter.
 
 ## For local businesses
 

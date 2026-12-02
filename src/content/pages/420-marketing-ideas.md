@@ -127,7 +127,7 @@ By following these tips and ideas, you can create a memorable and enjoyable 420 
 - **Segment new customers:** tag 4/20 first-timers so your next campaigns speak to them differently than your regulars.
 - **Ask for reviews:** a busy day means more happy customers. Ask them to leave a Google review while the visit is fresh.
 
-Our [SMS & Loyalty Programs](/services/sms-loyalty-programs/) work is built for this kind of follow-up. [TODO: Kevin confirm: add "Updated for April 20, 2027" only after the content is refreshed for next year]
+Our [SMS & Loyalty Programs](/services/sms-loyalty-programs/) work is built for this kind of follow-up.
 
 ## The History of 420
 

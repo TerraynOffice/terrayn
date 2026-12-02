@@ -64,8 +64,6 @@ A seamless and integrated tech stack can remove hurdles and identify opportuniti
 
 ![Dispensary POS system graphic](/assets/images/2024/08/639babb3214e67e6ec755e2f_Dispensary20Point20of20Sale.webp)
 
-[TODO: Kevin confirm: verify every product, vendor name, and link below is current, and disclose partner relationships (for example Dutchie and SpringBig) where those products are listed]
-
 ## 7 Top Cannabis POS Systems
 
 Point of sale systems are a key component of the dispensary tech stack that impacts operations and data at all levels: inventory management, staff organization, sales process, digital marketing, data analysis, customer loyalty, brand partnerships, and more.
@@ -248,11 +246,9 @@ One of the leading dispensary loyalty systems, AlpineIQ also offers a brand CRM 
 
 When integrated with the dispensary POS software, data can also inform future campaigns by offering the right specials to the right groups. Two-way integrations with most cannabis point of sale systems make the process easy for budtenders and customers.
 
-![SpringBig logo](/assets/images/2023/11/639b8728ecac31624f6b51b4_SpringBig.webp)
+### [2. Dutchie Loyalty](https://business.dutchie.com/)
 
-### [2. SpringBig](https://springbig.com/)
-
-The leading competitor with AlpineIQ, SpringBig faces the same challenges and utilizes very similar solutions.
+Built into Dutchie's platform, Dutchie Loyalty ties points and rewards to the same POS and eCommerce data your store already runs on.
 
 The primary differences between the dispensary loyalty programs can be boiled down to pricing and customer service.
 

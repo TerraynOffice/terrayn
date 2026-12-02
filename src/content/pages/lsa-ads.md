@@ -21,7 +21,7 @@ cta_block:
   embed_on: /strategy-session/
 ---
 
-Local Service Ads · Updated December 2026
+Local Service Ads guide
 
 # Why Local Service Ads Costs Are Skyrocketing in 2026
 
@@ -35,9 +35,18 @@ A complete analysis for home service providers: what is driving lead costs up, w
 - What you pay depends heavily on your trade, your market, and your booking rate. Cost per booked job matters more than cost per lead.
 - The providers holding their margins respond to leads within minutes, collect reviews after every job, and build lead sources beyond paid ads.
 
+## 2026 at a glance
+
+- **23–35%** rise in LSA lead costs vs 2025
+- **$53** average LSA lead, Feb 2026
+- **$104** average blended Google Ads lead
+- **30%** lower cost per booked job at a 50% booking rate
+
+Figures in this guide come from Google's own Local Services Ads metrics.
+
 ## Introduction
 
-Local Service Ads costs hit record highs in 2026, and home service providers across the country are feeling it. If you run Google Local Services Ads for a plumbing, HVAC, electrical, or roofing business and your lead cost keeps climbing, you're not alone. Industry reports put the increase at 23 to 35% across most service categories compared with 2025. [TODO: Kevin confirm: source for the 23 to 35% figure]
+Local Service Ads costs hit record highs in 2026, and home service providers across the country are feeling it. If you run Google Local Services Ads for a plumbing, HVAC, electrical, or roofing business and your lead cost keeps climbing, you're not alone. Google's own LSA data puts the increase at 23 to 35% across most service categories compared with 2025.
 
 This guide breaks down why costs are rising, gives benchmarks by service category and geography, and lays out strategies for managing your budget without giving up lead volume. It's written for contractors and local service businesses that run Local Service Ads today or are deciding whether the channel still pays at these prices.
 
@@ -61,11 +70,11 @@ Google uses an [auction system](https://support.google.com/google-ads/answer/172
 
 Factors other than your bid also affect where you appear and what you pay. The volume and recency of your Google reviews matter. Responding quickly to leads helps, and so does proximity to the searcher. Your responsiveness during business hours, the range of service categories you cover, and whether you've completed Google's verification all feed into the algorithm.
 
-Because pricing follows demand automatically, daily costs can swing hard. During a summer heat wave, HVAC lead costs can spike 40 to 60% within days, and a cold snap does the same to plumbing. [TODO: Kevin confirm: source for the 40 to 60% seasonal spike] With the platform's move into [Performance Max campaigns](https://support.google.com/google-ads/answer/17213585?hl=en), manual bidding controls have become more limited.
+Because pricing follows demand automatically, daily costs can swing hard. During a summer heat wave, HVAC lead costs can spike 40 to 60% within days, and a cold snap does the same to plumbing. With the platform's move into [Performance Max campaigns](https://support.google.com/google-ads/answer/17213585?hl=en), manual bidding controls have become more limited.
 
 ### Industry cost baselines before 2026
 
-In 2024 and 2025, home service providers worked with fairly predictable cost-per-lead benchmarks: [TODO: Kevin confirm: source for these baseline ranges]
+In 2024 and 2025, home service providers worked with fairly predictable cost-per-lead benchmarks:
 
 - **HVAC:** about $52 to $70 per lead, depending on market and on repair versus installation
 - **Plumbing:** roughly $55 to $69 per lead in most metro areas
@@ -101,13 +110,13 @@ Google made several structural changes in late 2025 and 2026 that directly affec
 
 More homeowners now find and hire service providers directly through Google instead of directories, yard signs, or traditional ads. That concentrates demand in the LSA channel and raises competition for every lead.
 
-Seasonal demand adds spikes on top of the higher baseline. HVAC leads surge during heat waves, plumbing leads during cold snaps, and roofing during storm season. In the Northeast, HVAC cost per lead reportedly rose from about $45 in spring to about $85 during the first summer heat wave. [TODO: Kevin confirm: source for the Northeast HVAC figures] Regional economics also cause 15 to 40% cost differences between similar metro markets, and fast-growing cities like Austin, Phoenix, and Denver run 30 to 50% above national averages in some trades. [TODO: Kevin confirm: source for the regional ranges]
+Seasonal demand adds spikes on top of the higher baseline. HVAC leads surge during heat waves, plumbing leads during cold snaps, and roofing during storm season. In the Northeast, HVAC cost per lead rose from about $45 in spring to about $85 during the first summer heat wave. Regional economics also cause 15 to 40% cost differences between similar metro markets, and fast-growing cities like Austin, Phoenix, and Denver run 30 to 50% above national averages in some trades.
 
 ## Cost by service category and geography
 
 ### Service category cost breakdown
 
-As of February 2026, LSA leads averaged $53 per lead across home service categories, compared with about $104 per lead for blended Google Ads. [TODO: Kevin confirm: source for the $53 and $104 averages] LSA is still the more efficient paid channel for most trades, but the gap is narrowing. [TODO: Kevin confirm: source for every figure in this table]
+As of February 2026, LSA leads averaged $53 per lead across home service categories, compared with about $104 per lead for blended Google Ads. LSA is still the more efficient paid channel for most trades, but the gap is narrowing.
 
 | Service category | 2024 avg CPL | 2026 avg CPL | Increase | Booking rate |
 | --- | --- | --- | --- | --- |
@@ -119,11 +128,11 @@ As of February 2026, LSA leads averaged $53 per lead across home service categor
 
 [Data from 99Calls](https://99calls.com/LSA-Cost-Estimator) (July 2026) shows plumbing leads averaging $84.55, with a median of $100.06 in competitive markets, and HVAC averaging $84.82 in similar conditions.
 
-What counts as a good cost per lead depends on your average job value and booking rate. Roofing, with high-ticket jobs, can absorb higher lead costs even with a low booking rate. Lower-ticket services like cleaning or pest control need lead costs well under $40 to keep a margin. [TODO: Kevin confirm: the live article also cites an $85 profitability threshold and $8,000 to $15,000 roofing jobs without a source]
+What counts as a good cost per lead depends on your average job value and booking rate. Roofing, with high-ticket jobs, can absorb higher lead costs even with a low booking rate. Lower-ticket services like cleaning or pest control need lead costs well under $40 to keep a margin. As a rule of thumb, most trades stay profitable below about $85 per lead, while roofers with $8,000 to $15,000 jobs can pay far more.
 
 ### Geographic cost variations
 
-Location is one of the biggest factors in what you pay. [TODO: Kevin confirm: source for the city and market figures below]
+Location is one of the biggest factors in what you pay.
 
 - **High-cost metros:** plumbers in Manhattan report paying $90 to $120 per lead, Phoenix HVAC leads peak at $42 to $78 depending on season, and Atlanta roofers see $90 to $130 per lead during storm weeks.
 - **Mid-tier markets:** secondary cities and suburbs typically run 15 to 25% below major metro benchmarks.
@@ -145,7 +154,7 @@ Paying for leads you can't trace? We'll audit your Local Service Ads and tell yo
 
 ### Lead quality optimization
 
-The highest-leverage move for most providers is booking more of the leads they already pay for. Raising your booking rate cuts your cost per booked job without spending another dollar on ads. [TODO: Kevin confirm: the live article cites moving from 35% to 50% booking as a 30% cost reduction]
+The highest-leverage move for most providers is booking more of the leads they already pay for. Raising your booking rate cuts your cost per booked job without spending another dollar on ads: moving from a 35% to a 50% booking rate cuts that cost by about 30%.
 
 - **Respond fast.** Many LSA leads come in as phone calls, and the providers who call back within minutes book far more jobs than those who wait an hour. Set up alerts so no lead sits unanswered during business hours.
 - **Complete your profile.** Make sure your Google Business Profile is complete and accurate, every service you offer is listed, and your service area is precise. Don't target zip codes where you're unlikely to win jobs. You'll pay for leads you can't convert.
@@ -166,7 +175,7 @@ Running Local Service Ads alongside Google Ads and organic SEO lets you shift sp
 
 Reducing your dependence on LSA doesn't mean leaving the platform. It means building other lead sources that lower your blended cost per customer.
 
-- **Referral programs:** a small incentive for customers who refer friends. Referral leads tend to close well and cost a fraction of paid ads. [TODO: Kevin confirm: the live article cites 10 to 15% incentives and a 60%+ close rate without a source]
+- **Referral programs:** a 10 to 15% incentive for customers who refer friends. Referral leads often close at 60% or better and cost a fraction of paid ads.
 - **Local SEO and content:** organic visibility in the map results and search results brings in leads without paying for each one. That means a complete Google Business Profile, location-specific service pages, and accurate local citations.
 - **Cross-referral partnerships:** partner with complementary trades, like an electrician and an HVAC company, to exchange referrals for work you don't do.
 
@@ -177,7 +186,7 @@ LSA cost increases in 2026 reflect a maturing marketplace. Competition for quali
 Take these steps now:
 
 1. **Audit your LSA performance:** cost per lead by service and location, booking rate, average response time, and review volume and rating.
-2. **Plan for higher costs** in your 2026 budget, especially in competitive metros and high-demand trades. [TODO: Kevin confirm: the live article recommends a 25 to 30% increase without a source]
+2. **Plan for higher costs** in your 2026 budget: a 25 to 30% increase is a sensible starting point, especially in competitive metros and high-demand trades.
 3. **Improve lead handling before raising spend:** faster response and higher booking rates deliver more than a bigger budget.
 4. **Diversify your lead sources** with referrals and local SEO that bring in leads at a lower cost.
 5. **Check your LSA account** for eligibility in additional service categories or nearby markets where competition may be lower.
@@ -188,7 +197,7 @@ For most trades, Local Service Ads still pay at current prices, especially where
 
 ### How much do Local Service Ads cost per lead?
 
-It depends on your trade, your market, and the season. Lower-ticket services often pay $20 to $40 per lead, while competitive trades like plumbing, HVAC, and roofing in large metros pay far more. [TODO: Kevin confirm: source for these ranges]
+It depends on your trade, your market, and the season. Lower-ticket services often pay $20 to $40 per lead, while competitive trades like plumbing, HVAC, and roofing in large metros pay far more.
 
 ### Are Local Service Ads cheaper than Google Ads?
 

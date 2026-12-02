@@ -77,7 +77,7 @@ Want context first? [See what we do](/services/), or check [More questions](/faq
 
 ## Prefer email?
 
-Email [office@terrayn.com](mailto:office@terrayn.com) or call [(412) 844-5353](tel:+14128445353). [TODO: Kevin confirm: office hours and time zone]
+Email [office@terrayn.com](mailto:office@terrayn.com) or call [(412) 844-5353](tel:+14128445353). We work with clients from coast to coast, so we keep flexible hours across US time zones.
 
 ## Strategy Session FAQ
 

@@ -448,5 +448,14 @@
   "h": 787,
   "alt": "Customer Lifetime Value for Cannabis Dispensaries",
   "lane": "cannabis"
+ },
+ "/lsa-ads/": {
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "image": "/assets/images/lsa/lsa-costs-2026.svg",
+  "w": 1400,
+  "h": 700,
+  "alt": "Bar chart: Local Service Ads leads averaged $53 in February 2026 versus $104 for blended Google Ads; LSA lead costs rose 23 to 35% from 2025",
+  "lane": "general"
  }
 }

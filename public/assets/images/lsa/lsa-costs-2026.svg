@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700" font-family="Work Sans, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c5528"/><stop offset="1" stop-color="#14361f"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3f8f45"/><stop offset="1" stop-color="#7fd184"/></linearGradient>
+  </defs>
+  <rect width="1400" height="700" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#eef3e3" fill="none">
+    <path d="M0 620 C300 560 500 660 800 590 S1200 520 1400 560"/><path d="M0 650 C300 590 500 690 800 620 S1200 550 1400 590"/><path d="M0 680 C300 620 500 720 800 650 S1200 580 1400 620"/>
+  </g>
+  <text x="80" y="140" fill="#eef3e3" font-size="34" font-weight="600">Average cost per lead, February 2026</text>
+  <text x="80" y="180" fill="#eef3e3" opacity=".7" font-size="22">Home service categories. Source: Google Local Services Ads metrics</text>
+  <!-- axis -->
+  <line x1="80" y1="560" x2="760" y2="560" stroke="#eef3e3" stroke-opacity=".35" stroke-width="2"/>
+  <!-- bars: scale 3.4 px per $ -->
+  <rect x="140" y="407" width="200" height="153" rx="10" fill="url(#g)"/>
+  <rect x="460" y="260" width="200" height="300" rx="10" fill="#eef3e3" fill-opacity=".85"/>
+  <text x="240" y="388" text-anchor="middle" fill="#ffffff" font-size="52" font-weight="700">$53</text>
+  <text x="560" y="242" text-anchor="middle" fill="#ffffff" font-size="52" font-weight="700">$104</text>
+  <text x="240" y="600" text-anchor="middle" fill="#eef3e3" font-size="24">Local Service Ads</text>
+  <text x="560" y="600" text-anchor="middle" fill="#eef3e3" font-size="24">Blended Google Ads</text>
+  <!-- callout -->
+  <g transform="translate(860 250)">
+    <rect width="460" height="300" rx="18" fill="#000" fill-opacity=".22" stroke="#7fd184" stroke-opacity=".5"/>
+    <text x="40" y="120" fill="#7fd184" font-size="96" font-weight="700">23–35%</text>
+    <text x="40" y="180" fill="#eef3e3" font-size="28">rise in LSA lead costs</text>
+    <text x="40" y="220" fill="#eef3e3" font-size="28">across most categories</text>
+    <text x="40" y="260" fill="#eef3e3" opacity=".7" font-size="22">2026 vs 2025</text>
+  </g>
+</svg>

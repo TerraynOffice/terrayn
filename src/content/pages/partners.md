@@ -5,14 +5,12 @@ legacy_urls:
 redirects_from:
   - /partnerships/
 meta_title: Partners | Terrayn
-meta_description: Terrayn partners with Dutchie, SpringBig, Google, AgencyAnalytics, and Revenue Kit so clients get tighter integrations and better data.
+meta_description: Terrayn works with Dutchie, AlpineIQ, Google, AgencyAnalytics, and Revenue Kit so clients get tighter integrations and better data.
 canonical: https://www.terrayn.com/partners/
 schema: WebPage
 faq_json_ld: false
 primary_keyword: terrayn partners
 internal_links:
-  - path: /partnerships/springbig-certified/
-    anchor: SpringBig Certified
   - path: /services/ecommerce-menu-optimization/
     anchor: eCommerce & Menu Optimization
   - path: /services/sms-loyalty-programs/
@@ -37,9 +35,9 @@ We partner with the platforms businesses already run on, so our clients get tigh
 
 Preferred marketing partner (eCommerce and POS). Dutchie Plus website builds, menu optimization, and order-level attribution through GA4 and Dutchie tracking. Find Terrayn under Marketing partners in the Dutchie integrations marketplace. [Visit Dutchie](https://dutchie.com/business/ecommerce/ecommerce-pro)
 
-### SpringBig
+### AlpineIQ
 
-Certified partner (loyalty and SMS). We build and run the text, loyalty, and win-back programs that bring customers back. [SpringBig Certified](/partnerships/springbig-certified/)
+Loyalty and SMS. We build and run the text, loyalty, and win-back programs that bring customers back in AlpineIQ, and we also work within Dutchie Loyalty. See [SMS & Loyalty Programs](/services/sms-loyalty-programs/). [Visit AlpineIQ](https://aiq.com)
 
 ### Google
 
@@ -73,6 +71,6 @@ Our strategists get certified on your product, so your customers get an agency t
 
 ## Think we can help each other?
 
-We review your platform and our shared customer base, set up a 30-minute intro call, and build a referral, integration, or content plan together. Prefer email? Write to [office@terrayn.com](mailto:office@terrayn.com). [TODO: Kevin confirm: partner inquiries go to office@ or to your own address]
+We review your platform and our shared customer base, set up a 30-minute intro call, and build a referral, integration, or content plan together. Prefer email? Write to Kevin Haller at [kevin.haller@terrayn.com](mailto:kevin.haller@terrayn.com).
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

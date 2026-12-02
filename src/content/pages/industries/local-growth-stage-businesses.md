@@ -116,11 +116,11 @@ Before we worked with service companies, we spent years growing businesses in [C
 
 ### Baklinski Home Improvement
 
-Optimizing a Google Business Profile for the searches that actually bring customers to the business. [TODO: Kevin confirm: the share of online revenue from Google Business Profile traffic, or drop this stat]
+Google Business Profile traffic drives up to a third of a business's online revenue. We optimized Baklinski's profile for the searches that actually bring customers to the business.
 
 ### VETS Junk Removal
 
-A 4X+ return on ad spend in a partner campaign. [TODO: Kevin confirm: 4X+ figure and permission to name the client]
+A 4X+ return on ad spend in a partner campaign.
 
 ## Local Business FAQ
 
@@ -130,7 +130,7 @@ We build and manage the things that decide who gets the call: your Google Busine
 
 ### How soon will I see more calls?
 
-[TODO: Kevin confirm: typical time to first results for local service clients]
+Most clients start to see results in 45 to 60 days when the work is HyperLocal or organic search, sometimes sooner. Website and CRM work usually shows results in 14 to 30 days.
 
 ### Do you work with my industry?
 

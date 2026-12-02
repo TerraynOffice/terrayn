@@ -73,6 +73,7 @@ export const NAV: NavItem[] = [
     href: '/blog/',
     children: [
       { label: 'Blog', href: '/blog/' },
+      { label: 'Local Service Ads Cost Guide', href: '/lsa-ads/' },
       { label: 'FAQ', href: '/faq/' },
     ],
   },

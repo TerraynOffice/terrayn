@@ -55,7 +55,13 @@ Strategy and UX, design, build, analytics integration, compliance-ready copy, la
 
 ## Built agentically
 
-We now build sites the way we built this one: fast static pages with no plugin stack to patch, no CMS login to maintain, and code that belongs to you. Pages load quickly on a phone, and every form, call, and booking is tracked. [TODO: Kevin confirm: wording and claims for the agentically built offer, including build time, price, and what is included]
+We now build sites the way we built this one: fast static pages with no plugin stack to patch, no CMS login to maintain, and code that belongs to you. We design with Claude, build in GitHub, and host on Cloudflare or Azure depending on your traffic. Pages load quickly on a phone, and every form, call, and booking is tracked.
+
+- **$3,000** per site build
+- **About 2 weeks** from kickoff, once we have your content and assets
+- **$300/month** optional hosting, optimization, and maintenance
+
+Every build includes the transfer of the code repository to you, plus hosting and DNS setup instructions. Most clients have us host and manage the site for the monthly fee.
 
 ## How our web design process works
 
@@ -83,7 +89,7 @@ Every Terrayn build ships with Google Analytics 4 and revenue attribution, so yo
 
 ### $6,540 per day
 
-A mobile-first rebuild with built-in online ordering turned a Missouri retail partner's website into a sales engine. [TODO: Kevin confirm: the $6,540/day figure and its time frame]
+A mobile-first rebuild with built-in online ordering turned a Missouri retail partner's website into a sales engine.
 
 
 
@@ -91,15 +97,15 @@ A mobile-first rebuild with built-in online ordering turned a Missouri retail pa
 
 ### Do I own my website?
 
-[TODO: Kevin confirm: ownership and hosting terms for agentically built sites]
+Yes. The site lives on your domain, and at launch we transfer the code repository to you with hosting and DNS instructions. Most clients then have us host, optimize, and maintain it for $300 a month.
 
 ### Can you integrate my existing menu, booking, or POS provider?
 
-Yes. We can use your existing POS, booking, or eCommerce solution, built directly into your new website.
+Yes. We can use your existing POS, booking, or eCommerce solution, such as Shopify, WooCommerce, or BigCommerce, built directly into your new website.
 
 ### How long does a website take to build?
 
-[TODO: Kevin confirm: build time for agentically built sites]
+About 2 weeks from kickoff, once we have your content and assets. Builds cost $3,000.
 
 ### Do you handle compliance for regulated businesses?
 

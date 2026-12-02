@@ -78,7 +78,7 @@ Each article is tracked from publish to pageview to lead or order, so you know w
 
 ### Big Buck Gun Shop
 
-Content traffic rose 191% in the first 6 months as new content specific to the business went live. [TODO: Kevin confirm: use +191% or "almost 200%", one figure only]
+Content traffic rose 191% in the first 6 months as new content specific to the business went live.
 
 ## Content Marketing FAQs
 

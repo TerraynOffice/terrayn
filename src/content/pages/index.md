@@ -145,8 +145,6 @@ We track revenue impact monthly, double down on what's working, and grow the ass
 - **700+** growth campaigns
 - **10 yrs** in restricted ad industries
 
-[TODO: Kevin confirm: $100M+ influenced sales and 10 yrs]
-
 Bloom Montana, a 13-store retail chain, worked with us from 2022 to 2024. Across all 13 stores, Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%.
 
 

@@ -48,8 +48,6 @@ Terrayn builds ROI-generating marketing systems, SEO, web, and reputation for di
 - **700+** campaigns
 - **10 years** in cannabis digital marketing
 
-[TODO: Kevin confirm: $100M+ influenced sales and 10 years]
-
 ## We help sophisticated dispensary operators win the digital battleground.
 
 The green rush is over. Winning local cannabis markets takes a well thought out, multi-channel approach. We partner with growth-minded dispensary operators across North America, helping them put digital marketing strategies in place that drive sales.
@@ -58,7 +56,7 @@ Our team is made up of former dispensary marketing managers, operational leaders
 
 ## A digital marketing playbook that works for dispensaries
 
-We all know dispensary marketing is different and nuanced. Having been in the cannabis digital marketing space for 10 years, we've worked with hundreds of dispensaries across the major markets and built a playbook of strategies with proven results. [TODO: Kevin confirm: 10 years and hundreds of dispensaries]
+We all know dispensary marketing is different and nuanced. Having been in the cannabis digital marketing space for 10 years, we've worked with hundreds of dispensaries across the major markets and built a playbook of strategies with proven results.
 
 Strict regulations, advertising restrictions, and shifting consumer demand make traditional marketing ineffective for cannabis. Most ad platforms won't take your money, so growth has to come from local search, content, reviews, your menu, and the customers you already have. Our approach optimizes every part of your online presence, from SEO to local listings, so your dispensary stands out in a competitive market, in a compliant and sustainable way.
 
@@ -76,7 +74,7 @@ Dispensary websites built to rank and convert, with your menu built in, an age g
 
 ### Reputation Management
 
-Review requests that work alongside loyalty tools like SpringBig and AlpineIQ, and compliant responses to every review. Read how to earn more [dispensary Google reviews](/dispensary-google-reviews/).
+Review requests that work alongside loyalty tools like AlpineIQ and Dutchie Loyalty, and compliant responses to every review. Read how to earn more [dispensary Google reviews](/dispensary-google-reviews/).
 
 [Reputation Management](/services/reputation-management/)
 
@@ -106,7 +104,7 @@ Cannabis content writing: SEO blog posts, location pages, product descriptions, 
 
 ### SMS & Loyalty
 
-Points-based and tiered programs connected to your POS, with every message kept compliant. We are a [SpringBig certified partner](/partnerships/springbig-certified/). Read our [dispensary loyalty program strategies](/cannabis-dispensary-loyalty-program-strategies/).
+Points-based and tiered programs connected to your POS, with every message kept compliant. We build programs in AlpineIQ and Dutchie Loyalty. Read our [dispensary loyalty program strategies](/cannabis-dispensary-loyalty-program-strategies/).
 
 [SMS & Loyalty Programs](/services/sms-loyalty-programs/)
 

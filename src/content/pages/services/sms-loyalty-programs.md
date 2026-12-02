@@ -82,7 +82,7 @@ Appointment-based and repeat-service businesses run on return visits: seasonal s
 
 ### 10X+ return on SMS spend
 
-A multi-location retail partner's text program returned more than 10 times its cost. [TODO: Kevin confirm: 10X+ figure]
+A multi-location retail partner's text program returned more than 10 times its cost.
 
 See the platforms we certify on and integrate with on our [Partners](/partners/) page.
 

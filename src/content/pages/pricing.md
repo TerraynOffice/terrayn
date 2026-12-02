@@ -2,12 +2,12 @@
 slug: /pricing/
 legacy_urls:
   - /pricing/
-meta_title: HyperLocal Pricing | Terrayn
-meta_description: "HyperLocal pricing for local businesses and dispensaries: monthly packages per location, plus a la carte services. Book a session to scope your plan."
+meta_title: Pricing | Terrayn
+meta_description: Terrayn charges a flat rate set by your project, not by tiers. Website builds are $3,000. Book a free strategy session for a clear number.
 canonical: https://www.terrayn.com/pricing/
 schema: WebPage
 faq_json_ld: false
-primary_keyword: hyperlocal pricing
+primary_keyword: marketing agency pricing
 internal_links:
   - path: /services/hyperlocal/
     anchor: HyperLocal
@@ -15,6 +15,8 @@ internal_links:
     anchor: Services
   - path: /strategy-session/
     anchor: Strategy session
+  - path: /services/website-design-development/
+    anchor: Website Design & Development
 cta_block:
   primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
   primary_label: Book a Strategy Session
@@ -23,49 +25,36 @@ cta_block:
 
 Pricing
 
-# HyperLocal Pricing
+# One flat rate, set by your project
 
-Monthly packages per location, or individual services a la carte. Every plan starts with a strategy session so we can scope what your business needs. [TODO: Kevin confirm: all prices on this page are current; they are carried over from the live page]
+We don't sell tiers or per-location packages. Every engagement is priced as a flat rate based on what your business needs, the goals you set, and the size of the opportunity. You get a clear number after a free strategy session.
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
-## Packages
+## How we set your rate
 
-### Lite
+### Your needs
 
-**$500** per location, per month.
+The services that move your numbers, from [HyperLocal](/services/hyperlocal/) to a new website. Nothing you don't need.
 
-### Pro
+### Your goals
 
-**$1,500** per location, per month.
+What growth looks like for you: more calls, more booked jobs, more online orders, or new locations.
 
-### Elite
+### Your opportunity
 
-**$3,500** per location, per month.
+Your market, your competition, and how much revenue is on the table in local search.
 
-[TODO: Kevin confirm: what each package includes; the live page lists prices only]
+## Website builds
 
-## A la carte services
+- **$3,000** per site build
+- **About 2 weeks** from kickoff, once we have your content and assets
+- **$300/month** optional hosting, optimization, and maintenance
 
-Add any of these to a package, or buy them on their own.
+Every build includes the transfer of the code repository to you, plus hosting and DNS setup instructions. The site lives on your domain. See [Website Design & Development](/services/website-design-development/).
 
-| Service | Price |
-| --- | --- |
-| HyperLocal Google Business Profile & Maps optimization | $500+ monthly |
-| Google Business Profile suspension assurance | $100+ monthly |
-| Local footprint optimization | $100+ monthly |
-| Location page content creation & optimization | $1,000+ one-time |
-| Website & Google Business Profile photo optimization | $500+ monthly |
-| Website & Google Business Profile FAQs | $250+ monthly |
-| Google Business Profile events & promos | $250+ monthly |
-| Blog strategy & content creation | $1,000+ monthly |
-| Full website optimization (on-page SEO) | $1,000+ one-time |
-| Reputation management | $250+ monthly |
-| UX & conversion optimization | $500+ one-time |
-| Brand & product optimization (eCommerce) | $500+ monthly |
+## What every engagement starts with
 
-## Need something more customized?
-
-Our services are available a la carte or as add-ons to a package at any time. See everything in [HyperLocal](/services/hyperlocal/) and our full list of [services](/services/).
+An audit and footprint analysis of your market, then the immediate site and local fixes, and a live reporting dashboard shared with your team. See all of our [services](/services/).
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

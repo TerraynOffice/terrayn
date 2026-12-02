@@ -43,11 +43,11 @@ A free call with Kevin Haller. We review your market, your search visibility, an
 
 ### What does it cost to work with Terrayn?
 
-It depends on the services and the number of locations. [TODO: Kevin confirm: the live pricing page lists Lite $500, Pro $1,500, and Elite $3,500 per location per month; publish only if current] We give you a clear number after the strategy session.
+We charge a flat rate set by your project: the work you need, your goals, and the size of the opportunity. Website builds are $3,000, with optional hosting and maintenance at $300 a month. We give you a clear number after the strategy session.
 
 ### Who owns the website you build?
 
-[TODO: Kevin confirm: ownership and hosting terms for the static, agentically built sites]
+You do. The site lives on your domain, and at launch we transfer the code repository to you with hosting and DNS instructions. Most clients have us host, optimize, and maintain it for $300 a month.
 
 ### What services do you offer?
 
@@ -75,7 +75,7 @@ Yes. We can use your existing POS, booking, or eCommerce solution, built directl
 
 ### How long does a website take to build?
 
-[TODO: Kevin confirm: build time for the agentically built sites; the live page says less than one week]
+About 2 weeks from kickoff, once we have your content and assets.
 
 ## Reviews and reputation FAQ
 

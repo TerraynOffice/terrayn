@@ -47,8 +47,6 @@ We have employees across the US, just like our clients.
 
 ## Open roles
 
-[TODO: Kevin confirm: list open roles, or keep this note only]
-
-No fit right now? Send a note to [office@terrayn.com](mailto:office@terrayn.com). Learn more about [who we are](/who-we-are/).
+We don't have any open roles right now. If you'd like to be considered when that changes, send a note and your work to [office@terrayn.com](mailto:office@terrayn.com). Learn more about [who we are](/who-we-are/).
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)

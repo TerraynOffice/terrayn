@@ -78,13 +78,16 @@ Because we connect Google Analytics 4 to your menu or store provider, every opti
 
 ## For local businesses
 
-For a service business, the "store" is often a quote request, a booking form, or a small online shop. We apply the same work to those flows: fewer fields, clearer options, and tracking on every step. We work with Shopify, WooCommerce, BigCommerce, and most booking tools. [TODO: Kevin confirm: scope of online booking and service-request work for local businesses]
+For a service business, the "store" is often a quote request, a booking form, or a small online shop. We apply the same work to those flows: fewer fields, clearer options, and tracking on every step. We work with Shopify, WooCommerce, BigCommerce, and most booking tools, and we can build an online store from your POS or a custom booking system when you need one.
 
 Turning one-time buyers into repeat customers is the next step, covered by [SMS & Loyalty Programs](/services/sms-loyalty-programs/).
 
 ## eCommerce results
 
-[TODO: Kevin confirm: pick one figure for the multi-location partner, the live page shows both a 65% increase in transactions and an 88% lift in revenue]
+- **+65%** online transactions
+- **+88%** online revenue
+
+Results for a multi-location retail partner after we rebuilt its online menu and checkout flow.
 
 ## eCommerce Optimization FAQs
 

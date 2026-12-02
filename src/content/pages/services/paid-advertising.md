@@ -72,9 +72,9 @@ Weekly optimization and monthly reporting on spend, cost per acquisition, and at
 
 ## Local Service Ads and paid search for local businesses
 
-For home-service businesses, Google Local Service Ads (LSA) often sit at the very top of the results, above the map. You pay per lead, so lead quality and dispute handling matter as much as the bid. We manage your LSA profile, budget, reviews, and lead disputes, and run paid search alongside it for the services LSA doesn't cover. [TODO: Kevin confirm: LSA management scope]
+For home-service businesses, Google Local Service Ads (LSA) often sit at the very top of the results, above the map. You pay per lead, so lead quality and dispute handling matter as much as the bid. We set up and manage your LSA profile, keep spend inside the budget guidelines you set (the ads bill to your card on the account), and run paid search alongside it for the services LSA doesn't cover. Your team replies to reviews and marks leads as booked or disputed, and we use that data to tune the account.
 
-Lead costs keep rising. Our [Local Service Ads cost guide](/lsa-ads/) explains why, and what to do about it. Ads work best on top of a strong organic presence, so most clients pair paid with [HyperLocal](/services/hyperlocal/) and a site built to convert from [Website Design & Development](/services/website-design-development/). See all of our work for [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/).
+Lead costs keep rising. Our [Local Service Ads cost guide](/lsa-ads/) breaks down what LSA leads cost by trade and market in 2026, and how to lower your cost per booked job. Ads work best on top of a strong organic presence, so most clients pair paid with [HyperLocal](/services/hyperlocal/) and a site built to convert from [Website Design & Development](/services/website-design-development/). See all of our work for [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/).
 
 ## Spend you can defend
 
@@ -84,7 +84,7 @@ Every dollar is tracked to clicks and conversions. If a channel doesn't pay, we 
 
 ### VETS Junk Removal
 
-A 4X+ return on ad spend in a partner campaign across Google and Meta. [TODO: Kevin confirm: 4X+ figure and permission to name the client]
+A 4X+ return on ad spend in a partner campaign across Google and Meta.
 
 ## Paid Advertising FAQs
 

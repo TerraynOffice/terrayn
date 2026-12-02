@@ -29,8 +29,6 @@ Our core values aren't words we put on a website. Our team lives by them every d
 
 [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
 
-[IMAGE TODO: Kevin supplies a candid team photo]
-
 ## Core values we live, work, and play by
 
 ### Impact
@@ -57,13 +55,13 @@ The strength of the wolf is the pack. We live and die as a team. We cover each o
 
 We started in an industry where ads are banned, working with hundreds of businesses across every major market. That discipline, earning growth without paid ads, is what we now bring to any business that wins locally.
 
-[IMAGE TODO: Kevin supplies a founders or early days photo]
+<figure class="founder"><img src="/assets/images/2024/06/1673965001578-1.webp" alt="Trevor Shirk, CEO of Terrayn" width="200" height="200" loading="lazy"><figcaption><strong>Trevor Shirk</strong>, CEO. Trevor started Terrayn in 2016 to help local businesses thrive online.</figcaption></figure>
 
 [See how we work](/services/)
 
-## A tight-knit team
+## Remote by design
 
-We work together in a close, communicative way that lets us deliver for our clients. Want to join us? [Explore careers](/careers/).
+We are a fully remote team spread across the US, working with clients from coast to coast. We stay close through constant communication, shared dashboards, and the same live data our clients see. Want to join us? [Explore careers](/careers/).
 
 ## Want a partner, not a vendor?
 

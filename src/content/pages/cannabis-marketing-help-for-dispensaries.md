@@ -74,7 +74,14 @@ A reputable [cannabis marketing agency](/) understands that a one-size-fits-all 
 
 ## What to expect in the first 90 days
 
-[TODO: Kevin confirm: describe Terrayn's onboarding, for example an audit and strategy session first, then Google Business Profile and site fixes, then content and reporting, with the actual timing]
+The exact plan depends on your scope of work, but most engagements run in this order:
+
+1. **Audit and footprint analysis:** where you rank, how your listings and site perform, and where the revenue is.
+2. **Immediate fixes:** the site and local search issues that hold you back, fixed first.
+3. **Reporting:** a live reporting dashboard shared with your team, so you see the same numbers we do.
+4. **Website build:** where it's in scope, a new site built to rank and convert.
+
+Expect HyperLocal and organic results in 45 to 60 days. Website and CRM work usually shows results in 14 to 30 days.
 
 ## Work with Terrayn
 

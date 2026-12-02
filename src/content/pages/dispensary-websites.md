@@ -266,7 +266,7 @@ The platform matters less than what the site does for shoppers and for search. W
 - **Clear calls to action:** "Shop now", "Order pickup", and "Get directions" visible on every page.
 - **Pages you control:** content and structure you own, so you can update deals and add pages without waiting on a vendor.
 
-At Terrayn we build sites agentically: static, fast pages generated from structured content, with the menu provider handling the shopping cart. [TODO: Kevin confirm: describe the current Terrayn build stack and whether to name the menu providers]
+At Terrayn we build sites agentically: we design with Claude, build in GitHub, and host on Cloudflare or Azure depending on traffic. The result is fast static pages generated from structured content, with your menu or eCommerce provider handling the shopping cart.
 
 ## How to create a dispensary website that drives revenue
 
