@@ -11,6 +11,8 @@ const P = {
   chart: ['M3 3v18h18', 'M7 15l4-4 3 3 5-6'],
   wrench: ['M14.5 6.5a4 4 0 0 0 5 5l-8.8 8.8a2.1 2.1 0 0 1-3-3l8.8-8.8a4 4 0 0 0-2-2z'],
   pen: ['M4 20h4L19 9l-4-4L4 16z', 'M13 7l4 4'],
+  layers: ['M12 3l9 5-9 5-9-5 9-5z', 'M3 13l9 5 9-5'],
+  browser: ['M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z', 'M3 9h18', 'M6 6.5h.01', 'M8.5 6.5h.01', 'M10 13l-2 2 2 2', 'M14 13l2 2-2 2'],
   bag: ['M6 7h12l1 13H5z', 'M9 7V6a3 3 0 0 1 6 0v1'],
   star: ['M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z'],
   message: ['M4 5h16v11H9l-5 4z'],
@@ -28,7 +30,7 @@ const P = {
 const RULES = [
   [/search|seo$|organic|rank/i, 'search'], [/direction|click/i, 'pointer'], [/customer|team|partner|people/i, 'users'],
   [/revenue|sales|price|cost|\$|money|value/i, 'dollar'], [/hyperlocal|local|map|location/i, 'pin'],
-  [/website|web |site|development|build/i, 'wrench'], [/content|copy|writing|blog/i, 'pen'], [/ecommerce|menu|store|shop|order/i, 'bag'],
+  [/^build$/i, 'layers'], [/website|web |site|development|build/i, 'browser'], [/content|copy|writing|blog/i, 'pen'], [/ecommerce|menu|store|shop|order/i, 'bag'],
   [/review|reputation|rating/i, 'star'], [/sms|loyalty|text|message/i, 'message'], [/paid|ads|advertis|lsa/i, 'megaphone'],
   [/waste|dumpster|junk|rental/i, 'truck'], [/radon|air/i, 'wind'], [/concrete|contractor|construction/i, 'hardhat'],
   [/firearm|ffl|gun/i, 'target'], [/fitness|gym/i, 'dumbbell'], [/pet|dog|k9/i, 'paw'], [/report|data|track|measure|growth/i, 'chart'],
