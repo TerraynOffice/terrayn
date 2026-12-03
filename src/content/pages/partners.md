@@ -93,6 +93,8 @@ Search and Bing Places. We manage your Bing Places listing and optimize for Bing
 
 ### Birdeye
 
+![Birdeye logo](/assets/images/partners/birdeye.png)
+
 Reviews and reputation. Review requests, monitoring, and responses across every location. See [Reputation Management](/services/reputation-management/).
 
 [Visit Birdeye](https://birdeye.com/)
