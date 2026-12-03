@@ -3,7 +3,7 @@ slug: /earnings-disclaimer/
 legacy_urls:
   - /earnings-disclaimer/
 meta_title: Earnings Disclaimer | Terrayn
-meta_description: Terrayn makes no guarantee of earnings or results. Read our earnings disclaimer.
+meta_description: "Terrayn's earnings disclaimer: results described on this site are examples, not promises. Your results depend on your market, business, and effort."
 canonical: https://www.terrayn.com/earnings-disclaimer/
 schema: WebPage
 faq_json_ld: false

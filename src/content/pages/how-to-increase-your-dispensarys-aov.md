@@ -2,8 +2,8 @@
 slug: /how-to-increase-your-dispensarys-aov/
 legacy_urls:
   - /how-to-increase-your-dispensarys-aov/
-meta_title: Strategies to Increase Your Dispensary’s AOV | Terrayn
-meta_description: "Explore the best practices for improving your dispensary's AOV, including product bundling, promotions, and customer loyalty tactics for higher profits."
+meta_title: "How to Increase Dispensary Sales by Raising AOV | Terrayn"
+meta_description: "How to increase dispensary sales by raising average order value: bundles, gift cards, delivery, product recommendations, up-sells, and cross-sells."
 canonical: https://www.terrayn.com/how-to-increase-your-dispensarys-aov/
 schema: Article
 faq_json_ld: false

@@ -3,7 +3,7 @@ slug: /dispensary-online-marketing-best-practices/
 legacy_urls:
   - /dispensary-online-marketing-best-practices/
 meta_title: "Dispensary Online Marketing: 5 Tips That Work | Terrayn"
-meta_description: "Five practical ways to market your dispensary online: local search, content, reviews, email and SMS, and a site that converts."
+meta_description: "Five dispensary digital marketing practices that work: local search, content, reviews, email and SMS, and a website that converts visitors to orders."
 canonical: https://www.terrayn.com/dispensary-online-marketing-best-practices/
 schema: Article
 faq_json_ld: true

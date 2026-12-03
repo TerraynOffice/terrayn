@@ -23,7 +23,7 @@ const pages = defineCollection({
       meta_title: z.string().max(60, 'meta_title must be 60 characters or fewer'),
       meta_description: z.string().max(155, 'meta_description must be 155 characters or fewer'),
       canonical: z.string().url(),
-      schema: z.enum(['WebPage', 'Article', 'Service', 'FAQPage', 'AboutPage', 'CollectionPage']),
+      schema: z.enum(['WebPage', 'Article', 'Service', 'FAQPage', 'AboutPage', 'CollectionPage', 'ContactPage']),
       faq_json_ld: z.boolean().default(false),
       primary_keyword: z.string(),
       primary_keyword_volume: z.number().optional(),

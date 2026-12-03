@@ -4,8 +4,8 @@ legacy_urls:
   - /partners/
 redirects_from:
   - /partnerships/
-meta_title: Partners | Terrayn
-meta_description: Terrayn works with Dutchie, AlpineIQ, Google, AgencyAnalytics, and Revenue Kit so clients get tighter integrations and better data.
+meta_title: "Technology Partners: Dutchie, Google & More | Terrayn"
+meta_description: "Terrayn partners with Dutchie, AlpineIQ, Google, Apple Maps, Bing, Birdeye, Semrush, HighLevel, and more so clients get tighter integrations and data."
 canonical: https://www.terrayn.com/partners/
 schema: WebPage
 faq_json_ld: false

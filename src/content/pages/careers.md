@@ -4,8 +4,8 @@ legacy_urls:
   - /careers/
 redirects_from:
   - /careers-2/
-meta_title: Careers | Terrayn
-meta_description: Join a small, remote team that wins local search for dispensaries and local businesses. See open roles or send us a note.
+meta_title: "Careers at Terrayn | Remote Marketing Team"
+meta_description: "Terrayn careers: join a small, remote team that wins local search for dispensaries and local businesses. No open roles right now; send us a note anyway."
 canonical: https://www.terrayn.com/careers/
 schema: WebPage
 faq_json_ld: false

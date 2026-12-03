@@ -5,7 +5,7 @@ legacy_urls:
 redirects_from:
   - /faq-2/
 meta_title: "FAQ: Working With Terrayn | Services & Pricing"
-meta_description: Answers on HyperLocal SEO, websites, reviews, SMS, paid ads, pricing, and what happens on a strategy session. For local and cannabis businesses.
+meta_description: "Terrayn FAQ: answers on HyperLocal SEO, websites, reviews, SMS, paid ads, pricing, and what happens on a strategy session."
 canonical: https://www.terrayn.com/faq/
 schema: FAQPage
 faq_json_ld: true

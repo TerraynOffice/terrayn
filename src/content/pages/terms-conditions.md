@@ -3,7 +3,7 @@ slug: /terms-conditions/
 legacy_urls:
   - /terms-conditions/
 meta_title: Terms & Conditions | Terrayn
-meta_description: The terms and conditions for using the Terrayn website.
+meta_description: "The terms and conditions for using the Terrayn website, including acceptable use, intellectual property, disclaimers, and limits of liability."
 canonical: https://www.terrayn.com/terms-conditions/
 schema: WebPage
 faq_json_ld: false

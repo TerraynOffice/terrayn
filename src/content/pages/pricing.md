@@ -2,8 +2,8 @@
 slug: /pricing/
 legacy_urls:
   - /pricing/
-meta_title: Pricing | Terrayn
-meta_description: Terrayn charges a flat rate set by your project, not by tiers. Website builds are $3,000. Book a free strategy session for a clear number.
+meta_title: "Marketing Agency Pricing: One Flat Rate | Terrayn"
+meta_description: "Terrayn's marketing agency pricing is a flat rate set by your project, not by tiers. Website builds are $3,000. Book a free strategy session for a quote."
 canonical: https://www.terrayn.com/pricing/
 schema: WebPage
 faq_json_ld: false

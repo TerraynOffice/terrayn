@@ -5,7 +5,7 @@ legacy_urls:
   - /industries/
 redirects_from:
   - /industries-2/
-meta_title: Industries We Grow | Terrayn
+meta_title: "Industries We Grow: Local & Cannabis Brands | Terrayn"
 meta_description: "The industries Terrayn grows: home services, contractors, retail, fitness, pet care, and regulated brands. One HyperLocal playbook. Pick your door."
 canonical: https://www.terrayn.com/industries/
 schema: WebPage

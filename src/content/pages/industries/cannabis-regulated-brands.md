@@ -9,11 +9,11 @@ redirects_from:
   - /cannabis-dispensary-marketing-agency/
   - /industries-2/cannabis-regulated-brands/
   - /products/dispensary-intelligence-app/
-meta_title: Cannabis & Regulated Brands Marketing | Terrayn
-meta_description: "Marketing for dispensaries and cannabis brands: SEO, websites, reputation, and menus built to grow sales where ads are restricted."
+meta_title: "Dispensary Marketing Agency for Cannabis Brands | Terrayn"
+meta_description: "A dispensary marketing agency for cannabis and regulated brands: SEO, websites, reputation, and menus built to grow sales where ads are restricted."
 canonical: https://www.terrayn.com/industries/cannabis-regulated-brands/
 schema: WebPage
-faq_json_ld: false
+faq_json_ld: true
 primary_keyword: dispensary marketing agency
 internal_links:
   - path: /services/organic-seo/

@@ -7,7 +7,7 @@ redirects_from:
   - /ai-audit/
   - /dispensary-digital-sales-system-lander/
 meta_title: Book a Strategy Session | Terrayn
-meta_description: Pick a time with Kevin Haller. We review your market, search visibility, and revenue levers, then tell you what we'd do first. No obligation.
+meta_description: "Book a strategy session with Kevin Haller. We review your market, search visibility, and revenue levers, then tell you what we'd do first. No obligation."
 canonical: https://www.terrayn.com/strategy-session/
 schema: WebPage
 faq_json_ld: true

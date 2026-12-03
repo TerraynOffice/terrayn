@@ -2,7 +2,7 @@
 slug: /customer-experience-dispensary/
 legacy_urls:
   - /customer-experience-dispensary/
-meta_title: Grow Dispensary Sales By Marketing Your People | Terrayn
+meta_title: "Dispensary Customer Experience: Market Your People"
 meta_description: Optimize your dispensary shopping experience to grow sales. Discover the benefits of loyalty programs, personalization, and customer-centric practices.
 canonical: https://www.terrayn.com/customer-experience-dispensary/
 schema: Article

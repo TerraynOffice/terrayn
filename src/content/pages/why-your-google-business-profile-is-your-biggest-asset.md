@@ -5,7 +5,7 @@ legacy_urls:
 redirects_from:
   - /gmb-tips/
 meta_title: Why Google Business Profiles Are Vital For Dispensaries
-meta_description: Being one of the longest-standing marketing service providers in the cannabis industry.
+meta_description: "Why is Google Business Profile important? It is the first thing local shoppers see in Search and Maps, and it drives calls, directions, and visits."
 canonical: https://www.terrayn.com/why-your-google-business-profile-is-your-biggest-asset/
 schema: Article
 faq_json_ld: false

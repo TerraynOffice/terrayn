@@ -4,8 +4,8 @@ legacy_urls:
   - /dispensary-marketing-strategies/
 redirects_from:
   - /marketing-for-dispensaries/
-meta_title: Cannabis Marketing Strategies for Dispensaries | Terrayn
-meta_description: "Cannabis marketing strategies that work for dispensaries: local search, content, loyalty, reviews, and paid channels, with compliance in mind."
+meta_title: "Dispensary Marketing Ideas & Strategies That Work | Terrayn"
+meta_description: "Dispensary marketing ideas and strategies that work: local search, content, loyalty, reviews, and paid channels, with compliance in mind."
 canonical: https://www.terrayn.com/dispensary-marketing-strategies/
 schema: Article
 faq_json_ld: true

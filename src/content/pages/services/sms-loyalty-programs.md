@@ -4,7 +4,7 @@ legacy_urls:
   - /services/sms-loyalty-programs/
 redirects_from:
   - /dispensary-marketing-agency-services/loyalty/
-meta_title: SMS & Loyalty Programs That Bring Customers Back | Terrayn
+meta_title: "SMS Marketing & Loyalty Programs for Small Business"
 meta_description: Loyalty and SMS programs tied to transactions so you know which texts pay for themselves. For local businesses, retailers, and service companies.
 canonical: https://www.terrayn.com/services/sms-loyalty-programs/
 schema: Service

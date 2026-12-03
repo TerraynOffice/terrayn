@@ -8,7 +8,7 @@ redirects_from:
 meta_title: "Terrayn Growth Blog: Local Marketing & Cannabis Insights"
 meta_description: "Practical local growth tactics from the Terrayn team: HyperLocal SEO, Google Business Profile, reviews, websites, and cannabis marketing."
 canonical: https://www.terrayn.com/blog/
-schema: WebPage
+schema: CollectionPage
 faq_json_ld: false
 primary_keyword: terrayn blog
 internal_links:

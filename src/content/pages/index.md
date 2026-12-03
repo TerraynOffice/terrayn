@@ -13,7 +13,7 @@ redirects_from:
   - /home-v-1/
   - /home/
 meta_title: "Local Marketing Agency & Dispensary Marketing Company"
-meta_description: Terrayn grows local and growth-stage businesses with HyperLocal SEO, websites, reviews, and paid ads, measured in revenue. Book a free strategy session.
+meta_description: "Terrayn is a local marketing agency for growth-stage businesses: HyperLocal SEO, websites, reviews, and paid ads, measured in revenue. Book a free session."
 canonical: https://www.terrayn.com/
 schema: WebPage
 faq_json_ld: false

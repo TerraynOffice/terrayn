@@ -5,8 +5,8 @@ legacy_urls:
   - /industries/local-growth-stage-businesses/
 redirects_from:
   - /industries-2/local-growth-stage-businesses/
-meta_title: Marketing for Local & Growth-Stage Businesses | Terrayn
-meta_description: HyperLocal SEO, reviews, websites, and Local Service Ads for waste removal, radon, concrete, contractors, and other local businesses.
+meta_title: "Home Services Marketing Agency for Local Businesses"
+meta_description: "A home services marketing agency for local businesses: HyperLocal SEO, reviews, websites, and Local Service Ads for waste removal, radon, and contractors."
 canonical: https://www.terrayn.com/industries/local-growth-stage-businesses/
 schema: WebPage
 faq_json_ld: true

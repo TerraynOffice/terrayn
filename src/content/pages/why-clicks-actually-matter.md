@@ -2,8 +2,8 @@
 slug: /why-clicks-actually-matter/
 legacy_urls:
   - /why-clicks-actually-matter/
-meta_title: Do Website Clicks Actually Matter? | Terrayn
-meta_description: "Why do clicks matter? It's simple. The right clicks bring potential customers one step closer to making a purchase with your business."
+meta_title: "Why Clicks Matter: Organic Click-Through Rate | Terrayn"
+meta_description: "Why do clicks matter? Organic click-through rate shows whether searchers choose you. The right clicks bring customers one step closer to buying."
 canonical: https://www.terrayn.com/why-clicks-actually-matter/
 schema: Article
 faq_json_ld: false

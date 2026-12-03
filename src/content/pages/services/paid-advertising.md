@@ -3,7 +3,7 @@ slug: /services/paid-advertising/
 legacy_urls:
   - /services/paid-advertising/
 meta_title: "PPC Management & Local Service Ads | Terrayn"
-meta_description: Google Local Service Ads, paid search, and Meta, judged on cost per new customer, not clicks. Paid advertising for local and regulated businesses.
+meta_description: "PPC management services for local businesses: Google Local Service Ads, paid search, and Meta, judged on cost per new customer, not clicks."
 canonical: https://www.terrayn.com/services/paid-advertising/
 schema: Service
 faq_json_ld: true

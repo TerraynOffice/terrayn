@@ -8,7 +8,7 @@ meta_title: Top 19 Marketing Ideas to Grow Your Dispensary | Terrayn
 meta_description: Looking to boost your dispensary’s sales? Check out 19 marketing and advertising ideas designed to enhance your reach and attract more clients.
 canonical: https://www.terrayn.com/dispensary-marketing-ideas-for-business-growth/
 schema: Article
-faq_json_ld: false
+faq_json_ld: true
 primary_keyword: how to market your dispensary
 internal_links:
   - path: /industries/cannabis-regulated-brands/

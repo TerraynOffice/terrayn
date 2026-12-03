@@ -2,7 +2,7 @@
 slug: /cannabis-marketing-help-for-dispensaries/
 legacy_urls:
   - /cannabis-marketing-help-for-dispensaries/
-meta_title: How to Hire Dispensary Marketing Support | Terrayn
+meta_title: "Hiring a Cannabis Marketing Consultant or Agency | Terrayn"
 meta_description: "How to hire cannabis marketing help: what an agency should deliver, the questions to ask, and what to expect in the first 90 days."
 canonical: https://www.terrayn.com/cannabis-marketing-help-for-dispensaries/
 schema: Article

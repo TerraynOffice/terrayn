@@ -3,7 +3,7 @@ slug: /holiday-marketing-tips-for-dispensaries/
 legacy_urls:
   - /holiday-marketing-tips-for-dispensaries/
 meta_title: Top Holiday Marketing Tips for Dispensaries | Terrayn
-meta_description: Terrayn is back with some hot tips to grow your dispensary during the holiday season. Learn more here!
+meta_description: "Dispensary holiday marketing tips: daily deals, seasonal products, bundles, gift cards, raffles, loyalty offers, and social posts for the holiday rush."
 canonical: https://www.terrayn.com/holiday-marketing-tips-for-dispensaries/
 schema: Article
 faq_json_ld: false

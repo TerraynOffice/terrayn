@@ -2,8 +2,8 @@
 slug: /what-congress-just-did-to-your-hemp-products-business/
 legacy_urls:
   - /what-congress-just-did-to-your-hemp-products-business/
-meta_title: "The Great THCA Takedown : What Congress Just Did To Your"
-meta_description: Congress Spending Resolutions Impact on THC Product Sales In The Future
+meta_title: "The Hemp THC Ban: What Congress Just Did | Terrayn"
+meta_description: "What the hemp THC ban in the new spending bill means: how the 2018 Farm Bill opened the door, what the bill says, and what comes next for THCA sellers."
 canonical: https://www.terrayn.com/what-congress-just-did-to-your-hemp-products-business/
 schema: Article
 faq_json_ld: false

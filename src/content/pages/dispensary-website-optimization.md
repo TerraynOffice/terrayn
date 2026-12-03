@@ -2,8 +2,8 @@
 slug: /dispensary-website-optimization/
 legacy_urls:
   - /dispensary-website-optimization/
-meta_title: Effective Dispensary Website Optimization Strategies
-meta_description: In the ever-evolving landscape of the cannabis industry, where competition is fierce and regulations are stringent, dispensary owners find themselves.
+meta_title: "Cannabis Website Optimization for Dispensaries | Terrayn"
+meta_description: "Cannabis website optimization for dispensaries: mobile responsiveness, SEO, content, and branding that turn site visits into orders and store visits."
 canonical: https://www.terrayn.com/dispensary-website-optimization/
 schema: Article
 faq_json_ld: true

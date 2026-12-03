@@ -2,7 +2,7 @@
 slug: /seo-blogs-in-dispensary-marketing/
 legacy_urls:
   - /seo-blogs-in-dispensary-marketing/
-meta_title: Top SEO Strategies for Dispensary Marketing | Terrayn
+meta_title: "Cannabis SEO Blogs: Dispensary Blog Strategy | Terrayn"
 meta_description: Learn how to create the best SEO blogs with Terrayn’s cannabis dispensary marketing agency experts! Optimize your dispensary’s cannabis blog with our tips.
 canonical: https://www.terrayn.com/seo-blogs-in-dispensary-marketing/
 schema: Article

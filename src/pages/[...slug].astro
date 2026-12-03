@@ -41,8 +41,17 @@ if (rf.endsWithCta) endCta = null as any;
 const parts = d.slug.split('/').filter(Boolean);
 const crumbs = post
   ? [{ name: 'Home', url: SITE_URL + '/' }, { name: 'Blog', url: SITE_URL + '/blog/' }, { name: rf.h1 || d.meta_title.replace(/\s*\|\s*Terrayn$/, ''), url: d.canonical }]
-  : parts.length > 1
-  ? [{ name: 'Home', url: SITE_URL + '/' }, ...parts.map((p, i) => ({ name: i === parts.length - 1 ? d.meta_title.replace(/\s*\|\s*Terrayn$/, '') : p.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), url: SITE_URL + '/' + parts.slice(0, i + 1).join('/') + '/' }))]
+  : parts.length >= 1
+  ? [{ name: 'Home', url: SITE_URL + '/' }, ...parts.map((p, i) => ({ name: i === parts.length - 1 ? (rf.h1 || d.meta_title.replace(/\s*\|\s*Terrayn$/, '')) : p.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), url: SITE_URL + '/' + parts.slice(0, i + 1).join('/') + '/' }))]
+  : [];
+
+// The blog index lists its posts for search engines (CollectionPage > ItemList).
+const itemList = d.slug === '/blog/'
+  ? (await getCollection('pages'))
+      .filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex)
+      .map((e) => ({ url: e.data.canonical, name: e.data.meta_title.replace(/\s*\|\s*Terrayn$/, ''), date: (e.data.updated || e.data.published)?.toISOString?.() || (posts as any)[e.data.slug]?.updated || (posts as any)[e.data.slug]?.published || '' }))
+      .sort((a, b) => (a.date < b.date ? 1 : -1))
+      .map(({ url, name }) => ({ url, name }))
   : [];
 ---
 <Base
@@ -59,6 +68,7 @@ const crumbs = post
   endCta={endCta}
   current={d.slug}
   breadcrumbs={crumbs}
+  itemList={itemList}
   article={post ? { headline: rf.h1, wordCount: rf.words, keywords: d.primary_keyword, section: lane === 'cannabis' ? 'Cannabis Marketing' : 'Local Growth', imageW: meta.w, imageH: meta.h } : undefined}
 >
   <Content />

@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import DIMS_JSON from '../data/img-dims.json';
+const DIMS = DIMS_JSON as Record<string, [number, number]>;
 import {
   CALENDAR_URL, CTA_LABEL, SITE_URL, SITE_NAME, LEGAL_NAME, CONTACT, SOCIALS, ORG_DESCRIPTION, LOGO_DARK, GTM_ID,
 } from '../config/site';
@@ -21,15 +23,20 @@ interface Props {
   endCta?: { heading: string; line?: string; label?: string } | null;
   current?: string;
   breadcrumbs?: { name: string; url: string }[];
+  itemList?: { url: string; name: string }[];
   article?: { headline?: string; wordCount?: number; keywords?: string; section?: string; imageW?: number; imageH?: number };
 }
 const {
   title, description, canonical, schema = 'WebPage', faqs = [], faqJsonLd = false, image, published, updated,
-  noindex = false, endCta = { heading: "Ready to grow? Let's find out." }, current = '', breadcrumbs = [], article,
+  noindex = false, endCta = { heading: "Ready to grow? Let's find out." }, current = '', breadcrumbs = [], article, itemList = [],
 } = Astro.props;
 
 const isHome = canonical === SITE_URL + '/';
-const ogImage = new URL(image || '/assets/brand/og-default.png', SITE_URL).href;
+// Social cards need a raster image: an SVG hero falls back to its PNG twin (same path, .png).
+let ogPath = image || '/assets/brand/og-default.png';
+if (/\.svg$/i.test(ogPath)) ogPath = DIMS[ogPath.replace(/\.svg$/i, '.png')] ? ogPath.replace(/\.svg$/i, '.png') : '/assets/brand/og-default.png';
+const ogImage = new URL(ogPath, SITE_URL).href;
+const ogDims = DIMS[decodeURI(ogPath)] as [number, number] | undefined;
 const orgId = SITE_URL + '/#organization';
 
 const graph: Record<string, unknown>[] = [
@@ -39,8 +46,11 @@ const graph: Record<string, unknown>[] = [
     name: SITE_NAME,
     legalName: LEGAL_NAME,
     url: SITE_URL + '/',
-    logo: SITE_URL + LOGO_DARK,
-    image: SITE_URL + LOGO_DARK,
+    logo: { '@type': 'ImageObject', '@id': SITE_URL + '/#logo', url: SITE_URL + LOGO_DARK, width: 880, height: 238, caption: SITE_NAME },
+    image: { '@id': SITE_URL + '/#logo' },
+    founder: { '@type': 'Person', name: 'Trevor Shirk' },
+    areaServed: { '@type': 'Country', name: 'United States' },
+    knowsAbout: ['Local SEO', 'Google Business Profile', 'Search engine optimization', 'Website design', 'Reputation management', 'SMS marketing', 'Local Service Ads', 'Paid search', 'Cannabis marketing'],
     description: ORG_DESCRIPTION,
     email: CONTACT.email,
     telephone: CONTACT.phoneE164,
@@ -55,7 +65,7 @@ const graph: Record<string, unknown>[] = [
     contactPoint: { '@type': 'ContactPoint', telephone: CONTACT.phoneE164, email: CONTACT.email, contactType: 'sales' },
     sameAs: SOCIALS.map((s) => s.url),
   },
-  { '@type': 'WebSite', '@id': SITE_URL + '/#website', url: SITE_URL + '/', name: SITE_NAME, publisher: { '@id': orgId } },
+  { '@type': 'WebSite', '@id': SITE_URL + '/#website', url: SITE_URL + '/', name: SITE_NAME, publisher: { '@id': orgId }, inLanguage: 'en-US' },
 ];
 
 const pageNode: Record<string, unknown> = {
@@ -64,6 +74,12 @@ const pageNode: Record<string, unknown> = {
   name: title,
   description,
   isPartOf: { '@id': SITE_URL + '/#website' },
+  inLanguage: 'en-US',
+  primaryImageOfPage: { '@type': 'ImageObject', url: ogImage, ...(ogDims ? { width: ogDims[0], height: ogDims[1] } : {}) },
+  ...(breadcrumbs.length ? { breadcrumb: { '@id': canonical + '#breadcrumb' } } : {}),
+  ...(published && schema !== 'Article' ? { datePublished: published } : {}),
+  ...((updated || published) && schema !== 'Article' ? { dateModified: updated || published } : {}),
+  ...(isHome ? { about: { '@id': orgId } } : {}),
 };
 if (schema === 'Article') {
   Object.assign(pageNode, {
@@ -86,8 +102,10 @@ if (schema === 'Article') {
     '@type': 'Service',
     '@id': canonical + '#service',
     name: title.replace(/\s*\|\s*Terrayn$/, ''),
+    serviceType: title.replace(/\s*\|\s*Terrayn$/, ''),
     description,
     provider: { '@id': orgId },
+    mainEntityOfPage: { '@id': canonical + '#page' },
     areaServed: { '@type': 'Country', name: 'United States' },
     url: canonical,
   });
@@ -95,6 +113,12 @@ if (schema === 'Article') {
   Object.assign(pageNode, { '@type': schema === 'FAQPage' ? 'WebPage' : schema });
 }
 graph.push(pageNode);
+if (itemList.length) {
+  pageNode.mainEntity = {
+    '@type': 'ItemList',
+    itemListElement: itemList.map((it, i) => ({ '@type': 'ListItem', position: i + 1, url: it.url, name: it.name })),
+  };
+}
 if (faqJsonLd && faqs.length) {
   graph.push({
     '@type': 'FAQPage',
@@ -105,6 +129,7 @@ if (faqJsonLd && faqs.length) {
 if (breadcrumbs.length) {
   graph.push({
     '@type': 'BreadcrumbList',
+    '@id': canonical + '#breadcrumb',
     itemListElement: breadcrumbs.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: b.url })),
   });
 }
@@ -128,11 +153,16 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    {ogDims && <meta property="og:image:width" content={String(ogDims[0])} />}
+    {ogDims && <meta property="og:image:height" content={String(ogDims[1])} />}
+    <meta property="og:image:alt" content={title} />
+    <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@terrayndigital1" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={title} />
     <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" />
     <link rel="icon" href="/assets/brand/favicon-256.png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />

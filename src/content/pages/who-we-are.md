@@ -4,7 +4,7 @@ legacy_urls:
   - /who-we-are/
 redirects_from:
   - /about/
-meta_title: Who We Are | Terrayn
+meta_title: "Who We Are: Local Search Growth Partners | Terrayn"
 meta_description: Terrayn is a small team of local search specialists. Cannabis marketing experts turned growth partners for local businesses. Partners, not vendors.
 canonical: https://www.terrayn.com/who-we-are/
 schema: AboutPage

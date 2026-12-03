@@ -5,7 +5,7 @@ legacy_urls:
 redirects_from:
   - /dispensary-marketing-agency-services/ecommerce/
 meta_title: "eCommerce Optimization Services | Terrayn"
-meta_description: We optimize your online store, menu, or booking flow so more visits become orders, measured in GA4 transactions and revenue.
+meta_description: "Our ecommerce optimization services tune your online store, menu, or booking flow so more visits become orders, measured in GA4 transactions and revenue."
 canonical: https://www.terrayn.com/services/ecommerce-menu-optimization/
 schema: Service
 faq_json_ld: true

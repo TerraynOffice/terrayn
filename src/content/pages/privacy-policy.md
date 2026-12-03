@@ -3,7 +3,7 @@ slug: /privacy-policy/
 legacy_urls:
   - /privacy-policy/
 meta_title: Privacy Policy | Terrayn
-meta_description: How Terrayn collects, uses, and protects your personal information.
+meta_description: "Terrayn's privacy policy: what personal information we collect on this website, how we use and protect it, and how to contact us with questions."
 canonical: https://www.terrayn.com/privacy-policy/
 schema: WebPage
 faq_json_ld: false

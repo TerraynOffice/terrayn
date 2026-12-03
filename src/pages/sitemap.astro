@@ -11,7 +11,7 @@ const groups = [
   { title: 'Blog', items: all.filter((e) => isPost(e.data.slug, e.data.schema)) },
 ].map((g) => ({ ...g, items: g.items.sort((a, b) => a.data.slug.localeCompare(b.data.slug)) }));
 ---
-<Base title="Site Map | Terrayn" description="Every page on terrayn.com: services, industries, case studies, blog posts, and company pages." canonical="https://www.terrayn.com/sitemap/">
+<Base title="Site Map | Terrayn" description="Every page on terrayn.com in one place: services, industries, partners, pricing, the blog, and company pages for local and cannabis businesses." canonical="https://www.terrayn.com/sitemap/">
   <header class="hero"><div class="container hero-grid"><div class="hero-text"><h1>Site map</h1><p>Every page on terrayn.com, grouped by section.</p></div></div></header>
   {groups.map((g, i) => (
     <section class={`band ${i % 2 ? 'band-b' : 'band-a'}`}>

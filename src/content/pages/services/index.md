@@ -6,7 +6,7 @@ redirects_from:
   - /marketplace/
   - /main-nav-service-page-v2/
 meta_title: "Marketing Services for Small Business | Terrayn"
-meta_description: HyperLocal SEO, organic SEO, websites, content, reviews, SMS, and paid ads for local and growth-stage businesses. Book a strategy session.
+meta_description: "Marketing services for small business: HyperLocal SEO, organic SEO, websites, content, reviews, SMS, and paid ads, all measured in revenue."
 canonical: https://www.terrayn.com/services/
 schema: Service
 faq_json_ld: true
