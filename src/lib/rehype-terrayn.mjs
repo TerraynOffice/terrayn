@@ -25,6 +25,9 @@ import path from 'node:path';
 
 let POSTS = {};
 try { POSTS = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/data/posts.json'), 'utf8')); } catch { POSTS = {}; }
+// Intrinsic image sizes from scripts/img-dims.mjs, so images reserve space before they load.
+let DIMS = {};
+try { DIMS = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/data/img-dims.json'), 'utf8')); } catch { DIMS = {}; }
 const fmtDate = (s) => new Date(s + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 const isEl = (n, tag) => n && n.type === 'element' && (!tag || n.tagName === tag);
@@ -190,6 +193,45 @@ export default function rehypeTerrayn() {
       }
     });
 
+    if (post) {
+      // Heading levels never skip (an h4 straight under an h2 becomes an h3). Text is unchanged.
+      const stack = [];
+      visit(tree, 'element', (n) => {
+        const m = /^h([1-6])$/.exec(n.tagName);
+        if (!m) return;
+        const orig = +m[1];
+        while (stack.length && stack[stack.length - 1][0] >= orig) stack.pop();
+        const lv = stack.length ? Math.min(orig, stack[stack.length - 1][1] + 1) : orig;
+        n.tagName = 'h' + lv;
+        stack.push([orig, lv]);
+      });
+      // Runs of "✅ item ✅ item" in one paragraph become a check list (same words, one item per line).
+      visit(tree, 'element', (n, idx, parent) => {
+        if (!parent || n.tagName !== 'p' || (toString(n).match(/✅/g) || []).length < 2) return;
+        const items = [];
+        let cur = null;
+        for (const k of n.children) {
+          if (k.type === 'text' && k.value.includes('✅')) {
+            const parts = k.value.split('✅');
+            parts.forEach((t, j) => {
+              if (j > 0) { cur = h('li', []); items.push(cur); }
+              const v = j > 0 ? t.replace(/^\s+/, '') : t;
+              if (v && cur) cur.children.push({ type: 'text', value: v });
+              else if (v.trim() && !cur) { cur = h('li', []); items.push(cur); cur.children.push({ type: 'text', value: v }); }
+            });
+          } else if (k.type === 'element' && k.tagName === 'br') { /* line break between items */ }
+          else if (cur) cur.children.push(k);
+          else { cur = h('li', []); items.push(cur); cur.children.push(k); }
+        }
+        items.forEach((li) => { const t = li.children[li.children.length - 1]; if (t && t.type === 'text') t.value = t.value.replace(/\s+$/, ''); });
+        parent.children[idx] = h('ul', { className: ['checks'] }, items);
+      });
+      // A lone "or" left between two banner CTAs reads as a stray word; keep it as a divider.
+      visit(tree, 'element', (n) => {
+        if (n.tagName === 'p' && toString(n).trim().toLowerCase() === 'or') cls(n, 'or-divider');
+      });
+    }
+
     // External links: rel=noopener (content brief §7.4).
     visit(tree, 'element', (n) => {
       if (n.tagName === 'a' && /^https?:/.test(n.properties.href || '') && !/^https:\/\/www\.terrayn\.com/.test(n.properties.href)) {
@@ -198,6 +240,8 @@ export default function rehypeTerrayn() {
       if (n.tagName === 'img') {
         n.properties.loading = n.properties.loading || 'lazy';
         n.properties.decoding = 'async';
+        const d = DIMS[decodeURI(n.properties.src || '')];
+        if (d && !n.properties.width) { n.properties.width = d[0]; n.properties.height = d[1]; }
       }
     });
 
@@ -210,6 +254,8 @@ export default function rehypeTerrayn() {
     }
     if (!eyebrow && post) eyebrow = h('p', { className: ['eyebrow'] }, lane === 'cannabis' ? 'Cannabis Marketing' : 'Local Growth');
     const h1 = kids.findIndex((n) => isEl(n, 'h1'));
+    if (h1 !== -1) fm.h1 = toString(kids[h1]).trim();
+    fm.words = toString(tree).split(/\s+/).filter(Boolean).length;
     const firstH2 = kids.findIndex((n) => isEl(n, 'h2'));
     const heroEnd = firstH2 === -1 ? kids.length : firstH2;
     let heroNodes = h1 === -1 ? [] : kids.slice(h1, heroEnd);
@@ -309,20 +355,31 @@ export default function rehypeTerrayn() {
       heroNodes.push(ctaBlock(CTA_LINES.hero[lane], slug.startsWith('/lsa-ads/') ? 'Book an LSA Review' : CTA_LABEL, 'cta-hero'));
     }
     // Post meta (date line) and featured image, from frontmatter or src/data/posts.json.
+    let postFigure = null;
     if (post) {
       const m = POSTS[slug] || {};
       const pub = fm.published ? new Date(fm.published).toISOString().slice(0, 10) : m.published;
       const upd = fm.updated ? new Date(fm.updated).toISOString().slice(0, 10) : m.updated;
       const line = 'By Terrayn' + (upd && upd !== pub ? ` · Updated ${fmtDate(upd)}` : pub ? ` · ${fmtDate(pub)}` : '');
+      const mins = Math.max(1, Math.round(fm.words / 230));
       heroNodes.push(h('p', { className: ['post-meta'] }, [
-        line.split(' · ')[0],
-        ...(upd || pub ? [' · ', h('time', { datetime: upd || pub }, line.split(' · ')[1])] : []),
+        h('span', line.split(' · ')[0]),
+        ...(upd || pub ? [h('time', { datetime: upd || pub }, line.split(' · ')[1])] : []),
+        h('span', `${mins} min read`),
+      ]));
+      heroNodes.unshift(h('nav', { className: ['crumbs'], ariaLabel: 'Breadcrumb' }, [
+        h('ol', [
+          h('li', [h('a', { href: '/' }, 'Home')]),
+          h('li', [h('a', { href: '/blog/' }, 'Blog')]),
+          h('li', { ariaCurrent: 'page' }, fm.h1 || ''),
+        ]),
       ]));
       const img = fm.hero_image || m.image;
-      if (img) heroNodes.push(h('figure', { className: ['post-hero-img'] }, [h('img', { src: img, alt: fm.hero_alt || m.alt || '', width: m.w, height: m.h, loading: 'eager', fetchpriority: 'high', decoding: 'async' })]));
+      if (img) postFigure = h('figure', { className: ['post-hero-img'] }, [h('img', { src: img, alt: fm.hero_alt || m.alt || '', width: m.w, height: m.h, loading: 'eager', fetchpriority: 'high', decoding: 'async' })]);
     }
-    const heroText = h('div', { className: ['hero-text'] }, [eyebrow, ...heroNodes].filter(Boolean));
-    const side = heroAside || (heroImg ? h('figure', { className: ['hero-figure'] }, [heroImg]) : heroCards);
+    const crumbs = post && isEl(heroNodes[0], 'nav') ? heroNodes.shift() : null;
+    const heroText = h('div', { className: ['hero-text'] }, [crumbs, eyebrow, ...heroNodes].filter(Boolean));
+    const side = heroAside || postFigure || (heroImg ? h('figure', { className: ['hero-figure'] }, [heroImg]) : heroCards);
     const hero = h('header', { className: ['hero', side ? 'hero-split' : '', article ? 'hero-article' : '', post ? 'hero-post' : ''].filter(Boolean) }, [
       h('div', { className: ['container', 'hero-grid'] }, [heroText, side].filter(Boolean)),
     ]);
@@ -335,7 +392,20 @@ export default function rehypeTerrayn() {
       if (introNodes.length) col.children.push(h('div', { className: ['prose-intro'] }, decorate(introNodes)));
       sections.forEach((s, idx) => {
         const body = decorate(s.body);
-        const block = h('section', { className: ['prose-section', s.faq ? 'faq' : ''].filter(Boolean), 'aria-labelledby': s.h2.properties.id }, [s.h2, ...(s.faq ? cardify(body) : body)]);
+        let faqBody = null;
+        if (s.faq && post && /^(faqs?|frequently asked questions)\b|\bfaqs?$/i.test(toString(s.h2).trim())) {
+          const items = [];
+          let cur = null;
+          const lead = [];
+          for (const n of body) {
+            if (isEl(n, 'h3')) { cur = h('details', { className: ['acc'] }, [h('summary', [toString(n)]), h('div', { className: ['acc-body'] }, [])]); items.push(cur); }
+            else if (cur) cur.children[1].children.push(n);
+            else lead.push(n);
+          }
+          if (items[0]) items[0].properties.open = true;
+          faqBody = [...lead, ...items];
+        }
+        const block = h('section', { className: ['prose-section', s.faq ? 'faq' : '', /^keep reading$/i.test(toString(s.h2).trim()) ? 'keep-reading' : ''].filter(Boolean), 'aria-labelledby': s.h2.properties.id }, [s.h2, ...(faqBody || (s.faq ? cardify(body) : body))]);
         col.children.push(block);
         if (idx === 0 && sections.length > 1 && !hasCalendar(s.body)) {
           col.children.push(ctaBlock(post ? CTA_LINES.blogInline[lane] : CTA_LINES.mid[lane], slug === '/lsa-ads/' ? 'Book an LSA Review' : CTA_LABEL, 'cta-mid'));

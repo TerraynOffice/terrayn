@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
+import RelatedPosts from '../components/RelatedPosts.astro';
 import { laneFor, isPost, CTA_LINES } from '../lib/lanes.mjs';
 import { SITE_URL } from '../config/site';
 import posts from '../data/posts.json';
@@ -38,7 +39,9 @@ if (rf.endsWithCta) endCta = null as any;
 
 // Breadcrumbs for nested pages.
 const parts = d.slug.split('/').filter(Boolean);
-const crumbs = parts.length > 1
+const crumbs = post
+  ? [{ name: 'Home', url: SITE_URL + '/' }, { name: 'Blog', url: SITE_URL + '/blog/' }, { name: rf.h1 || d.meta_title.replace(/\s*\|\s*Terrayn$/, ''), url: d.canonical }]
+  : parts.length > 1
   ? [{ name: 'Home', url: SITE_URL + '/' }, ...parts.map((p, i) => ({ name: i === parts.length - 1 ? d.meta_title.replace(/\s*\|\s*Terrayn$/, '') : p.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), url: SITE_URL + '/' + parts.slice(0, i + 1).join('/') + '/' }))]
   : [];
 ---
@@ -56,7 +59,9 @@ const crumbs = parts.length > 1
   endCta={endCta}
   current={d.slug}
   breadcrumbs={crumbs}
+  article={post ? { headline: rf.h1, wordCount: rf.words, keywords: d.primary_keyword, section: lane === 'cannabis' ? 'Cannabis Marketing' : 'Local Growth', imageW: meta.w, imageH: meta.h } : undefined}
 >
   <Content />
   {d.slug === '/blog/' && <PostList />}
+  {post && <RelatedPosts current={d.slug} lane={lane} />}
 </Base>

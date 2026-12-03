@@ -21,10 +21,11 @@ interface Props {
   endCta?: { heading: string; line?: string; label?: string } | null;
   current?: string;
   breadcrumbs?: { name: string; url: string }[];
+  article?: { headline?: string; wordCount?: number; keywords?: string; section?: string; imageW?: number; imageH?: number };
 }
 const {
   title, description, canonical, schema = 'WebPage', faqs = [], faqJsonLd = false, image, published, updated,
-  noindex = false, endCta = { heading: "Ready to grow? Let's find out." }, current = '', breadcrumbs = [],
+  noindex = false, endCta = { heading: "Ready to grow? Let's find out." }, current = '', breadcrumbs = [], article,
 } = Astro.props;
 
 const isHome = canonical === SITE_URL + '/';
@@ -66,12 +67,16 @@ const pageNode: Record<string, unknown> = {
 };
 if (schema === 'Article') {
   Object.assign(pageNode, {
-    '@type': 'Article',
-    headline: title,
+    '@type': article ? 'BlogPosting' : 'Article',
+    headline: (article?.headline || title.replace(/\s*\|\s*Terrayn$/, '')).slice(0, 110),
     author: { '@id': orgId },
     publisher: { '@id': orgId },
-    mainEntityOfPage: canonical,
-    image: ogImage,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+    image: article?.imageW ? { '@type': 'ImageObject', url: ogImage, width: article.imageW, height: article.imageH } : ogImage,
+    inLanguage: 'en-US',
+    ...(article?.wordCount ? { wordCount: article.wordCount } : {}),
+    ...(article?.keywords ? { keywords: article.keywords } : {}),
+    ...(article?.section ? { articleSection: article.section } : {}),
     ...(published ? { datePublished: published } : {}),
     ...(updated || published ? { dateModified: updated || published } : {}),
   });
@@ -115,6 +120,9 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <meta property="og:type" content={schema === 'Article' ? 'article' : 'website'} />
+    {schema === 'Article' && published && <meta property="article:published_time" content={published} />}
+    {schema === 'Article' && (updated || published) && <meta property="article:modified_time" content={updated || published} />}
+    {article?.section && <meta property="article:section" content={article.section} />}
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

@@ -490,11 +490,11 @@ When built and optimized correctly, it should:
 
 & of course, if you run into any snags while implementing these strategies, reach out. We can’t work with everybody, but at a bare minimum, we love helping dispensary operators succeed and would be happy to get you pointed in the right direction.
 
-[![](/assets/images/2025/02/Terrayn-Content-Library-CTA.webp)](/blog/)
+[![Want to learn more proven dispensary marketing strategies and tactics? Browse the Terrayn blog](/assets/images/2025/02/Terrayn-Content-Library-CTA.webp)](/blog/)
 
 **or**
 
-[![](/assets/images/2025/02/Crab-Tree-Local-Overview-3.webp)](/contact/)
+[![See if your dispensary is a fit to partner with Terrayn. Get in touch](/assets/images/2025/02/Crab-Tree-Local-Overview-3.webp)](/contact/)
 
 
 ## Keep reading

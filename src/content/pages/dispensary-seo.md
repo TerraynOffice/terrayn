@@ -127,7 +127,7 @@ Google ranks websites based on **trust & authority.** One of the **biggest ranki
 ✅ **Guest posting & PR**, Get featured on **cannabis blogs, industry news sites, and local publications.**
 ✅ **Local partnerships**, Build relationships with **local businesses & cannabis brands** that link to your site.
 
-![](/assets/images/2024/06/eComm-Opt-1.webp)Cannabis specific directories like Dutchie, Weedmaps, and Leafly are great places to get industry specific, high authority backlinks.
+![Dispensary ecommerce site on a laptop and phone with cannabis menu platform logos](/assets/images/2024/06/eComm-Opt-1.webp)Cannabis specific directories like Dutchie, Weedmaps, and Leafly are great places to get industry specific, high authority backlinks.
 
 🚨 **What to avoid:**
 ❌ **Buying cheap backlinks**, Google can penalize you for spammy, low-quality links.
@@ -293,11 +293,11 @@ Taking complete ownership and control of your local online presence and SEO isn�
 
 Your Google Business Profile is your biggest digital asset, by far. Here’s how you can make it work harder for you:
 
-![](/assets/images/2025/01/Kapha-Cannabis-Local-Overview-5.webp)
+![Google map pack results for dispensary near me](/assets/images/2025/01/Kapha-Cannabis-Local-Overview-5.webp)
 
 **Naming Conventions –** How you name your GBP profile matters. Aligning it with searcher intent helps Google relate your listing with top keywords & phrases. Similar to how a “direct match domain” works and why that is valuable. Run a quick Google search to learn more on that.  **We do not suggest keyword stuffing your naming convention,** but consider getting a DBA for your dispensary that includes some juicy search terms and phrases. The best thing you can do is check out what top performers in your market are doing and use that to inform your strategy. There’s a balance between optimization and compliance, be cautious & have your business documents prepared in case you trigger a dispensary Google Business Profile suspension. (<– Check this out to figure out how to get it back online)
 
-![](/assets/images/2025/01/Kapha-Cannabis-Local-Overview-6-1024x665.webp)
+![Google search results with the top-ranked dispensary and its Business Profile](/assets/images/2025/01/Kapha-Cannabis-Local-Overview-6-1024x665.webp)
 
 **Photos, Descriptions & Categories**, Your profile should visually represent the quality and professionalism of your dispensary. High-quality photos, detailed descriptions, and accurate categories can make a massive difference in how you’re found & perceived online. Use consistent photo uploads to show Google you’re an active, reputable cannabis store. We’ve found that uploading photos on a consistent schedule can increase local rankings.
 
@@ -309,7 +309,7 @@ Furthermore, thoughtful responses show customers (and Google) that you care abou
 
 Citations are mentions of your dispensary’s name, address, and phone number (NAP) across the internet. Think listings. Platforms like Yelp, Apple Maps, Foursquare, YellowPages, BBB, etc.. These are all high-authority sites that can help Google understand your dispensary is legit and not “crap on the map”.
 
-![](/assets/images/2025/01/2402x1352-1024x576.webp)
+![Logos of local citation and directory sites including Google, Apple Maps, Yelp, and Facebook](/assets/images/2025/01/2402x1352-1024x576.webp)
 
 A few key points on citations:
 
@@ -339,13 +339,13 @@ Designing them into an accordion-type widget allows you to pack tons of great co
 
 Here’s a look:
 
-![](/assets/images/2025/01/Best-Kansas-City-Recreational-Dispensary-FTE-Brookside-01-29-2025_11_53_AM-1024x811.webp)
+![FAQ section on a dispensary location page](/assets/images/2025/01/Best-Kansas-City-Recreational-Dispensary-FTE-Brookside-01-29-2025_11_53_AM-1024x811.webp)
 
 Shopping Focused, Ultimately, this location page is going to serve as a homepage for that specific location. Just like the actual homepage, we want to include shopping focused sections to help boost conversion rate. If all goes as planned, this page will rank for a lot of geo-identifier keywords like “dispensary in {city},” so including shopping widgets will help users get through the purchase journey faster.
 
 **Here is a full example of an extremely high-performing location page complete with all elements we just covered:**
 
-![](/assets/images/2025/01/Ideal-Dispensary-Website-Location-Page-for-Local-SEO.webp)
+![Full dispensary location page built for local SEO](/assets/images/2025/01/Ideal-Dispensary-Website-Location-Page-for-Local-SEO.webp)
 
 ### Get your local events listed digitally
 
@@ -353,13 +353,13 @@ Hosting events isn’t just good for building community, it’s also great for L
 
 Think about it, have you ever been bored and jumped on your phone and looked for events near you? Maybe you hit a search like “things to do in {city} this weekend,” and Google returns something like this:
 
-![](/assets/images/2025/01/Kapha-Cannabis-Local-Overview-4.webp)
+![Dispensary pop-up events listed in Google search](/assets/images/2025/01/Kapha-Cannabis-Local-Overview-4.webp)
 
 Notice how all these events are from a dispensary. As a dispensary owner, you can get your events listed like this which can help drive some additional traffic into your store. These events also get listed on your Google Business Profile which can further help potential customers choose your dispensary over a competitor and also helps Google build more location relevance for your profile. **Furthermore, this can be a powerful workaround to get deals and promos listed on your GBP(<- knowledge bomb).**
 
 Here is what it looks like when you can get these featured directly on your profile.
 
-![](/assets/images/2025/01/Screenshot-2025-01-27-at-3.30.29-PM.webp)
+![Dispensary events shown in the Google events panel](/assets/images/2025/01/Screenshot-2025-01-27-at-3.30.29-PM.webp)
 
 To get these events listed in Google search, create and promote local events through platforms like Eventbrite, Facebook, and your GBP profile, as well as other local directories. Google scrapes these sources for its event listings. There is also some secret sauce to get them to pull them from your own website as well.
 
@@ -451,11 +451,11 @@ SEO is one of the **most powerful growth drivers** for dispensaries. When done r
 
 The strategies in this guide are **battle-tested across hundreds of dispensaries.** If you run into any snags along the way, feel free to reach out. We love helping dispensary operators succeed, and while we can only work with a select number of partners each quarter, we’re always happy to have a conversation.
 
-[![](/assets/images/2025/02/Terrayn-Content-Library-CTA.webp)](/blog/)
+[![Want to learn more proven dispensary marketing strategies and tactics? Browse the Terrayn blog](/assets/images/2025/02/Terrayn-Content-Library-CTA.webp)](/blog/)
 
 **or**
 
-[![](/assets/images/2025/02/Crab-Tree-Local-Overview-3.webp)](/contact/)
+[![See if your dispensary is a fit to partner with Terrayn. Get in touch](/assets/images/2025/02/Crab-Tree-Local-Overview-3.webp)](/contact/)
 
 
 ## Keep reading
