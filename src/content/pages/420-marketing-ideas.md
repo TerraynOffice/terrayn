@@ -2,12 +2,12 @@
 slug: /420-marketing-ideas/
 legacy_urls:
   - /420-marketing-ideas/
-meta_title: "420 Ideas for Dispensaries: Events & Sales | Terrayn"
+meta_title: "4/20 Dispensary Ideas: Events, Sales & Promotions | Terrayn"
 meta_description: "Dispensary 4/20 ideas: parties, sales, education events, and atmosphere that turn a one-day spike into repeat customers."
 canonical: https://www.terrayn.com/420-marketing-ideas/
 schema: Article
 faq_json_ld: false
-primary_keyword: dispensary marketing ideas
+primary_keyword: 4/20 dispensary ideas
 internal_links:
   - path: /services/sms-loyalty-programs/
     anchor: SMS & Loyalty Programs

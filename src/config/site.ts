@@ -11,8 +11,8 @@ export const LEGAL_NAME = 'Terrayn, Co.';
 
 export const CONTACT = {
   email: 'office@terrayn.com',
-  phoneDisplay: '(412) 844-5353',
-  phoneE164: '+14128445353',
+  phoneDisplay: '(720) 383-4412',
+  phoneE164: '+17203834412',
   street: '334 Budfield Street, Suite 134',
   city: 'Johnstown',
   region: 'PA',
