@@ -339,6 +339,12 @@ export default function rehypeTerrayn() {
     });
     // Raw <div class="hero-aside"> in the hero becomes the right column (Dutchie partner page).
     let heroAside = null;
+    // Raw <div class="logo-marquee"> in the hero renders as a strip right under the hero.
+    let marquee = null;
+    heroNodes = heroNodes.filter((n) => {
+      if (!marquee && ((isEl(n, 'div') && (n.properties.className || []).includes('logo-marquee')) || (n.type === 'raw' && /class="logo-marquee/.test(n.value)))) { marquee = n; return false; }
+      return true;
+    });
     heroNodes = heroNodes.filter((n) => {
       if (!heroAside && ((isEl(n, 'div') && (n.properties.className || []).includes('hero-aside')) || (n.type === 'raw' && /class="hero-aside/.test(n.value)))) { heroAside = n; return false; }
       return true;
@@ -583,6 +589,6 @@ export default function rehypeTerrayn() {
       });
     }
 
-    tree.children = [hero, ...out];
+    tree.children = [hero, ...(marquee ? [h('section', { className: ['logo-strip'], ariaLabel: 'Clients' }, [marquee])] : []), ...out];
   };
 }
