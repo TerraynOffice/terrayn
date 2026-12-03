@@ -75,6 +75,52 @@ Commerce media and attribution. Tooling that connects marketing spend to in-stor
 
 [Visit Revenue Kit](https://www.revenuekit.com/)
 
+### Apple Maps
+
+![Apple Maps logo](/assets/images/partners/applemaps.svg)
+
+Maps and local search. We keep your Apple Maps place card accurate so iPhone users find the right hours, photos, and directions. Part of our [HyperLocal](/services/hyperlocal/) work.
+
+[Visit Apple Business Connect](https://businessconnect.apple.com/)
+
+### Bing
+
+![Bing logo](/assets/images/partners/bing.svg)
+
+Search and Bing Places. We manage your Bing Places listing and optimize for Bing search, which also feeds answers in Microsoft Copilot.
+
+[Visit Bing Places](https://www.bingplaces.com/)
+
+### Birdeye
+
+Reviews and reputation. Review requests, monitoring, and responses across every location. See [Reputation Management](/services/reputation-management/).
+
+[Visit Birdeye](https://birdeye.com/)
+
+### Semrush
+
+![Semrush logo](/assets/images/partners/semrush.svg)
+
+SEO research. Keyword, ranking, and competitor data behind our [Organic SEO](/services/organic-seo/) and content work.
+
+[Visit Semrush](https://www.semrush.com/)
+
+### Claude
+
+![Claude logo](/assets/images/partners/claude.svg)
+
+AI. We build websites agentically with Claude and use it across research and content work. See [Website Design & Development](/services/website-design-development/).
+
+[Visit Claude](https://claude.ai/)
+
+### HighLevel
+
+![HighLevel logo](/assets/images/partners/highlevel.svg)
+
+CRM and automation. Lead capture, follow-up, and booking automations so every inquiry gets a response.
+
+[Visit HighLevel](https://www.gohighlevel.com/)
+
 ## Why partner with Terrayn
 
 ### Co-marketing and content

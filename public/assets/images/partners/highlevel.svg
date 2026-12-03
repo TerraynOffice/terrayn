@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31" height="30" viewBox="7 6.5 30.5 30.5" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>logo-gohighlevel</title>
+    <g id="logo-gohighlevel" stroke="none" fill="none" fill-rule="evenodd">
+        
+        <g id="ghl" stroke-width="1" transform="translate(7.0651, 6.9045)">
+            <g id="Group" fill-rule="nonzero">
+                <polygon id="Path" fill="#A4E6AB" points="6.36729391 0 12.7345878 6.59512549 8.31130063 6.59484346 8.3114578 29.1673638 4.42313002 29.1673638 4.42297285 6.59484346 0 6.59512549"></polygon>
+                <polygon id="Path" fill="#7FC485" points="4.66768803 6.59512549 8.3114578 6.59512549 8.3114578 10.0258947"></polygon>
+            </g>
+            <g id="Group" transform="translate(17.1352, 0)" fill-rule="nonzero">
+                <polygon id="Path" fill="#51A956" points="6.36729391 0 12.7345878 6.59512549 8.31130063 6.59484346 8.3114578 29.1673638 4.42313002 29.1673638 4.42297285 6.59484346 0 6.59512549"></polygon>
+                <polygon id="Path" fill="#3F8A44" points="4.66768803 6.59512549 8.3114578 6.59512549 8.3114578 10.0258947"></polygon>
+            </g>
+            <g id="Group" transform="translate(8.5676, 9.27)" fill-rule="nonzero">
+                <polygon id="Path" fill="#EEF3E4" points="6.36729391 0 12.7345878 6.59512549 8.31130063 6.59484346 8.3114578 19.9210061 4.42313002 19.9210061 4.42297285 6.59484346 0 6.59512549"></polygon>
+                <polygon id="Path" fill="#C9D3BD" points="4.66768803 6.59512549 8.3114578 6.59512549 8.3114578 10.0258947"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -67,7 +67,9 @@ for (const f of html) {
   const u = urlOf(f); if (SKIP.has(u)) continue;
   const s = fs.readFileSync(f, 'utf8');
   const lower = s.toLowerCase();
-  for (const b of BANNED) if (lower.includes(b)) err(u, `banned string: ${b}`);
+  // The HighLevel partner card links to its site (Kevin, Dec 3 2026); old GHL embeds stay banned.
+  const scan = lower.replaceAll('href="https://www.gohighlevel.com/"', '');
+  for (const b of BANNED) if (scan.includes(b)) err(u, `banned string: ${b}`);
   if (/href="#"/.test(s)) err(u, 'dead href="#" link');
   if (/\bGMB\b/.test(strip(s))) err(u, 'uses "GMB"');
   if (/Hyperlocal|HyperLOCAL/.test(strip(s))) err(u, 'HyperLocal spelled wrong');
