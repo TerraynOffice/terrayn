@@ -32,6 +32,16 @@ const {
 } = Astro.props;
 
 const isHome = canonical === SITE_URL + '/';
+// GA4 content grouping: pushed to the dataLayer before GTM loads, so the GA4 tag in GTM
+// can send it as the content_group parameter (Reports > Engagement > Pages and screens > Content group).
+const pagePath = canonical.replace(SITE_URL, '') || '/';
+const contentGroup = isHome ? 'Home'
+  : article || pagePath === '/blog/' ? 'Blog'
+  : pagePath.startsWith('/case-studies/') ? 'Case Studies'
+  : pagePath.startsWith('/services/') ? 'Services'
+  : pagePath.startsWith('/industries/') ? 'Industries'
+  : 'Company';
+const pageType = article ? 'blog_post' : pagePath === '/blog/' ? 'blog_index' : 'page';
 // Social cards need a raster image: an SVG hero falls back to its PNG twin (same path, .png).
 let ogPath = image || '/assets/brand/og-default.png';
 if (/\.svg$/i.test(ogPath)) ogPath = DIMS[ogPath.replace(/\.svg$/i, '.png')] ? ogPath.replace(/\.svg$/i, '.png') : '/assets/brand/og-default.png';
@@ -171,6 +181,9 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <script type="application/ld+json" set:html={jsonLd} />
+    {GTM_ID && (
+      <script is:inline set:html={`window.dataLayer=window.dataLayer||[];window.dataLayer.push(${JSON.stringify({ content_group: contentGroup, page_type: pageType })});`} />
+    )}
     {GTM_ID && (
       <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`} />
     )}
