@@ -33,7 +33,7 @@ After its site relaunch with online ordering, Bacco Farms went from 454 to 3,387
 
 ## About Bacco Farms
 
-![Bacco Farms team in front of the store sign](/assets/images/case-studies/bacco-farms-team.webp)
+![Bacco Farms storefront and sign](/assets/images/case-studies/bacco-farms-storefront.webp)
 
 Bacco Farms is a cannabis retailer. Before its relaunch, the website drew a few hundred visits a month and had no way to take an order.
 

@@ -47,7 +47,7 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 
 ### Web Design · Bacco Farms
 
-![Bacco Farms team in front of the store sign](/assets/images/case-studies/bacco-farms-team.webp)
+![Bacco Farms storefront and sign](/assets/images/case-studies/bacco-farms-storefront.webp)
 
 **7.5X**
 
