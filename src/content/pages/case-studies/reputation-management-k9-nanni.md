@@ -37,7 +37,7 @@ K9 Nanni earned 5X more new Google reviews this fall than last, holds a 4.8-star
 
 K9 Nanni is a dog boarding and daycare center in North Arlington, New Jersey. Pet parents choosing where to leave their dog often read its Google reviews before they call.
 
-Reputation work here is measured on two things: how many new reviews come in, and whether recent reviews get an answer.
+Terrayn started managing K9 Nanni's Google reviews in August 2026. The work is measured on two things: how many new reviews come in, and whether every review gets an answer.
 
 ## Where the growth came from
 
@@ -47,7 +47,7 @@ K9 Nanni received 15 new Google reviews from September through November 2026, up
 
 ### Every recent review answered
 
-All 18 of the newest reviews on the public Google listing, from August to December 2026, have an owner response.
+Terrayn answers each review from K9 Nanni's Business Profile, so every reply shows as a response from the business. All 18 of the newest reviews, from August to December 2026, have one.
 
 ### A high rating held
 
@@ -55,7 +55,7 @@ The listing holds a 4.8-star average across 227 Google reviews.
 
 ## What the numbers show
 
-The growth started in August 2026. New reviews ran 3 in August, 4 in September, 4 in October and 7 in November. Over six months, June through November, new reviews tripled from 7 to 21.
+The growth started in August 2026, the month Terrayn took over review management. New reviews ran 3 in August, 4 in September, 4 in October and 7 in November. Over six months, June through November, new reviews tripled from 7 to 21.
 
 The starting numbers are small, so the multiples are large. Across a full 12 months, review volume is about flat year over year. What changed is the recent pace.
 
