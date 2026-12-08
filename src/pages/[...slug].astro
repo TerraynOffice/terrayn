@@ -31,7 +31,6 @@ const image = d.hero_image || meta.image;
 let endCta: { heading: string; line?: string; label?: string } = { heading: CTA_LINES.end[lane] };
 if (post) endCta = { heading: CTA_LINES.blogEnd[lane] };
 if (d.slug === '/') endCta = { heading: "Ready To Grow? Let's Find Out.", line: "Get a free growth plan: where you stand, what's holding you back, and what we'd do first. No obligation." };
-if (d.slug === '/case-studies/bloom/') endCta = { heading: "Want results like these? Let's look at your market." };
 if (d.slug === '/lsa-ads/') endCta = { heading: "Paying for leads you can't trace?", line: "We'll audit your Local Service Ads and tell you what to change.", label: 'Book an LSA Review' };
 if (d.slug === '/strategy-session/') endCta = { heading: 'Pick a time with Kevin Haller.', line: "We review your market, your search visibility, and your revenue levers, then tell you what we'd do first." };
 

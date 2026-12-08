@@ -81,6 +81,16 @@ We report organic performance the way you run the business: sessions, leads, boo
 
 Most local service companies rank for their own name and little else. We map the services you sell to the searches people actually run, like "concrete driveway replacement" or "radon testing cost," then build pages and content that earn those rankings in your service area. Pair it with [HyperLocal](/services/hyperlocal/) for the map results and [Content Marketing](/services/content-marketing/) for the steady flow of pages that keep traffic growing.
 
+## Organic SEO results
+
+### Case study · Bud & Honey
+
+**+64%**
+
+64% More Google Search Clicks, Year Over Year
+
+[Read the case study](/case-studies/organic-seo-bud-and-honey/)
+
 ## Organic SEO FAQs
 
 ### How long does SEO take to work?

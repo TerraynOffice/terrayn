@@ -122,9 +122,23 @@ Before we worked with service companies, we spent years growing businesses in [C
 
 Google Business Profile traffic drives up to a third of a business's online revenue. We optimized Baklinski's profile for the searches that actually bring customers to the business.
 
-### VETS Junk Removal
+### Case study · VETS Junk Removal
 
-A 4X+ return on ad spend in a partner campaign.
+**3.9X**
+
+Nearly 4X the Engaged Visits From Paid Search
+
+[Read the case study](/case-studies/paid-advertising-vets-junk-removal/)
+
+### Case study · Big Buck Sport Shop
+
+**+148%**
+
+148% More Google Business Profile Views and 46% More Call Clicks
+
+[Read the case study](/case-studies/hyperlocal-big-buck-sport-shop/)
+
+[See All Case Studies](/case-studies/)
 
 ## Local Business FAQ
 

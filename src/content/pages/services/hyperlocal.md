@@ -100,6 +100,15 @@ HyperLocal drove the local growth that took this multi-location retailer from 14
 
 Across a 13-store retail chain from 2022 to 2024: Google Business Profile direction requests rose 92%, new walk-in customers rose 73.6%, and online sales rose 23.7%.
 
+### Case study · Big Buck Sport Shop
+
+**+148%**
+
+148% More Google Business Profile Views and 46% More Call Clicks
+
+[Read the case study](/case-studies/hyperlocal-big-buck-sport-shop/)
+
+
 ## HyperLocal SEO FAQs
 
 ### What is HyperLocal SEO?

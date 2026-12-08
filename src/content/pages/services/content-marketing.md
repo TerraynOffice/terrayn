@@ -82,6 +82,15 @@ Each article is tracked from publish to pageview to lead or order, so you know w
 
 Content traffic rose 191% in the first 6 months as new content specific to the business went live.
 
+### Case study · Multi-location retail partner
+
+**+396%**
+
+Blog content earned 5X the Google search clicks and nearly 7X the impressions, year over year.
+
+[Read the case study](/case-studies/content-marketing-key-cannabis/)
+
+
 ## Content Marketing FAQs
 
 ### Is content marketing compliant?

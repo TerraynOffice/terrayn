@@ -88,6 +88,15 @@ A multi-location retail partner's text program returned more than 10 times its c
 
 See the platforms we certify on and integrate with on our [Partners](/partners/) page.
 
+### Case study · Multi-location retail partner
+
+**12.6X**
+
+Text-message visits grew 7.6X year over year and drove 12.6X more online orders.
+
+[Read the case study](/case-studies/sms-loyalty-key-cannabis/)
+
+
 ## SMS & Loyalty FAQs
 
 ### Which loyalty platforms do you support?

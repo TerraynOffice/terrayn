@@ -84,9 +84,13 @@ Every dollar is tracked to clicks and conversions. If a channel doesn't pay, we 
 
 ## Paid advertising results
 
-### VETS Junk Removal
+### Case study · VETS Junk Removal
 
-A 4X+ return on ad spend in a partner campaign across Google and Meta.
+**3.9X**
+
+Nearly 4X the Engaged Visits From Paid Search
+
+[Read the case study](/case-studies/paid-advertising-vets-junk-removal/)
 
 ## Paid Advertising FAQs
 

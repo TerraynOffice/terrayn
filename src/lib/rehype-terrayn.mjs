@@ -433,6 +433,9 @@ export default function rehypeTerrayn() {
       let pairs = null;
       const pairsIdx = sections.findIndex((s) => /^pairs well with/i.test(toString(s.h2).trim()));
       if (pairsIdx > 0 && sections[pairsIdx - 1].faq) { pairs = sections[pairsIdx]; sections.splice(pairsIdx, 1); }
+      // Case studies: "The context" followed by "Pairs well with" share one band, text left and the pairs card right.
+      let ctxPairs = null;
+      if (!pairs && pairsIdx > 0 && /^the context$/i.test(toString(sections[pairsIdx - 1].h2).trim())) { ctxPairs = sections[pairsIdx]; sections.splice(pairsIdx, 1); }
       // Two short text-only sections in a row sit side by side (live "The problem / Our approach").
       const textOnly = (s) => !s.faq && s.body.filter((n) => !isWs(n)).every((n) => isEl(n, 'p') && !linksOnly(n) && !heroImage(n) && !imagesOnly(n) || isEl(n, 'blockquote')) && s.body.filter((n) => isEl(n, 'p')).length <= 3 && s.body.some((n) => isEl(n, 'p'));
       for (let k = 0; k < sections.length - 1; k++) {
@@ -487,6 +490,7 @@ export default function rehypeTerrayn() {
         else if (soloImg && !h3s.length) { kind = 'split'; }
         else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; }
         else if (hasQuotes) { kind = 'quotes'; tone = 'cream'; }
+        if (ctxPairs && /^the context$/i.test(title)) kind = 'context';
         if (!tone) tone = prevTone === 'dark' ? 'cream' : 'dark';
         prevTone = tone;
 
@@ -517,24 +521,48 @@ export default function rehypeTerrayn() {
             if (im) { photo = im; return false; }
             return true;
           });
+          // A closing "See All Case Studies" line sits under the cards as a button, not inside the last card.
+          let allLink = null;
+          const lastN = body.filter((n) => !isWs(n)).slice(-1)[0];
+          if (lastN && isEl(lastN, 'p') && lastN.children.filter((c) => !isWs(c)).length === 1 && isEl(lastN.children.find((c) => !isWs(c)), 'a') && /^\/case-studies\/$/.test(lastN.children.find((c) => !isWs(c)).properties.href || '')) {
+            body = body.filter((n) => n !== lastN);
+            const a = lastN.children.find((c) => !isWs(c));
+            allLink = h('p', { className: ['cta-actions', 'results-all'] }, [h('a', { href: a.properties.href, className: ['btn', 'btn-secondary'] }, toString(a))]);
+          }
           const groups = h3s.length ? cardify(body) : [h('div', { className: ['cards'] }, [h('div', { className: ['card'] }, body)])];
           inner = [s.h2];
           for (const g of groups) {
             if (!(isEl(g, 'div') && (g.properties.className || []).includes('cards'))) { inner.push(g); continue; }
             for (const card of g.children) {
               const hd = card.children.find((k) => isEl(k, 'h3'));
-              const rest = card.children.filter((k) => k !== hd);
+              // A paragraph that is only a bold stat ("**+148%**") is the card's big number.
+              const statP = card.children.find((k) => isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'strong') && /^[$+\d]/.test(toString(k).trim()) && toString(k).trim().length <= 14);
+              const rest = card.children.filter((k) => k !== hd && k !== statP);
+              // Link-only lines in a result card read as an arrow link, not a button.
+              rest.forEach((k) => { if (isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'a')) { const a = k.children.find((c) => !isWs(c)); a.properties.className = []; k.properties.className = ['card-link']; } });
               const statsIn = rest.find((k) => isEl(k, 'div') && (k.properties.className || []).includes('stats'));
               const txt = rest.map((k) => toString(k)).join(' ');
-              const big = (hd && /^[$+\d]/.test(toString(hd).trim()) && toString(hd).trim().length <= 12) ? toString(hd).trim() : (hd && /^[$+\d]/.test(toString(hd).trim())) ? (toString(hd).match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|\d+X\+|\d+\s?→\s?\d+/) || [null])[0] : (txt.match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|\d+X\+|\d+\s?→\s?\d+/) || [null])[0];
-              const eyebrowTxt = title.toUpperCase() + (hd && !/^[$+\d]/.test(toString(hd).trim()) ? ' · ' + toString(hd).trim() : '');
+              const big = statP ? toString(statP).trim() : (hd && /^[$+\d]/.test(toString(hd).trim()) && toString(hd).trim().length <= 12) ? toString(hd).trim() : (hd && /^[$+\d]/.test(toString(hd).trim())) ? (toString(hd).match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|[\d.]+X\+?|\d+\s?→\s?\d+/) || [null])[0] : (txt.match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|[\d.]+X\+?|\d+\s?→\s?\d+/) || [null])[0];
+              const eyebrowTxt = hd && toString(hd).includes(' · ') ? toString(hd).trim().toUpperCase() : title.toUpperCase() + (hd && !/^[$+\d]/.test(toString(hd).trim()) ? ' · ' + toString(hd).trim() : '');
               inner.push(h('div', { className: ['result-card'] }, [
                 big && !statsIn ? h('div', { className: ['result-big', photo ? 'has-photo' : ''].filter(Boolean) }, [photo, h('span', { className: ['result-num'] }, big)].filter(Boolean)) : null,
                 h('div', { className: ['result-text'] }, [h('p', { className: ['result-eyebrow'] }, eyebrowTxt), ...rest]),
               ].filter(Boolean)));
             }
           }
+          if (allLink) inner.push(allLink);
           s.h2.properties.className = ['sr-only'];
+        } else if (kind === 'context') {
+          const pb = decorate(ctxPairs.body);
+          pb.forEach((n) => { if (isEl(n, 'ul')) cls(n, 'dots'); });
+          const aside = h('aside', { className: ['pairs-card'] }, [
+            h('p', { className: ['pairs-eyebrow'] }, 'Pairs well with'),
+            h('p', { className: ['pairs-title'] }, 'Most partners also run:'),
+            ...pb,
+          ]);
+          body.forEach((n, i) => { if (i === body.length - 1 && isEl(n, 'p') && /^Source:/.test(toString(n))) cls(n, 'cs-source'); });
+          inner = [h('div', { className: ['faq-grid'] }, [h('div', { className: ['faq-main'] }, [s.h2, ...body]), aside])];
+          ctxPairs = null;
         } else if (kind === 'faq') {
           const items = [];
           let cur = null;

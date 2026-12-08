@@ -3,8 +3,7 @@
 # Every target is a kept canonical URL: no chains. Do not change a target without Kevin's approval.
 # Review-flagged rules (handoff §5.1, §5.4) are marked REVIEW; confirm before the final deploy.
 
-# REVIEW: /case-studies/the-green-solution/
-/case-studies/the-green-solution/    /industries/cannabis-regulated-brands/    302
+/case-studies/the-green-solution/    /case-studies/    301
 # REVIEW: /dispensary-marketing-agency-services/copywriting/
 /dispensary-marketing-agency-services/copywriting/    /services/content-marketing/    301
 # REVIEW: /dispensary-marketing-agency-services/ecommerce/
@@ -73,7 +72,7 @@
 /why-dispensaries-need-a-specialized-cannabis-marketing-agency/    /why-dispensaries-need-a-specialized-canna-marketing-agency/    301
 
 # Same rules without the trailing slash, so /about and /about/ both land in one hop.
-/case-studies/the-green-solution    /industries/cannabis-regulated-brands/    302
+/case-studies/the-green-solution    /case-studies/    301
 /dispensary-marketing-agency-services/copywriting    /services/content-marketing/    301
 /dispensary-marketing-agency-services/ecommerce    /services/ecommerce-menu-optimization/    301
 /dispensary-marketing-agency-services/loyalty    /services/sms-loyalty-programs/    301
@@ -126,7 +125,21 @@
 /why-dispensaries-need-a-specialized-cannabis-marketing-agency    /why-dispensaries-need-a-specialized-canna-marketing-agency/    301
 /google-business-profile-suspension-for-dispensaries/    /dispensary-seo/    301
 /google-business-profile-suspension-for-dispensaries    /dispensary-seo/    301
-/case-studies/*    /industries/cannabis-regulated-brands/    302
-/case-studies    /industries/cannabis-regulated-brands/    302
+# Old WordPress case studies (retired Dec 8 2026) land on the new case study hub.
+/case-studies/bloom/    /case-studies/    301
+/case-studies/bloom    /case-studies/    301
+/case-studies/green-solution-dispensaries/    /case-studies/    301
+/case-studies/green-solution-dispensaries    /case-studies/    301
+/case-studies/from-the-earth/    /case-studies/    301
+/case-studies/from-the-earth    /case-studies/    301
+/case-studies/house-of-green-dispensary/    /case-studies/    301
+/case-studies/house-of-green-dispensary    /case-studies/    301
+/case-studies/chalice-farms-dispensary/    /case-studies/    301
+/case-studies/chalice-farms-dispensary    /case-studies/    301
+/case-studies/cinder-dispensary/    /case-studies/    301
+/case-studies/cinder-dispensary    /case-studies/    301
+/case-studies/bellisima-laser-hair-removal/    /case-studies/    301
+/case-studies/bellisima-laser-hair-removal    /case-studies/    301
+/case-studies    /case-studies/    301
 /partnerships/springbig-certified/    /partners/    301
 /partnerships/springbig-certified    /partners/    301

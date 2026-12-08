@@ -522,3 +522,17 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
   .marquee-track li[aria-hidden] { display: none; }
 }
 @media (max-width: 600px) { .marquee-track li { width: 160px; height: 64px; padding: 0 18px; } .marquee-track img { max-height: 48px; } }
+
+/* Case studies (Dec 2026): hero stat card, stat captions, arrow links in result cards */
+.cs-hero-stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 40px 36px; text-align: left; }
+.cs-hero-stat .cs-stat-num { font: 800 clamp(4rem, 9vw, 7rem)/1 var(--font-head); color: var(--accent); margin: 0 0 14px; }
+.cs-hero-stat .cs-stat-label { font-size: 18px; font-weight: 600; color: var(--ink); margin: 0 0 6px; }
+.cs-hero-stat .cs-stat-meta { font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.stat-label small { display: block; font-size: 13px; color: #8a8a86; margin-top: 4px; line-height: 1.4; }
+.result-card p.card-link { margin: 6px 0 0; }
+.result-card p.card-link > a { font-weight: 600; text-decoration: none; color: var(--forest); }
+.result-card p.card-link > a::after { content: ' \2192'; color: var(--accent); }
+.result-card p.card-link > a:hover { color: var(--accent); }
+.cs-source { font-size: 13px !important; color: var(--muted) !important; margin-top: 22px; line-height: 1.5; }
+.tone-cream .cs-source { color: #6b6a68 !important; }
+.results-all { margin: 8px 0 0; text-align: center; }

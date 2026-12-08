@@ -88,6 +88,15 @@ For a contractor or service company, reviews often decide who gets the call. We 
 
 Terrayn's own Google rating: 4.7 stars across 72 reviews.
 
+### Case study · Herb's House
+
+**+44%**
+
+44% More People Finding Herb's House on Google
+
+[Read the case study](/case-studies/reputation-management-herbs-house/)
+
+
 ## Reputation Management FAQs
 
 ### Can you remove negative reviews?

@@ -127,6 +127,34 @@ From the Earth, a Missouri multi-location operator, grew quickly when the state 
 > David Craig, From The Earth
 
 
+## Dispensary results
+
+### Case study · Bud & Honey
+
+**+64%**
+
+64% More Google Search Clicks, Year Over Year
+
+[Read the case study](/case-studies/organic-seo-bud-and-honey/)
+
+### Case study · Key Cannabis
+
+**12.6X**
+
+12X More Online Orders From Text Messages
+
+[Read the case study](/case-studies/sms-loyalty-key-cannabis/)
+
+### Case study · Herb's House
+
+**+44%**
+
+44% More People Finding Herb's House on Google
+
+[Read the case study](/case-studies/reputation-management-herbs-house/)
+
+[See All Case Studies](/case-studies/)
+
 ## Dispensary marketing services FAQ
 
 ### What are the different types of cannabis marketing services?

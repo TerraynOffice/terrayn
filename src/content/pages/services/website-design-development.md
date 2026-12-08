@@ -93,6 +93,13 @@ Every Terrayn build ships with Google Analytics 4 and revenue attribution, so yo
 
 A mobile-first rebuild with built-in online ordering turned a Missouri retail partner's website into a sales engine.
 
+### Case study · Bacco Farms
+
+**7.5X**
+
+7.5X More Monthly Visitors After the Relaunch
+
+[Read the case study](/case-studies/web-design-bacco-farms/)
 
 
 ## Website Design FAQs
