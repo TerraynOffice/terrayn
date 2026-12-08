@@ -88,13 +88,13 @@ For a contractor or service company, reviews often decide who gets the call. We 
 
 Terrayn's own Google rating: 4.7 stars across 72 reviews.
 
-### Case study · Herb's House
+### Case study · K9 Nanni
 
-**+44%**
+**5X**
 
-44% More People Finding Herb's House on Google
+5X More New Google Reviews, With Every Recent One Answered
 
-[Read the case study](/case-studies/reputation-management-herbs-house/)
+[Read the case study](/case-studies/reputation-management-k9-nanni/)
 
 
 ## Reputation Management FAQs

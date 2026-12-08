@@ -138,6 +138,14 @@ Nearly 4X the Engaged Visits From Paid Search
 
 [Read the case study](/case-studies/hyperlocal-big-buck-sport-shop/)
 
+### Case study · K9 Nanni
+
+**5X**
+
+5X More New Google Reviews, With Every Recent One Answered
+
+[Read the case study](/case-studies/reputation-management-k9-nanni/)
+
 [See All Case Studies](/case-studies/)
 
 ## Local Business FAQ

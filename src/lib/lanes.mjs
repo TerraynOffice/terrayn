@@ -12,7 +12,6 @@ export const CANNABIS_SLUGS = new Set([
   // Case studies for cannabis clients (Dec 8 2026). The /case-studies/ hub is mixed, so it is general.
   '/case-studies/organic-seo-bud-and-honey/',
   '/case-studies/content-marketing-key-cannabis/',
-  '/case-studies/reputation-management-herbs-house/',
   '/case-studies/sms-loyalty-key-cannabis/',
 ]);
 
@@ -31,6 +30,7 @@ export const LOCAL_SLUGS = new Set([
   '/case-studies/hyperlocal-big-buck-sport-shop/',
   '/case-studies/ecommerce-big-buck-sport-shop/',
   '/case-studies/paid-advertising-vets-junk-removal/',
+  '/case-studies/reputation-management-k9-nanni/',
 ]);
 
 const CORE = /^\/(services|industries|strategy-session|contact|faq|blog|who-we-are|partners|pricing|careers|privacy-policy|terms-conditions|earnings-disclaimer|sitemap)?\/?/;

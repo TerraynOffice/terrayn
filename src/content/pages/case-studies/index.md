@@ -75,15 +75,15 @@ From POS System to Storefront: Key Events Up 122%
 
 [Read the case study](/case-studies/ecommerce-big-buck-sport-shop/)
 
-### Reputation · Herb's House
+### Reputation · K9 Nanni
 
-![Herb's House staff holding products at the counter](/assets/images/case-studies/herbs-house-team.webp)
+![K9 Nanni dog daycare building and outdoor play yard](/assets/images/case-studies/k9-nanni-play-yard.webp)
 
-**+44%**
+**5X**
 
-44% More People Finding Herb's House on Google
+5X More New Google Reviews, With Every Recent One Answered
 
-[Read the case study](/case-studies/reputation-management-herbs-house/)
+[Read the case study](/case-studies/reputation-management-k9-nanni/)
 
 ### SMS & Loyalty · Key Cannabis
 

@@ -145,13 +145,13 @@ From the Earth, a Missouri multi-location operator, grew quickly when the state 
 
 [Read the case study](/case-studies/sms-loyalty-key-cannabis/)
 
-### Case study · Herb's House
+### Case study · Bacco Farms
 
-**+44%**
+**7.5X**
 
-44% More People Finding Herb's House on Google
+7.5X More Monthly Visitors After the Relaunch
 
-[Read the case study](/case-studies/reputation-management-herbs-house/)
+[Read the case study](/case-studies/web-design-bacco-farms/)
 
 [See All Case Studies](/case-studies/)
 
