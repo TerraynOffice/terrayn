@@ -37,7 +37,7 @@ After its site relaunch with online ordering, Bacco Farms went from 454 to 3,387
 
 Bacco Farms is a cannabis retailer. Before its relaunch, the website drew a few hundred visits a month and had no way to take an order.
 
-The relaunch added online ordering, so shoppers could go from a search result to a placed order on the site.
+Terrayn rebuilt the site and relaunched it with online ordering, so shoppers could go from a search result to a placed order on the site.
 
 ## Where the growth came from
 

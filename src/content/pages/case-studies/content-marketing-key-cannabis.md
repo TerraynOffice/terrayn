@@ -33,7 +33,7 @@ Key Cannabis' blog content earned 5X the Google search clicks and nearly 7X the 
 
 ## About Key Cannabis
 
-![Key Cannabis dispensary lobby with seating and a rug](/assets/images/case-studies/key-cannabis-lobby.webp)
+![Key Cannabis dispensary storefront with its blue and yellow sign](/assets/images/case-studies/key-cannabis-storefront.webp)
 
 Key Cannabis is a multi-location dispensary. Its articles answer the questions shoppers search before they buy: what a product is, how it works and where to find it nearby.
 

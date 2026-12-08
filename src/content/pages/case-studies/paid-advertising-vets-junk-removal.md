@@ -33,6 +33,8 @@ VETS Junk Removal's paid search visits grew 2.8X year over year, and engaged vis
 
 ## About VETS Junk Removal
 
+![VETS Junk Removal branded dumpster trailer](/assets/images/case-studies/vets-dumpster-trailer.webp)
+
 VETS Junk Removal is a veteran-owned junk removal and dumpster company. Most of its jobs start with a search: someone with junk to clear looks for help nearby.
 
 Paid advertising puts VETS in front of those searches on Google and in social feeds. The work here is judged on whether the people who click are the right people, not just on how many click.

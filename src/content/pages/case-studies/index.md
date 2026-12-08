@@ -57,7 +57,7 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 
 ### Content Marketing · Key Cannabis
 
-![Key Cannabis dispensary lobby with seating and a rug](/assets/images/case-studies/key-cannabis-lobby.webp)
+![Key Cannabis dispensary storefront with its blue and yellow sign](/assets/images/case-studies/key-cannabis-storefront.webp)
 
 **+396%**
 
@@ -96,6 +96,8 @@ From POS System to Storefront: Key Events Up 122%
 [Read the case study](/case-studies/sms-loyalty-key-cannabis/)
 
 ### Paid Ads · VETS Junk Removal
+
+![VETS Junk Removal branded dumpster trailer](/assets/images/case-studies/vets-dumpster-trailer.webp)
 
 **3.9X**
 
