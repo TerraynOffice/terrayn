@@ -31,11 +31,39 @@ After its site relaunch with online ordering, Bacco Farms went from 454 to 3,387
 - **$25,896** Tracked online revenue <small>Aug–Nov 2026</small>
 - **12.9 → 6.0** Average Google search position <small>Sep–Nov 2026 vs Sep–Nov 2025</small>
 
-## The context
+## About Bacco Farms
+
+![Bacco Farms team in front of the store sign](/assets/images/case-studies/bacco-farms-team.webp)
+
+Bacco Farms is a cannabis retailer. Before its relaunch, the website drew a few hundred visits a month and had no way to take an order.
+
+The relaunch added online ordering, so shoppers could go from a search result to a placed order on the site.
+
+## Where the growth came from
+
+### Visitors
+
+Monthly sessions went from 454 in July 2026 to 2,580 in August, the first month after the relaunch, and kept climbing to 3,387 by November.
+
+### Orders
+
+The site logged 385 tracked online orders and $25,896 in tracked online revenue from August through November.
+
+### Search position
+
+Average Google search position improved from 12.9 to 6.0, comparing September through November 2026 with the same months of 2025.
+
+## What the numbers show
+
+Month by month, sessions ran 2,580 in August, 3,195 in September, 3,289 in October and 3,387 in November. Orders ran 118, 93, 87 and 87.
+
+Google Analytics recorded no online orders before August 2026, so there is no earlier order count to compare against. The order and revenue figures show what the new site produced on its own.
+
+## How we measured it
 
 A rebuilt, order-ready site turned Bacco Farms' website from a near-dormant page into a working storefront.
 
-Source: Google Analytics 4 (sessions, transactions and purchase revenue) and Google Search Console. Time windows shown with each metric.
+Source: Google Analytics 4 (sessions, transactions and purchase revenue) and Google Search Console. Session figures compare single months, July 2026 and November 2026; order and revenue figures cover August through November 2026; search position compares September through November 2026 with the same months of 2025.
 
 ## Pairs well with
 

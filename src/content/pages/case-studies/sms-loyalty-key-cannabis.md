@@ -31,11 +31,39 @@ Text-message traffic to Key Cannabis' site grew 7.6X year over year and drove 12
 - **$12,406** SMS-attributed online revenue <small>Sep–Nov 2026, vs $1,054 a year earlier</small>
 - **126** SMS-attributed online orders <small>Sep–Nov 2026, vs 10 a year earlier</small>
 
-## The context
+## About Key Cannabis
+
+![Key Cannabis dispensary lobby with seating and a rug](/assets/images/case-studies/key-cannabis-lobby.webp)
+
+Key Cannabis is a multi-location dispensary with a text-message program for its regular customers. A year earlier, those texts sent a small number of shoppers to the site.
+
+The goal was to make each text earn its place: a clear offer, a link straight to the menu and a reason to order now.
+
+## Where the growth came from
+
+### Visits from texts
+
+Site visits from SMS grew 7.6X, from 1,127 to 8,596.
+
+### Orders from texts
+
+SMS-attributed online orders grew from 10 to 126, a 12.6X increase.
+
+### Revenue from texts
+
+SMS-attributed online revenue reached $12,406, up from $1,054 a year earlier.
+
+## What the numbers show
+
+Monthly SMS revenue ran $2,501 in September, $5,095 in October and $4,811 in November 2026.
+
+These figures count only online orders from tagged text-message links. Customers who read a text and then buy in store, or tap an untagged link, are not included, so the program's full effect is larger than what is shown here.
+
+## How we measured it
 
 Key Cannabis' text program went from an afterthought to a channel that reliably sends shoppers straight to checkout.
 
-Source: Google Analytics 4 (SMS channel sessions, transactions and purchase revenue). Counts tagged text-message visits only. Time windows shown with each metric.
+Source: Google Analytics 4, SMS channel only (sessions, transactions and purchase revenue), comparing September through November 2026 with the same months of 2025. Counts tagged text-message visits only. This is not a return-on-spend figure.
 
 ## Pairs well with
 

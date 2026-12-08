@@ -435,13 +435,13 @@ export default function rehypeTerrayn() {
       if (pairsIdx > 0 && sections[pairsIdx - 1].faq) { pairs = sections[pairsIdx]; sections.splice(pairsIdx, 1); }
       // Case studies: "The context" followed by "Pairs well with" share one band, text left and the pairs card right.
       let ctxPairs = null;
-      if (!pairs && pairsIdx > 0 && /^the context$/i.test(toString(sections[pairsIdx - 1].h2).trim())) { ctxPairs = sections[pairsIdx]; sections.splice(pairsIdx, 1); }
+      if (!pairs && pairsIdx > 0 && /^(the context|how we measured it)$/i.test(toString(sections[pairsIdx - 1].h2).trim())) { ctxPairs = sections[pairsIdx]; sections.splice(pairsIdx, 1); }
       // Two short text-only sections in a row sit side by side (live "The problem / Our approach").
       const textOnly = (s) => !s.faq && s.body.filter((n) => !isWs(n)).every((n) => isEl(n, 'p') && !linksOnly(n) && !heroImage(n) && !imagesOnly(n) || isEl(n, 'blockquote')) && s.body.filter((n) => isEl(n, 'p')).length <= 3 && s.body.some((n) => isEl(n, 'p'));
       for (let k = 0; k < sections.length - 1; k++) {
         const a = sections[k], b = sections[k + 1];
         if (k + 1 === sections.length - 1 && hasCalendar(b.body)) continue;
-        const noDuo = (x) => /results?|success stor|^proof$/i.test(toString(x.h2).trim());
+        const noDuo = (x) => /results?|success stor|^proof$|^the context$|^how we measured it$/i.test(toString(x.h2).trim());
         if (textOnly(a) && textOnly(b) && !a.body.some((n) => isEl(n, 'blockquote')) && b.body.filter((n) => isEl(n, 'blockquote')).length <= 1 && !noDuo(a) && !noDuo(b)) {
           const quotes = b.body.filter((n) => isEl(n, 'blockquote'));
           const colB = b.body.filter((n) => !isEl(n, 'blockquote'));
@@ -490,7 +490,7 @@ export default function rehypeTerrayn() {
         else if (soloImg && !h3s.length) { kind = 'split'; }
         else if (/results?|success stor|^proof$/i.test(title)) { kind = 'results'; }
         else if (hasQuotes) { kind = 'quotes'; tone = 'cream'; }
-        if (ctxPairs && /^the context$/i.test(title)) kind = 'context';
+        if (ctxPairs && /^(the context|how we measured it)$/i.test(title)) kind = 'context';
         if (!tone) tone = prevTone === 'dark' ? 'cream' : 'dark';
         prevTone = tone;
 
@@ -513,9 +513,10 @@ export default function rehypeTerrayn() {
           inner.forEach((n) => { if (isEl(n, 'div') && (n.properties.className || []).includes('cards')) cls(n, 'triad'); });
         } else if (kind === 'results') {
           // An image in a results section becomes the photo panel behind the big number.
-          let photo = null;
+          let photo = null, pastH3 = false;
           body = body.filter((n) => {
-            if (photo) return true;
+            if (isEl(n, 'h3')) pastH3 = true;
+            if (photo || pastH3) return true;
             const im = isEl(n, 'p') && n.children.filter((c) => !isWs(c)).length === 1 && isEl(n.children.find((c) => !isWs(c)), 'img') ? n.children.find((c) => !isWs(c))
               : isEl(n, 'div') && (n.properties.className || []).includes('logos') && n.children.filter((c) => isEl(c, 'img')).length === 1 ? n.children.find((c) => isEl(c, 'img')) : null;
             if (im) { photo = im; return false; }
@@ -535,6 +536,10 @@ export default function rehypeTerrayn() {
             if (!(isEl(g, 'div') && (g.properties.className || []).includes('cards'))) { inner.push(g); continue; }
             for (const card of g.children) {
               const hd = card.children.find((k) => isEl(k, 'h3'));
+              // A card's own image (hub cards) becomes its photo panel.
+              const imgP = card.children.find((k) => isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'img'));
+              const cardPhoto = imgP ? imgP.children.find((c) => !isWs(c)) : photo;
+              if (imgP) card.children = card.children.filter((k) => k !== imgP);
               // A paragraph that is only a bold stat ("**+148%**") is the card's big number.
               const statP = card.children.find((k) => isEl(k, 'p') && k.children.filter((c) => !isWs(c)).length === 1 && isEl(k.children.find((c) => !isWs(c)), 'strong') && /^[$+\d]/.test(toString(k).trim()) && toString(k).trim().length <= 14);
               const rest = card.children.filter((k) => k !== hd && k !== statP);
@@ -545,7 +550,7 @@ export default function rehypeTerrayn() {
               const big = statP ? toString(statP).trim() : (hd && /^[$+\d]/.test(toString(hd).trim()) && toString(hd).trim().length <= 12) ? toString(hd).trim() : (hd && /^[$+\d]/.test(toString(hd).trim())) ? (toString(hd).match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|[\d.]+X\+?|\d+\s?→\s?\d+/) || [null])[0] : (txt.match(/\$[\d,.]+\s?[MK]?\+?|\+?[\d.]+%|[\d.]+X\+?|\d+\s?→\s?\d+/) || [null])[0];
               const eyebrowTxt = hd && toString(hd).includes(' · ') ? toString(hd).trim().toUpperCase() : title.toUpperCase() + (hd && !/^[$+\d]/.test(toString(hd).trim()) ? ' · ' + toString(hd).trim() : '');
               inner.push(h('div', { className: ['result-card'] }, [
-                big && !statsIn ? h('div', { className: ['result-big', photo ? 'has-photo' : ''].filter(Boolean) }, [photo, h('span', { className: ['result-num'] }, big)].filter(Boolean)) : null,
+                big && !statsIn ? h('div', { className: ['result-big', cardPhoto ? 'has-photo' : ''].filter(Boolean) }, [cardPhoto, h('span', { className: ['result-num'] }, big)].filter(Boolean)) : null,
                 h('div', { className: ['result-text'] }, [h('p', { className: ['result-eyebrow'] }, eyebrowTxt), ...rest]),
               ].filter(Boolean)));
             }

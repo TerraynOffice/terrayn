@@ -31,11 +31,39 @@ Big Buck Sport Shop grew Google Business Profile impressions 148% and call click
 - **+95%** Organic search sessions <small>14,922 · Aug–Nov 2026 vs Apr–Jul 2026</small>
 - **+109%** Google search clicks <small>10,401 · Aug–Nov 2026 vs Apr–Jul 2026</small>
 
-## The context
+## About Big Buck Sport Shop
+
+![Big Buck Sport Shop storefront and parking lot](/assets/images/case-studies/big-buck-storefront.webp)
+
+Big Buck Sport Shop is a local sporting goods and firearms retailer. Its customers decide where to shop from a phone, usually from the map results and the Google Business Profile that shows up when they search nearby.
+
+HyperLocal work focuses on exactly that moment: the listing, the map pack and the local search results that send a shopper to the store or to the phone.
+
+## Where the growth came from
+
+### Seen by more nearby shoppers
+
+Google Business Profile impressions reached 47,962, up 148% on the previous four months.
+
+### More shoppers calling
+
+Taps on the call button in the Business Profile rose 46% to 1,300.
+
+### More traffic from search
+
+Google search clicks rose 109% to 10,401, and organic search sessions rose 95% to 14,922.
+
+## What the numbers show
+
+The local signals moved together. More people saw the Business Profile, more of them called, and more of them clicked through to the website from Google search.
+
+Across the whole site, sessions rose 54% to 22,754 and Search Console impressions rose 77% to 112,767 over the same four months. Key actions on the site rose 122% to 82, and 77 of those came from organic search.
+
+## How we measured it
 
 More nearby shoppers are finding Big Buck Sport Shop on Google, and more of them are tapping to call.
 
-Source: Agency Analytics (Google Business Profile, Google Search Console and Google Analytics 4). Compared with the previous four months, not the same months a year earlier. Call clicks are taps on the call button in the Business Profile.
+Source: Agency Analytics (Google Business Profile, Google Search Console and Google Analytics 4), comparing August through November 2026 with April through July 2026. This is the previous four months, not the same months a year earlier, so seasonal swings are not removed. Call clicks are taps on the call button in the Business Profile, not confirmed phone calls.
 
 ## Pairs well with
 

@@ -31,11 +31,39 @@ Key Cannabis' blog content earned 5X the Google search clicks and nearly 7X the 
 - **10.6 → 8.1** Average position of blog pages <small>Sep–Nov 2026 vs Sep–Nov 2025</small>
 - **+143%** Blog impressions, 6-month view <small>63,404 → 154,358 · Jun–Nov 2026 vs Dec 2025–May 2026</small>
 
-## The context
+## About Key Cannabis
+
+![Key Cannabis dispensary lobby with seating and a rug](/assets/images/case-studies/key-cannabis-lobby.webp)
+
+Key Cannabis is a multi-location dispensary. Its articles answer the questions shoppers search before they buy: what a product is, how it works and where to find it nearby.
+
+Content marketing turns those articles into a steady way in. Each post that ranks brings searchers to the site, and from there to the menu.
+
+## Where the growth came from
+
+### Clicks
+
+Google clicks to blog content rose from 92 to 456 year over year, a 396% increase.
+
+### Reach
+
+Blog search impressions grew from 13,851 to 93,866, up 578%.
+
+### Rankings
+
+The average position of blog pages improved from 10.6 to 8.1, moving more articles onto the first page of results.
+
+## What the numbers show
+
+The growth is not limited to one quarter. Over six months (June through November 2026 against the six months before), blog impressions rose 143%, from 63,404 to 154,358, and clicks rose 9%, from 665 to 725.
+
+The year-over-year click percentage starts from a small base of 92, which makes the percentage large. The impression and ranking gains show the wider change: far more searchers now see Key's articles, and they see them higher on the page.
+
+## How we measured it
 
 Key Cannabis' articles now reach far more searchers and rank higher, turning content into a steady new entry point to the menu.
 
-Source: Google Search Console (blog, news and learn pages). Time windows shown with each metric.
+Source: Google Search Console, pages under the blog, news and learn sections of the site. The headline compares September through November 2026 with the same months of 2025; the six-month view compares June through November 2026 with December 2025 through May 2026.
 
 ## Pairs well with
 

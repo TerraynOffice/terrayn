@@ -31,11 +31,41 @@ Bud & Honey grew Google search clicks 64% year over year, with non-branded click
 - **+255%** Search impressions <small>35,679 → 126,674 · Sep–Nov 2026 vs Sep–Nov 2025</small>
 - **+60%** Organic search sessions <small>7,486 → 12,006 · Sep–Nov 2026 vs Sep–Nov 2025</small>
 
-## The context
+## About Bud & Honey
+
+![Bud & Honey dispensary storefront with its gold script sign](/assets/images/case-studies/bud-and-honey-storefront.webp)
+
+Bud & Honey is a cannabis dispensary. Most new customers find a dispensary the same way: they search Google for a product or for a store nearby, then pick from the results in front of them.
+
+The goal of the organic SEO work was to put Bud & Honey in front of more of those searches, including the ones where the shopper had never heard of the brand.
+
+## Where the growth came from
+
+### More searches
+
+Search impressions grew from 35,679 to 126,674, so Bud & Honey appeared in more than three times as many Google searches as a year earlier.
+
+### New customers, not just loyal ones
+
+Clicks from searches that didn't include the brand name rose 49%, from 787 to 1,173. These are shoppers who found the store by searching for what they wanted.
+
+### More visits to the site
+
+Organic search sessions in Google Analytics rose 60%, from 7,486 to 12,006, so the extra search clicks turned into real site visits.
+
+## What the numbers show
+
+Total Google search clicks rose 64% year over year for September through November. Visibility grew faster than clicks, which is common when a site starts ranking for many new searches: the impressions arrive first, and clicks follow as rankings improve. Average position moved from 11.0 to 10.3 over the same window.
+
+Over a longer six-month view (June through November 2026 against the six months before), total clicks rose 25% and impressions rose 66%, so the trend holds beyond a single season.
+
+Bud & Honey launches a new website on December 9, 2026. Every result on this page comes from the period before that launch.
+
+## How we measured it
 
 Bud & Honey now shows up in far more Google searches, and more shoppers who weren't searching for the brand by name are clicking through.
 
-Source: Google Search Console and Google Analytics 4 (Organic Search channel). Non-branded clicks exclude queries containing "honey". Time windows shown with each metric.
+Source: Google Search Console and Google Analytics 4 (Organic Search channel), comparing September through November 2026 with the same months of 2025. Non-branded clicks exclude any search containing "honey"; Search Console leaves out some anonymized searches when a filter is applied, so that count is lower than the total.
 
 ## Pairs well with
 

@@ -27,6 +27,8 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 
 ### Organic SEO · Bud & Honey
 
+![Bud & Honey dispensary storefront with its gold script sign](/assets/images/case-studies/bud-and-honey-storefront.webp)
+
 **+64%**
 
 64% More Google Search Clicks, Year Over Year
@@ -34,6 +36,8 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 [Read the case study](/case-studies/organic-seo-bud-and-honey/)
 
 ### HyperLocal · Big Buck Sport Shop
+
+![Big Buck Sport Shop storefront and parking lot](/assets/images/case-studies/big-buck-storefront.webp)
 
 **+148%**
 
@@ -43,6 +47,8 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 
 ### Web Design · Bacco Farms
 
+![Bacco Farms team in front of the store sign](/assets/images/case-studies/bacco-farms-team.webp)
+
 **7.5X**
 
 7.5X More Monthly Visitors After the Relaunch
@@ -50,6 +56,8 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 [Read the case study](/case-studies/web-design-bacco-farms/)
 
 ### Content Marketing · Key Cannabis
+
+![Key Cannabis dispensary lobby with seating and a rug](/assets/images/case-studies/key-cannabis-lobby.webp)
 
 **+396%**
 
@@ -59,6 +67,8 @@ Short, numbers-first stories from the businesses we work with. Every figure come
 
 ### eCommerce · Big Buck Sport Shop
 
+![Big Buck Sport Shop sales floor with ammunition and gear shelves](/assets/images/case-studies/big-buck-sales-floor.webp)
+
 **+122%**
 
 From POS System to Storefront: Key Events Up 122%
@@ -67,6 +77,8 @@ From POS System to Storefront: Key Events Up 122%
 
 ### Reputation · Herb's House
 
+![Herb's House staff holding products at the counter](/assets/images/case-studies/herbs-house-team.webp)
+
 **+44%**
 
 44% More People Finding Herb's House on Google
@@ -74,6 +86,8 @@ From POS System to Storefront: Key Events Up 122%
 [Read the case study](/case-studies/reputation-management-herbs-house/)
 
 ### SMS & Loyalty · Key Cannabis
+
+![Key Cannabis dispensary lobby with seating and a rug](/assets/images/case-studies/key-cannabis-lobby.webp)
 
 **12.6X**
 
