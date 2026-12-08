@@ -5,7 +5,7 @@ legacy_urls:
 redirects_from:
   - /get-in-touch/
 meta_title: "Contact Terrayn | Johnstown, PA"
-meta_description: Book a strategy session, email office@terrayn.com, or call (619) 292-9192. Terrayn, 334 Budfield Street, Suite 134, Johnstown, PA 15904.
+meta_description: Book a strategy session, email office@terrayn.com, or call (720) 383-4412. Terrayn, 334 Budfield Street, Suite 134, Johnstown, PA 15904.
 canonical: https://www.terrayn.com/contact/
 schema: ContactPage
 faq_json_ld: false
@@ -38,7 +38,7 @@ Pick a slot on Kevin's calendar and we will review your market, your search visi
 ## Email or call
 
 - Email: [office@terrayn.com](mailto:office@terrayn.com)
-- Phone: [(619) 292-9192](tel:+16192929192)
+- Phone: [(720) 383-4412](tel:+17203834412)
 - Hours: we work with clients from coast to coast, so our team keeps flexible hours across US time zones
 
 ## Come see us
