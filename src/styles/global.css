@@ -427,7 +427,7 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
 .post-meta > * + *::before { content: '\00B7'; margin: 0 10px; color: #5c5a58; }
 .post-meta span:first-child { color: var(--ink); font-weight: 600; }
 .post-hero-img { margin: 0; }
-.post-hero-img img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; border: 1px solid var(--line); }
+.post-hero-img img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; object-position: 50% 30%; border-radius: 16px; border: 1px solid var(--line); background: #f4f1e6; }
 
 .article-wrap { background: var(--cream); color: var(--cream-ink); }
 .article-body { padding: clamp(48px, 6vw, 80px) 0 clamp(64px, 7vw, 96px); }
