@@ -143,3 +143,14 @@
 /case-studies    /case-studies/    301
 /partnerships/springbig-certified/    /partners/    301
 /partnerships/springbig-certified    /partners/    301
+
+# Old WordPress sitemap URLs point to the Astro sitemap index
+/sitemap.xml /sitemap-index.xml 301
+/sitemaps.xml /sitemap-index.xml 301
+/sitemap_index.xml /sitemap-index.xml 301
+/wp-sitemap.xml /sitemap-index.xml 301
+/post-sitemap.xml /sitemap-index.xml 301
+/post-sitemap1.xml /sitemap-index.xml 301
+/page-sitemap.xml /sitemap-index.xml 301
+/page-sitemap1.xml /sitemap-index.xml 301
+/case-studies-sitemap1.xml /sitemap-index.xml 301
