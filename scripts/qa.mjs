@@ -53,7 +53,7 @@ for (const line of rtext.split('\n')) {
   if (code !== '301' && !(code === '302' && from.startsWith('/case-studies'))) err('_redirects', `${from} uses ${code}, expected 301`);
 }
 for (const [from, to] of redirects) {
-  if (!pages.has(to)) err('_redirects', `${from} -> ${to}: target is not a built page`);
+  if (!pages.has(to) && !(/\.xml$/.test(to) && fs.existsSync(path.join(DIST, to)))) err('_redirects', `${from} -> ${to}: target is not a built page`);
   if (redirects.has(to)) err('_redirects', `${from} -> ${to}: chain (target redirects again)`);
   if (pages.has(from)) err('_redirects', `${from} is both a page and a redirect source`);
 }
