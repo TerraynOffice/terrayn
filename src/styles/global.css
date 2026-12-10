@@ -536,3 +536,15 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
 .cs-source { font-size: 13px !important; color: var(--muted) !important; margin-top: 22px; line-height: 1.5; }
 .tone-cream .cs-source { color: #6b6a68 !important; }
 .results-all { margin: 8px 0 0; text-align: center; }
+
+/* Mobile: homepage "What we do" service cards become a swipeable row (desktop unchanged). */
+@media (max-width: 760px) {
+  section[aria-labelledby="what-we-do"] .cards {
+    display: flex; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory; scrollbar-width: none;
+    margin-inline: calc(-1 * max(5vw, 18px)); padding: 4px max(5vw, 18px) 8px;
+    scroll-padding-inline: max(5vw, 18px);
+  }
+  section[aria-labelledby="what-we-do"] .cards::-webkit-scrollbar { display: none; }
+  section[aria-labelledby="what-we-do"] .cards > .card { flex: 0 0 82%; scroll-snap-align: start; }
+}
