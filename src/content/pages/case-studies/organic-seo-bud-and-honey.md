@@ -10,7 +10,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case Studies
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ Organic SEO Results · Bud & Honey
 
 Bud & Honey grew Google search clicks 64% year over year, with non-branded clicks up 49% and organic sessions up 60%.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside cs-hero-stat"><p class="cs-stat-num">+64%</p><p class="cs-stat-label">Google search clicks</p><p class="cs-stat-meta">Sep–Nov 2026 vs Sep–Nov 2025</p></div>
 
@@ -76,4 +76,4 @@ Source: Google Search Console and Google Analytics 4 (Organic Search channel), c
 
 Let's look at where your organic growth is hiding.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [See All Case Studies](/case-studies/)
+[Book a Strategy Session](/strategy-session/) [See All Case Studies](/case-studies/)

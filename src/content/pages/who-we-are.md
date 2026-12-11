@@ -16,7 +16,7 @@ internal_links:
   - path: /services/
     anchor: Services
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,7 +27,7 @@ Who we are
 
 Our core values aren't words we put on a website. Our team lives by them every day. No exceptions.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## Core values we live, work, and play by
 
@@ -67,4 +67,4 @@ We are a fully remote team spread across the US, working with clients from coast
 
 Tell us about your business and we'll show you where you stand in local search.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

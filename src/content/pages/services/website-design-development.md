@@ -19,7 +19,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -30,7 +30,7 @@ Website Design & Development
 
 Your website is your sales engine around the clock. We design and build fast, mobile-first websites that drive sales, leads, and conversions, and prove it with tracking.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## What every build includes
 

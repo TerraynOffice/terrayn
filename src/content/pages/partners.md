@@ -18,7 +18,7 @@ internal_links:
   - path: /partners/dutchie/
     anchor: Dutchie Preferred Marketing Partner
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Partnerships
 
 We partner with the platforms businesses already run on, so our clients get tighter integrations, better data, and more revenue from every channel.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## Partners and integrations
 
@@ -141,4 +141,4 @@ Our strategists get certified on your product, so your customers get an agency t
 
 We review your platform and our shared customer base, set up a 30-minute intro call, and build a referral, integration, or content plan together. Prefer email? Write to Kevin Haller at [kevin.haller@terrayn.com](mailto:kevin.haller@terrayn.com).
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

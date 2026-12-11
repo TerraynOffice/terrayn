@@ -17,7 +17,7 @@ internal_links:
   - path: /services/sms-loyalty-programs/
     anchor: SMS & Loyalty Programs
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---

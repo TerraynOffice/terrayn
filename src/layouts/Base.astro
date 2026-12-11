@@ -35,6 +35,8 @@ const isHome = canonical === SITE_URL + '/';
 // GA4 content grouping: pushed to the dataLayer before GTM loads, so the GA4 tag in GTM
 // can send it as the content_group parameter (Reports > Engagement > Pages and screens > Content group).
 const pagePath = canonical.replace(SITE_URL, '') || '/';
+// On the booking page itself, booking buttons jump to the widget instead of reloading the page.
+const bookHref = pagePath === CALENDAR_URL ? '#pick-a-time' : CALENDAR_URL;
 const contentGroup = isHome ? 'Home'
   : article || pagePath === '/blog/' ? 'Blog'
   : pagePath.startsWith('/case-studies/') ? 'Case Studies'
@@ -189,7 +191,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     )}
   </head>
   <body>
-    <Header isHome={isHome} current={current} />
+    <Header isHome={isHome} current={current} bookHref={bookHref} />
     <main id="main">
       <slot />
     </main>
@@ -200,7 +202,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
             <h2 id="end-cta-title">{endCta.heading}</h2>
             {endCta.line && <p>{endCta.line}</p>}
           </div>
-          <p class="cta-actions"><a class="btn btn-primary" href={CALENDAR_URL} rel="noopener">{endCta.label || CTA_LABEL}</a></p>
+          <p class="cta-actions"><a class="btn btn-primary" href={bookHref}>{endCta.label || CTA_LABEL}</a></p>
         </div>
       </section>
     )}

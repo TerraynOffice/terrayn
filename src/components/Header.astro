@@ -24,7 +24,7 @@ const logoAlt = 'Terrayn';
           </li>
         ))}
       </ul>
-      <a class="btn btn-primary header-cta" href={CALENDAR_URL} rel="noopener">{HEADER_CTA_LABEL}</a>
+      <a class="btn btn-primary header-cta" href={Astro.props.bookHref || CALENDAR_URL}>{HEADER_CTA_LABEL}</a>
     </nav>
   </div>
 </header>

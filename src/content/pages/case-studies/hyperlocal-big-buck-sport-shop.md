@@ -10,7 +10,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case Studies
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ HyperLocal Results · Big Buck Sport Shop
 
 Big Buck Sport Shop grew Google Business Profile impressions 148% and call clicks 46% in four months, with organic search sessions up 95%.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside cs-hero-stat"><p class="cs-stat-num">+148%</p><p class="cs-stat-label">Google Business Profile impressions (47,962)</p><p class="cs-stat-meta">Aug–Nov 2026 vs the previous four months</p></div>
 
@@ -74,4 +74,4 @@ Source: Agency Analytics (Google Business Profile, Google Search Console and Goo
 
 Let's map out what HyperLocal could do for your business.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [See All Case Studies](/case-studies/)
+[Book a Strategy Session](/strategy-session/) [See All Case Studies](/case-studies/)

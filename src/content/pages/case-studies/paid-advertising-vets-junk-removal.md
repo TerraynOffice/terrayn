@@ -10,7 +10,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case Studies
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ Paid Ads Results · VETS Junk Removal
 
 VETS Junk Removal's paid search visits grew 2.8X year over year, and engaged visits from paid search rose almost 4X.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside cs-hero-stat"><p class="cs-stat-num">3.9X</p><p class="cs-stat-label">Engaged visits from paid search (126 → 493)</p><p class="cs-stat-meta">Sep–Nov 2026 vs Sep–Nov 2025</p></div>
 
@@ -74,4 +74,4 @@ Source: Google Analytics 4 (Paid Search and Paid Social channels), comparing Sep
 
 Let's look at where your ad budget is going.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [See All Case Studies](/case-studies/)
+[Book a Strategy Session](/strategy-session/) [See All Case Studies](/case-studies/)

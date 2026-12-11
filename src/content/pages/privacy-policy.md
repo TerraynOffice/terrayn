@@ -12,7 +12,7 @@ internal_links:
   - path: /contact/
     anchor: Contact
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -159,4 +159,4 @@ www.terrayn.com
 
 Last Edited on 2020-09-16
 
-Questions? [Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) or email [office@terrayn.com](mailto:office@terrayn.com).
+Questions? [Book a Strategy Session](/strategy-session/) or email [office@terrayn.com](mailto:office@terrayn.com).

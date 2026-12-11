@@ -20,7 +20,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -31,7 +31,7 @@ Reputation Management
 
 Your Google rating is the first thing a new customer sees. We help you earn more reviews, respond to every one, and turn feedback into an edge over competitors.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## What we improve
 

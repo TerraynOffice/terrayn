@@ -18,7 +18,7 @@ internal_links:
   - path: /services/website-design-development/
     anchor: Website Design & Development
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Pricing
 
 We don't sell tiers or per-location packages. Every engagement is priced as a flat rate based on what your business needs, the goals you set, and the size of the opportunity. You get a clear number after a free strategy session.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## How we set your rate
 
@@ -57,4 +57,4 @@ Every build includes the transfer of the code repository to you, plus hosting an
 
 An audit and footprint analysis of your market, then the immediate site and local fixes, and a live reporting dashboard shared with your team. See all of our [services](/services/).
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

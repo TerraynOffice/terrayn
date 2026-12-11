@@ -18,7 +18,7 @@ internal_links:
   - path: /industries/cannabis-regulated-brands/
     anchor: Cannabis and regulated brands
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---

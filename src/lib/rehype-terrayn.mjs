@@ -41,7 +41,7 @@ const cls = (n, ...c) => {
 const slugify = (s) =>
   s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
 
-const isCalendar = (href) => href === CALENDAR_URL;
+const isCalendar = (href) => href === CALENDAR_URL || href === '#pick-a-time';
 
 function linksOnly(p) {
   if (!isEl(p, 'p')) return false;

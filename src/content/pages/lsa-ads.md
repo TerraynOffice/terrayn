@@ -16,7 +16,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,7 +27,7 @@ Local Service Ads guide
 
 A complete analysis for home service providers: what is driving lead costs up, what other businesses pay, and how to protect your margins.
 
-[Book an LSA Review](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book an LSA Review](/strategy-session/)
 
 ## TL;DR
 
@@ -150,7 +150,7 @@ Rising costs don't mean Local Service Ads stopped working. They still reach cust
 
 Paying for leads you can't trace? We'll audit your Local Service Ads and tell you what to change.
 
-[Book an LSA Review](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book an LSA Review](/strategy-session/)
 
 ### Lead quality optimization
 

@@ -10,7 +10,7 @@ internal_links:
   - path: /services/
     anchor: Our Services
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ Case Studies
 
 Short, numbers-first stories from the businesses we work with. Every figure comes from the client's own Search Console, Google Analytics or Google Business Profile reporting.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## Partner results
 
@@ -109,4 +109,4 @@ Nearly 4X the Engaged Visits From Paid Search
 
 Let's talk about where your growth is hiding.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

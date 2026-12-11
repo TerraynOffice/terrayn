@@ -10,7 +10,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case Studies
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ Web Design Results · Bacco Farms
 
 After its site relaunch with online ordering, Bacco Farms went from 454 to 3,387 monthly sessions and logged 385 tracked online orders in four months.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside cs-hero-stat"><p class="cs-stat-num">7.5X</p><p class="cs-stat-label">Monthly website sessions</p><p class="cs-stat-meta">Jul 2026 (454) vs Nov 2026 (3,387)</p></div>
 
@@ -74,4 +74,4 @@ Source: Google Analytics 4 (sessions, transactions and purchase revenue) and Goo
 
 Let's look at what a rebuild could do for your sales.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [See All Case Studies](/case-studies/)
+[Book a Strategy Session](/strategy-session/) [See All Case Studies](/case-studies/)

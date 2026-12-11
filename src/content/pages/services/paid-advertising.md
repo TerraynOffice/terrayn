@@ -18,7 +18,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Paid Advertising
 
 Google and Meta don't make it easy. We know which channels, formats, and platforms are open to your business, and how to run them so the spend pays for itself.
 
-[Book an LSA Review](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book an LSA Review](/strategy-session/)
 
 ## What we manage
 

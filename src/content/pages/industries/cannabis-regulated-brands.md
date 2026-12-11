@@ -29,7 +29,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -40,7 +40,7 @@ Cannabis & Regulated Industries
 
 Terrayn builds ROI-generating marketing systems, SEO, web, and reputation for dispensaries and brands ready to lead, not follow.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ![Customers at the counter on a busy dispensary sales floor](/assets/images/2026/12/dispensary-sales-floor.webp)
 
@@ -188,4 +188,4 @@ Not a dispensary? See how the same system works for [Local & Growth-Stage Busine
 
 ## Ready to dominate your local cannabis market?
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

@@ -1,7 +1,9 @@
 // Single source of truth for site-wide values.
 // Every booking CTA on the site reads CALENDAR_URL from here (handoff §3.4).
 
-export const CALENDAR_URL = 'https://calendar.app.google/Gs3wwT6qpSmenUoq9';
+export const CALENDAR_URL = '/strategy-session/';
+// Google appointment page, kept as the backup link inside the booking widget.
+export const BOOKING_FALLBACK_URL = 'https://calendar.app.google/Gs3wwT6qpSmenUoq9';
 export const CTA_LABEL = 'Book a Strategy Session';
 export const HEADER_CTA_LABEL = 'Get Your Growth Strategy';
 

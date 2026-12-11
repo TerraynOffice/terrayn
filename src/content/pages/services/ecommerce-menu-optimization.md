@@ -20,7 +20,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -31,7 +31,7 @@ eCommerce & Menu Optimization
 
 Your online menu, store, or booking page is where revenue happens. We optimize its structure, product content, promotions, and checkout so more sessions end in a sale.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## What we improve
 

@@ -18,7 +18,7 @@ internal_links:
   - path: /services/hyperlocal/
     anchor: HyperLocal
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -29,7 +29,7 @@ Preferred Partner
 
 Dutchie powers the menus, e-commerce and point of sale behind thousands of dispensaries. As a preferred partner, Terrayn connects that commerce data directly to the marketing that drives it so every campaign is measured in real orders, not vanity metrics.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside partner-feature">
 <p class="partner-badge">Preferred marketing partner</p>
@@ -107,4 +107,4 @@ Website and CRM work usually shows results in 14 to 30 days. HyperLocal and orga
 
 Book a strategy session and we'll show you where your menu, site, and local search are leaving orders on the table. See all of our [partners](/partners/).
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

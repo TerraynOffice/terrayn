@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const DIST = path.resolve('dist');
 const STRICT = process.argv.includes('--strict');
-const CAL = 'https://calendar.app.google/Gs3wwT6qpSmenUoq9';
+const CAL = '/strategy-session/';
 const BANNED = ['leadconnectorhq', 'gohighlevel', 'msgsndr', 'hubspot', 'hs-meeting', 'jack-shirk', 'trevor-shirk',
   'intro-call-q3-2024', 'kevin-haller-personal-calendar'];
 // Local lane pages. The five B.2 generic-SEO posts keep their original body (content brief B.2), so only
@@ -84,7 +84,7 @@ for (const f of html) {
   if (!title) err(u, 'missing <title>'); else if (title.length > 60) err(u, `title ${title.length} chars`);
   const desc = decode(s.match(/<meta name="description" content="([^"]*)"/)?.[1] || '');
   if (!desc) err(u, 'missing meta description'); else if (desc.length > 155) err(u, `description ${desc.length} chars`);
-  const cal = s.split(`href="${CAL}"`).length - 1;
+  const cal = s.split(`href="${CAL}"`).length - 1 + (u === CAL ? s.split('href="#pick-a-time"').length - 1 : 0);
   // /careers/ buttons email Kevin instead (Dec 2 2026); the header CTA still books a call.
   const calMin = u === '/careers/' ? 1 : 2;
   if (cal < calMin) err(u, `${cal} calendar CTA links (need ${calMin}+)`);

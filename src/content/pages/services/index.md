@@ -33,7 +33,7 @@ internal_links:
   - path: /industries/local-growth-stage-businesses/
     anchor: Local & Growth-Stage Businesses
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -44,7 +44,7 @@ Our services
 
 Former marketing managers, operators, and digital specialists. We build ROI-driven growth systems for any business that wins locally.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## Services at a glance
 
@@ -156,4 +156,4 @@ From the Earth, a multi-location retailer in Missouri, grew quickly when its mar
 
 Start with a free strategy session. We'll tell you what we'd do first, and what we wouldn't.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

@@ -18,7 +18,7 @@ internal_links:
   - path: /lsa-ads/
     anchor: Local Service Ads cost guide
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -65,7 +65,7 @@ To conclude, we share this data to demonstrate the importance of your Google Bus
 
 The same principles apply to any business that wins customers in a set service area: contractors, home services, professional services, and neighborhood stores. See how we help [Local & Growth-Stage Businesses](/industries/local-growth-stage-businesses/), or read our [Local Service Ads cost guide](/lsa-ads/).
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 
 ## Keep reading

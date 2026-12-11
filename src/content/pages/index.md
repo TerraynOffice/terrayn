@@ -32,7 +32,7 @@ internal_links:
   - path: /lsa-ads/
     anchor: Local Service Ads cost guide
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -43,7 +43,7 @@ Growth marketing partners for local businesses
 
 We built our playbook in markets where ads are restricted and competition is fierce. Now we use it to grow local and growth-stage businesses everywhere.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [Explore Local Growth](/industries/local-growth-stage-businesses/) [See our services](/services/)
+[Book a Strategy Session](/strategy-session/) [Explore Local Growth](/industries/local-growth-stage-businesses/) [See our services](/services/)
 
 ![Growth dashboard showing a rising market growth index across eight quarters](/assets/images/home/growth-dashboard.webp)
 

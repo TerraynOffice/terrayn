@@ -19,7 +19,7 @@ internal_links:
   - path: /services/
     anchor: Services
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -30,7 +30,7 @@ Industries
 
 We built our playbook where ads are restricted and rules change often. The same HyperLocal system now grows any business whose customers search locally. Pick your door.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## Pick your lane
 
@@ -96,4 +96,4 @@ Online stores, menus, and booking flows tuned so more sessions end in an order.
 
 If your customers find you through search, maps, and reviews, our playbook applies. Tell us what you do and we'll tell you honestly whether we're the right fit, and what we'd do first. Or browse our [Services](/services/).
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)

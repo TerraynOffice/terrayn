@@ -10,7 +10,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case Studies
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ SMS & Loyalty Results · Key Cannabis
 
 Text-message traffic to Key Cannabis' site grew 7.6X year over year and drove 12.6X more online orders.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside cs-hero-stat"><p class="cs-stat-num">12.6X</p><p class="cs-stat-label">SMS-attributed online orders</p><p class="cs-stat-meta">Sep–Nov 2026 vs Sep–Nov 2025</p></div>
 
@@ -74,4 +74,4 @@ Source: Google Analytics 4, SMS channel only (sessions, transactions and purchas
 
 Let's plan a text program that drives orders.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [See All Case Studies](/case-studies/)
+[Book a Strategy Session](/strategy-session/) [See All Case Studies](/case-studies/)

@@ -18,7 +18,7 @@ internal_links:
   - path: /faq/
     anchor: FAQ
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -27,13 +27,13 @@ cta_block:
 
 Three ways to reach us: book a time, email, or call. Booking is the fastest way to get a real answer.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 ## Book a time
 
 Pick a slot on Kevin's calendar and we will review your market, your search visibility, and what we would do first. Prefer to read first? See what happens when you [Book a strategy session](/strategy-session/).
 
-[Kevin's Personal Calendar](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Kevin's Personal Calendar](/strategy-session/)
 
 ## Email or call
 

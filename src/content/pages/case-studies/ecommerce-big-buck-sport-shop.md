@@ -10,7 +10,7 @@ internal_links:
   - path: /case-studies/
     anchor: Case Studies
 cta_block:
-  primary_url: https://calendar.app.google/Gs3wwT6qpSmenUoq9
+  primary_url: /strategy-session/
   primary_label: Book a Strategy Session
   embed_on: /strategy-session/
 ---
@@ -21,7 +21,7 @@ eCommerce Results · Big Buck Sport Shop
 
 Terrayn's agentic site build turned Big Buck Sport Shop's POS system into an online storefront, and key events rose 122% to 82.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9)
+[Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside cs-hero-stat"><p class="cs-stat-num">+122%</p><p class="cs-stat-label">Key events (82)</p><p class="cs-stat-meta">Aug–Nov 2026 vs the previous four months</p></div>
 
@@ -74,4 +74,4 @@ Source: Agency Analytics (Google Analytics 4), comparing August through November
 
 Let's look at what your online store could do.
 
-[Book a Strategy Session](https://calendar.app.google/Gs3wwT6qpSmenUoq9) [See All Case Studies](/case-studies/)
+[Book a Strategy Session](/strategy-session/) [See All Case Studies](/case-studies/)
