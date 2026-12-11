@@ -33,9 +33,7 @@ Pick a time with Kevin Haller. We review your market, your search visibility, an
 
 ## Pick a time
 
-<div class="cal-embed"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Au8ltx3wRjn2Lt0lCk0WcAo9KYUh4gJMAzwdEAijiiDioyE77mYKJ7ELybOP7zpet2q-4tqFw?gv=true" title="Book a strategy session with Terrayn" loading="lazy"></iframe></div>
-
-Calendar not loading? Open the [booking calendar](https://calendar.app.google/Gs3wwT6qpSmenUoq9) in a new tab.
+<div class="booking" id="booking" data-sitekey="0x4AAAAAAGrNLyOJ8OAWfRYD" data-fallback="https://calendar.app.google/Gs3wwT6qpSmenUoq9"><p class="booking-status">Loading available times</p></div>
 
 ## What happens on the call
 

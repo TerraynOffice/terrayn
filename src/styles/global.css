@@ -560,3 +560,50 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
   section[aria-labelledby="called-partners-for-a-reason"] .quotes::-webkit-scrollbar { display: none; }
   section[aria-labelledby="called-partners-for-a-reason"] .quotes > blockquote { flex: 0 0 82%; scroll-snap-align: start; margin: 0; }
 }
+
+/* Strategy session booking widget */
+.booking { margin: 28px 0 8px; background: #fff; border: 1px solid var(--cream-line); border-radius: 18px; padding: 28px; color: var(--cream-ink); }
+.booking .booking-status { margin: 0; color: var(--cream-text); }
+.booking .booking-fallback { margin: 22px 0 0; font-size: 14px; color: var(--cream-text); }
+.booking .booking-fallback a { color: var(--forest); }
+.bk-kicker { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--forest); }
+.bk-tz { margin: 4px 0 0; font-size: 14px; color: var(--cream-text); }
+.bk-head { margin-bottom: 20px; }
+.bk-grid { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 28px; align-items: start; }
+.bk-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-height: 360px; overflow-y: auto; padding-right: 4px; }
+.bk-day { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px; border: 1px solid var(--cream-line); border-radius: 10px; background: var(--cream); color: var(--cream-ink); cursor: pointer; font: inherit; text-align: left; }
+.bk-day:hover { border-color: var(--accent); }
+.bk-day.is-active { background: var(--forest); border-color: var(--forest); color: #fff; }
+.bk-dow { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; opacity: .8; }
+.bk-date { font-family: var(--font-head); font-weight: 700; font-size: 16px; }
+.bk-count { font-size: 12px; opacity: .75; }
+.bk-day-title { margin: 0 0 14px; font-size: 20px; color: var(--cream-ink); }
+.bk-slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.bk-slot { padding: 12px 10px; border: 2px solid var(--accent); border-radius: 10px; background: #fff; color: var(--forest); font: 600 15px var(--font-body); cursor: pointer; }
+.bk-slot:hover, .bk-slot:focus-visible { background: var(--accent); color: var(--bg); }
+.bk-picked { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 20px; background: var(--cream); border-radius: 12px; margin-bottom: 22px; }
+.bk-when { margin: 6px 0 0; font-family: var(--font-head); font-weight: 700; font-size: 19px; color: var(--cream-ink); }
+.bk-change { background: none; border: 0; padding: 0; color: var(--forest); font: 600 14px var(--font-body); text-decoration: underline; cursor: pointer; white-space: nowrap; }
+.bk-form { display: grid; gap: 14px; }
+.bk-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.bk-form label { display: grid; gap: 6px; font-weight: 600; font-size: 14px; color: var(--cream-ink); }
+.bk-opt { font-weight: 400; color: var(--cream-text); }
+.bk-form input, .bk-form textarea { width: 100%; padding: 12px 14px; border: 1px solid #cdd5c2; border-radius: 10px; background: #fff; color: var(--cream-ink); font: 400 16px var(--font-body); }
+.bk-form input:focus, .bk-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.bk-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.bk-error { margin: 0; color: #b42318; font-weight: 600; font-size: 14px; min-height: 1px; }
+.bk-error:empty { display: none; }
+.booking > .bk-error { margin-bottom: 14px; }
+.bk-submit[disabled] { opacity: .6; cursor: wait; }
+.bk-done h3 { margin: 8px 0 10px; font-size: 24px; color: var(--cream-ink); }
+.bk-done p { color: var(--cream-text); }
+.bk-done a { color: var(--forest); font-weight: 600; }
+@media (max-width: 760px) {
+  .booking { padding: 20px 16px; }
+  .bk-grid { grid-template-columns: 1fr; gap: 18px; }
+  .bk-days { display: flex; overflow-x: auto; max-height: none; padding: 2px 0 6px; scroll-snap-type: x proximity; scrollbar-width: thin; }
+  .bk-day { flex: 0 0 auto; min-width: 92px; scroll-snap-align: start; }
+  .bk-slots { grid-template-columns: repeat(3, 1fr); }
+  .bk-row { grid-template-columns: 1fr; }
+  .bk-picked { flex-direction: column; }
+}
