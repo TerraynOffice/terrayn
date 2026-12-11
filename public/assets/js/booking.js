@@ -43,6 +43,15 @@
     setTimeout(() => whenTurnstile(cb, tries + 1), 100);
   }
 
+  // If the booking API is unavailable, fall back to the Google appointment calendar embed.
+  function showEmbed() {
+    const src = root.dataset.embed;
+    root.classList.add('is-embed');
+    root.innerHTML = src
+      ? `<div class="cal-embed"><iframe src="${src}" title="Book a strategy session with Terrayn" loading="lazy"></iframe></div>${fallbackLine}`
+      : `<p class="booking-status">The calendar could not load right now.</p>${fallbackLine}`;
+  }
+
   async function load() {
     root.innerHTML = '<p class="booking-status">Loading available times</p>';
     try {
@@ -65,7 +74,7 @@
       renderPicker();
       loadTurnstile();
     } catch (e) {
-      root.innerHTML = `<p class="booking-status">The calendar could not load right now.</p>${fallbackLine}`;
+      showEmbed();
     }
   }
 

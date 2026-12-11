@@ -607,3 +607,4 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
   .bk-row { grid-template-columns: 1fr; }
   .bk-picked { flex-direction: column; }
 }
+.booking.is-embed { padding: 0; background: none; border: 0; }

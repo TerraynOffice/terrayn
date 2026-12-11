@@ -33,7 +33,7 @@ Pick a time with Kevin Haller. We review your market, your search visibility, an
 
 ## Pick a time
 
-<div class="booking" id="booking" data-sitekey="0x4AAAAAAGrNLyOJ8OAWfRYD" data-fallback="https://calendar.app.google/Gs3wwT6qpSmenUoq9"><p class="booking-status">Loading available times</p></div>
+<div class="booking" id="booking" data-sitekey="0x4AAAAAAGrNLyOJ8OAWfRYD" data-fallback="https://calendar.app.google/Gs3wwT6qpSmenUoq9" data-embed="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Au8ltx3wRjn2Lt0lCk0WcAo9KYUh4gJMAzwdEAijiiDioyE77mYKJ7ELybOP7zpet2q-4tqFw?gv=true"><p class="booking-status">Loading available times</p></div>
 
 ## What happens on the call
 
