@@ -156,6 +156,16 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {GTM_ID && (
+      <script is:inline set:html={`window.dataLayer=window.dataLayer||[];window.dataLayer.push(${JSON.stringify({ content_group: contentGroup, page_type: pageType })});`} />
+    )}
+    {GTM_ID && (
+      <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','${GTM_ID}');`} />
+    )}
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -187,14 +197,11 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <script type="application/ld+json" set:html={jsonLd} />
-    {GTM_ID && (
-      <script is:inline set:html={`window.dataLayer=window.dataLayer||[];window.dataLayer.push(${JSON.stringify({ content_group: contentGroup, page_type: pageType })});`} />
-    )}
-    {GTM_ID && (
-      <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`} />
-    )}
   </head>
   <body>
+    {GTM_ID && (
+      <noscript set:html={`<iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe>`} />
+    )}
     <Header isHome={isHome} current={current} bookHref={bookHref} />
     <main id="main">
       <slot />
