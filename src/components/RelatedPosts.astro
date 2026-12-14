@@ -1,12 +1,12 @@
 ---
 // Three related posts under each article: same lane first, newest first. Internal links for readers and crawlers.
 import { getCollection } from 'astro:content';
-import { isPost, postLane, postMeta } from '../lib/lanes.mjs';
+import { isPost, isScheduled, postLane, postMeta } from '../lib/lanes.mjs';
 interface Props { current: string; lane: string }
 const { current, lane } = Astro.props;
 const fmt = (s: string) => (s ? new Date(s + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }) : '');
 const items = (await getCollection('pages'))
-  .filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex && e.data.slug !== current)
+  .filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex && !isScheduled(e.data.slug) && e.data.slug !== current)
   .map((e) => {
     const m = postMeta(e.data.slug);
     return {

@@ -457,5 +457,55 @@
   "h": 700,
   "alt": "Bar chart: Local Service Ads leads averaged $53 in February 2026 versus $104 for blended Google Ads; LSA lead costs rose 23 to 35% from 2025",
   "lane": "general"
+ },
+ "/bopis-guide-for-local-retailers/": {
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "image": "/assets/images/blog/bopis-guide-for-local-retailers-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "A shop assistant behind a boutique counter handing a kraft paper shopping bag to a customer, with another customer waiting beside her",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/contractor-seo/": {
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "image": "/assets/images/blog/contractor-seo-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "A red and white pickup truck parked on a residential street in front of a single-story house",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/content-marketing-for-contractors/": {
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "image": "/assets/images/blog/content-marketing-for-contractors-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "A residential garage packed with old furniture, boxes, mattresses and household clutter before a junk removal job",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/google-business-profile-optimization/": {
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "image": "/assets/images/blog/google-business-profile-optimization-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "The bright red K9 Nanni building and its fenced outdoor turf play yard with dog play equipment, under a blue sky",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/local-service-ads/": {
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "image": "/assets/images/blog/local-service-ads-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "A white service van parked at the curb in front of a two-story suburban house, with a driver visible in the cab",
+  "lane": "local",
+  "author": "Kevin Haller"
  }
 }

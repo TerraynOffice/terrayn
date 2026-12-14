@@ -1,8 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
-import { isPost, postLane, postMeta } from '../lib/lanes.mjs';
+import { isPost, isScheduled, postLane, postMeta } from '../lib/lanes.mjs';
 
-const entries = (await getCollection('pages')).filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex);
+const entries = (await getCollection('pages')).filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex && !isScheduled(e.data.slug));
 const items = entries
   .map((e) => {
     const m = postMeta(e.data.slug);

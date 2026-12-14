@@ -48,7 +48,7 @@ Figures in this guide come from Google's own Local Services Ads metrics.
 
 Local Service Ads costs hit record highs in 2026, and home service providers across the country are feeling it. If you run Google Local Services Ads for a plumbing, HVAC, electrical, or roofing business and your lead cost keeps climbing, you're not alone. Google's own LSA data puts the increase at 23 to 35% across most service categories compared with 2025.
 
-This guide breaks down why costs are rising, gives benchmarks by service category and geography, and lays out strategies for managing your budget without giving up lead volume. It's written for contractors and local service businesses that run Local Service Ads today or are deciding whether the channel still pays at these prices.
+This guide breaks down why costs are rising, gives benchmarks by service category and geography, and lays out strategies for managing your budget without giving up lead volume. It's written for contractors and local service businesses that run Local Service Ads today or are deciding whether the channel still pays at these prices. New to the channel? Start with our guide to [how local service ads work and whether they're worth it](/local-service-ads/).
 
 By the end, you'll be able to:
 

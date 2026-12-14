@@ -1,8 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { isPost } from '../lib/lanes.mjs';
-const all = (await getCollection('pages')).filter((e) => !e.data.noindex);
+import { isPost, isScheduled } from '../lib/lanes.mjs';
+const all = (await getCollection('pages')).filter((e) => !e.data.noindex && !isScheduled(e.data.slug));
 const name = (e: any) => e.data.meta_title.replace(/\s*\|\s*Terrayn$/, '');
 const groups = [
   { title: 'Company', items: all.filter((e) => !isPost(e.data.slug, e.data.schema) && !/^\/(services|industries|case-studies)\//.test(e.data.slug)) },

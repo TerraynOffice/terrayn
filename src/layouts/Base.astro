@@ -24,7 +24,7 @@ interface Props {
   current?: string;
   breadcrumbs?: { name: string; url: string }[];
   itemList?: { url: string; name: string }[];
-  article?: { headline?: string; wordCount?: number; keywords?: string; section?: string; imageW?: number; imageH?: number };
+  article?: { author?: string; headline?: string; wordCount?: number; keywords?: string; section?: string; imageW?: number; imageH?: number };
 }
 const {
   title, description, canonical, schema = 'WebPage', faqs = [], faqJsonLd = false, image, published, updated,
@@ -50,6 +50,7 @@ if (/\.svg$/i.test(ogPath)) ogPath = DIMS[ogPath.replace(/\.svg$/i, '.png')] ? o
 const ogImage = new URL(ogPath, SITE_URL).href;
 const ogDims = DIMS[decodeURI(ogPath)] as [number, number] | undefined;
 const orgId = SITE_URL + '/#organization';
+const AUTHORS: Record<string, Record<string, string>> = { 'Kevin Haller': { jobTitle: 'Director of Operations' } };
 
 const graph: Record<string, unknown>[] = [
   {
@@ -97,7 +98,10 @@ if (schema === 'Article') {
   Object.assign(pageNode, {
     '@type': article ? 'BlogPosting' : 'Article',
     headline: (article?.headline || title.replace(/\s*\|\s*Terrayn$/, '')).slice(0, 110),
-    author: { '@id': orgId },
+    // Named author when posts.json gives one (E-E-A-T); otherwise the organization.
+    author: article?.author
+      ? { '@type': 'Person', name: article.author, ...(AUTHORS[article.author] || {}), worksFor: { '@id': orgId } }
+      : { '@id': orgId },
     publisher: { '@id': orgId },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
     image: article?.imageW ? { '@type': 'ImageObject', url: ogImage, width: article.imageW, height: article.imageH } : ogImage,

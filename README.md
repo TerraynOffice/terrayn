@@ -33,6 +33,10 @@ Write plain Markdown. `src/lib/rehype-terrayn.mjs` turns it into the page layout
 - A paragraph of only links becomes a button row; the calendar link is the primary button.
 - A `## FAQs` section with `###` questions feeds the FAQPage schema when `faq_json_ld: true`.
 
+## Scheduled posts
+
+A post goes live on the `published` date set for it in `src/data/posts.json` (Pacific time). Until then the build leaves it out entirely: no page, no blog card, no related-article card, no sitemap entry, and `scripts/scheduled-links.mjs` turns links to it from other pages into plain text. A rebuild on or after the date publishes it, so the site needs one build per publishing day. Preview a future day with `BUILD_DATE=2026-12-18 npm run build`, or everything with `SHOW_SCHEDULED=1`.
+
 Site-wide settings (calendar URL, contact details, nav, footer, GTM) are in `src/config/site.ts`. Post dates, images, and lanes are in `src/data/posts.json`.
 
 ## QA (`scripts/qa.mjs`)

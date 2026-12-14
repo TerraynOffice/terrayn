@@ -328,6 +328,8 @@ export default function rehypeTerrayn() {
     const hasCalendar = (nodes) => {
       let found = false;
       nodes.forEach((n) => visit(n, 'element', (e) => { if (e.tagName === 'a' && isCalendar(e.properties.href)) found = true; }));
+      // Raw HTML CTA blocks in Markdown (<div class="cta-inline">) count too.
+      nodes.forEach((n) => visit(n, 'raw', (r) => { if (new RegExp(`href="(${CALENDAR_URL}|#pick-a-time)"`).test(r.value)) found = true; }));
       return found;
     };
 
@@ -366,7 +368,7 @@ export default function rehypeTerrayn() {
       const m = POSTS[slug] || {};
       const pub = fm.published ? new Date(fm.published).toISOString().slice(0, 10) : m.published;
       const upd = fm.updated ? new Date(fm.updated).toISOString().slice(0, 10) : m.updated;
-      const line = 'By Terrayn' + (upd && upd !== pub ? ` · Updated ${fmtDate(upd)}` : pub ? ` · ${fmtDate(pub)}` : '');
+      const line = 'By ' + (m.author || 'Terrayn') + (upd && upd !== pub ? ` · Updated ${fmtDate(upd)}` : pub ? ` · ${fmtDate(pub)}` : '');
       const mins = Math.max(1, Math.round(fm.words / 230));
       heroNodes.push(h('p', { className: ['post-meta'] }, [
         h('span', line.split(' · ')[0]),

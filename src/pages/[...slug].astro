@@ -3,12 +3,12 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
-import { laneFor, isPost, CTA_LINES } from '../lib/lanes.mjs';
+import { laneFor, isPost, isScheduled, CTA_LINES } from '../lib/lanes.mjs';
 import { SITE_URL } from '../config/site';
 import posts from '../data/posts.json';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('pages');
+  const entries = (await getCollection('pages')).filter((e) => !isScheduled(e.data.slug));
   const seen = new Set<string>();
   return entries.map((entry) => {
     const s = entry.data.slug;
@@ -47,7 +47,7 @@ const crumbs = post
 // The blog index lists its posts for search engines (CollectionPage > ItemList).
 const itemList = d.slug === '/blog/'
   ? (await getCollection('pages'))
-      .filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex)
+      .filter((e) => isPost(e.data.slug, e.data.schema) && !e.data.noindex && !isScheduled(e.data.slug))
       .map((e) => ({ url: e.data.canonical, name: e.data.meta_title.replace(/\s*\|\s*Terrayn$/, ''), date: (e.data.updated || e.data.published)?.toISOString?.() || (posts as any)[e.data.slug]?.updated || (posts as any)[e.data.slug]?.published || '' }))
       .sort((a, b) => (a.date < b.date ? 1 : -1))
       .map(({ url, name }) => ({ url, name }))
@@ -68,7 +68,7 @@ const itemList = d.slug === '/blog/'
   current={d.slug}
   breadcrumbs={crumbs}
   itemList={itemList}
-  article={post ? { headline: rf.h1, wordCount: rf.words, keywords: d.primary_keyword, section: lane === 'cannabis' ? 'Cannabis Marketing' : 'Local Growth', imageW: meta.w, imageH: meta.h } : undefined}
+  article={post ? { author: meta.author, headline: rf.h1, wordCount: rf.words, keywords: d.primary_keyword, section: lane === 'cannabis' ? 'Cannabis Marketing' : 'Local Growth', imageW: meta.w, imageH: meta.h } : undefined}
 >
   <Content />
   {d.slug === '/blog/' && <PostList />}

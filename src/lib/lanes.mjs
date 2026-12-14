@@ -88,3 +88,16 @@ export function postLane(slug) {
 export function postMeta(slug) {
   return POSTS[slug] || {};
 }
+
+// Scheduled publishing (Dec 2026). A post whose `published` date in src/data/posts.json is later than
+// today (Pacific time) is left out of the build: no page, no blog card, no related link, no sitemap entry,
+// and links to it from other posts render as plain text until it goes live. A daily rebuild publishes it.
+// BUILD_DATE=YYYY-MM-DD overrides "today" (preview a future day); SHOW_SCHEDULED=1 builds everything.
+export function buildDate() {
+  return process.env.BUILD_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles' }).format(new Date());
+}
+export function isScheduled(slug) {
+  if (process.env.SHOW_SCHEDULED) return false;
+  const p = POSTS[slug]?.published;
+  return !!p && p > buildDate();
+}
