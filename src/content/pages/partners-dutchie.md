@@ -1,7 +1,7 @@
 ---
 slug: /partners/dutchie/
 meta_title: Dutchie Pro eCommerce Websites | Terrayn
-meta_description: Terrayn builds Dutchie Pro eCommerce websites with a reverse-proxy menu on your own domain, so product pages rank in Google and tie to real orders.
+meta_description: Terrayn is a Dutchie Certified Partner building Dutchie Pro eCommerce websites with a reverse-proxy menu on your domain, so product pages rank and sell.
 canonical: https://www.terrayn.com/partners/dutchie/
 schema: WebPage
 faq_json_ld: true
@@ -23,19 +23,19 @@ cta_block:
   embed_on: /strategy-session/
 ---
 
-Dutchie Pro eCommerce
+Dutchie Certified Partner
 
 # Dutchie Pro eCommerce Websites Built to Rank and Sell
 
-Terrayn builds dispensary websites on Dutchie E-Commerce Pro. Your menu runs on your own domain through a reverse proxy, so every product and category page can rank in Google, and every order traces back to the marketing that drove it.
+Terrayn is a Dutchie Certified Partner building dispensary websites on Dutchie E-Commerce Pro. Your menu runs on your own domain through a reverse proxy, so every product and category page can rank in Google, and every order traces back to the marketing that drove it.
 
 [Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside partner-feature">
-<p class="partner-badge">Preferred marketing partner</p>
+<p class="partner-badge">Dutchie certified partner</p>
 <div class="partner-logo-box"><img src="/assets/images/partners/dutchie-logo.png" alt="Dutchie logo" width="333" height="199" loading="eager"></div>
 <p class="partner-sub">Dutchie Pro eCommerce · POS · Payments</p>
-<p>Dutchie powers more than 6,500 dispensaries. Terrayn builds and markets Dutchie Pro storefronts for retailers who want their menu to rank and sell.</p>
+<p>Dutchie powers more than 6,500 dispensaries. As a certified partner, Terrayn builds and markets Dutchie Pro storefronts for retailers who want their menu to rank and sell.</p>
 <div class="partner-stats"><div><strong>100+</strong><span>Dutchie integrations</span></div><div><strong>12k</strong><span>New customers one partner site</span></div><div><strong>34%</strong><span>Revenue from GBP traffic</span></div></div>
 </div>
 
@@ -103,11 +103,11 @@ Yes. We migrate dispensaries from Dutchie Plus and older menu setups to Dutchie 
 
 ### How much does a Dutchie Pro website build cost?
 
-Our website builds are a flat $3,000 and take about 2 weeks once we have your assets. See [Website Design & Development](/services/website-design-development/).
+Dutchie Pro builds are quoted case by case, based on your locations, design and migration needs. [Book a strategy session](/strategy-session/) and we'll scope your build and send a quote.
 
-### Is Terrayn a Dutchie partner?
+### Is Terrayn a Dutchie Certified Partner?
 
-Yes. Terrayn is a Dutchie Preferred Marketing Partner. You can find us under Marketing partners in the [Dutchie integrations marketplace](https://dutchie.com/business/integrations).
+Yes. Terrayn is a Dutchie Certified Partner for E-Commerce Pro and a Dutchie Preferred Marketing Partner. You can find us under Marketing partners in the [Dutchie integrations marketplace](https://dutchie.com/business/integrations).
 
 ### Do you work with Dutchie Loyalty?
 

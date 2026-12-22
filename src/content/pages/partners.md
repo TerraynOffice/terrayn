@@ -16,7 +16,7 @@ internal_links:
   - path: /services/sms-loyalty-programs/
     anchor: SMS & Loyalty Programs
   - path: /partners/dutchie/
-    anchor: Dutchie Preferred Marketing Partner
+    anchor: Dutchie Certified Partner
 cta_block:
   primary_url: /strategy-session/
   primary_label: Book a Strategy Session
@@ -37,7 +37,7 @@ We partner with the platforms businesses already run on, so our clients get tigh
 
 ![Dutchie logo](/assets/images/partners/dutchie-mark.svg)
 
-Preferred marketing partner (eCommerce and POS). Dutchie Pro eCommerce website builds with the menu on your own domain, menu SEO, and order-level attribution through GA4 and Dutchie tracking. Find Terrayn under Marketing partners in the Dutchie integrations marketplace.
+Certified partner for Dutchie E-Commerce Pro and preferred marketing partner. Dutchie Pro eCommerce website builds with the menu on your own domain, menu SEO, and order-level attribution through GA4 and Dutchie tracking. Find Terrayn under Marketing partners in the Dutchie integrations marketplace.
 
 [Visit Dutchie](https://dutchie.com/business/ecommerce/ecommerce-pro)
 
