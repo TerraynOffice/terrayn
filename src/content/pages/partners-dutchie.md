@@ -1,11 +1,11 @@
 ---
 slug: /partners/dutchie/
-meta_title: Dutchie Preferred Marketing Partner | Terrayn
-meta_description: Terrayn is a Dutchie Preferred Marketing Partner. Dutchie Plus website builds, menu optimization, and revenue attribution tied to real orders.
+meta_title: Dutchie Pro eCommerce Websites | Terrayn
+meta_description: Terrayn builds Dutchie Pro eCommerce websites with a reverse-proxy menu on your own domain, so product pages rank in Google and tie to real orders.
 canonical: https://www.terrayn.com/partners/dutchie/
 schema: WebPage
 faq_json_ld: true
-primary_keyword: dutchie marketing partner
+primary_keyword: dutchie pro ecommerce
 internal_links:
   - path: /partners/
     anchor: Partners
@@ -23,71 +23,91 @@ cta_block:
   embed_on: /strategy-session/
 ---
 
-Preferred Partner
+Dutchie Pro eCommerce
 
-# Terrayn is a Dutchie Preferred Marketing Partner
+# Dutchie Pro eCommerce Websites Built to Rank and Sell
 
-Dutchie powers the menus, e-commerce and point of sale behind thousands of dispensaries. As a preferred partner, Terrayn connects that commerce data directly to the marketing that drives it so every campaign is measured in real orders, not vanity metrics.
+Terrayn builds dispensary websites on Dutchie E-Commerce Pro. Your menu runs on your own domain through a reverse proxy, so every product and category page can rank in Google, and every order traces back to the marketing that drove it.
 
 [Book a Strategy Session](/strategy-session/)
 
 <div class="hero-aside partner-feature">
 <p class="partner-badge">Preferred marketing partner</p>
 <div class="partner-logo-box"><img src="/assets/images/partners/dutchie-logo.png" alt="Dutchie logo" width="333" height="199" loading="eager"></div>
-<p class="partner-sub">E-commerce · POS · Payments</p>
-<p>The leading commerce platform for cannabis retail. Terrayn is one of a select group of marketing partners recommended to Dutchie retailers.</p>
+<p class="partner-sub">Dutchie Pro eCommerce · POS · Payments</p>
+<p>Dutchie powers more than 6,500 dispensaries. Terrayn builds and markets Dutchie Pro storefronts for retailers who want their menu to rank and sell.</p>
 <div class="partner-stats"><div><strong>100+</strong><span>Dutchie integrations</span></div><div><strong>12k</strong><span>New customers one partner site</span></div><div><strong>34%</strong><span>Revenue from GBP traffic</span></div></div>
 </div>
 
-## What we build on Dutchie
+## What is Dutchie Pro eCommerce?
 
-### Dutchie Plus website builds
+Dutchie E-Commerce Pro, often called Dutchie Pro or Dutchie Pro eCommerce, is Dutchie's most customizable online store for dispensaries. Dutchie launched it in August 2025 alongside its Certified Partner Program.
 
-Custom sites with embedded menus, built to convert mobile traffic into carts. See [Website Design & Development](/services/website-design-development/).
+A Dutchie Pro build uses a reverse proxy. Your shop is served at an address on your own domain, such as yourdispensary.com/shop, so search engines treat every menu, category and product page as part of your website. You control the URLs, page titles, meta descriptions, Open Graph tags and product schema on those pages.
+
+Shopping, payments, loyalty and marketing all run on the same Dutchie platform, so the storefront, your point of sale and your customer data stay connected.
+
+## What we build on Dutchie Pro
+
+### Dutchie Pro eCommerce website builds
+
+A custom dispensary website with your Dutchie Pro menu served on your own domain through a reverse proxy, designed for mobile shoppers and built in your brand. See [Website Design & Development](/services/website-design-development/).
+
+### Menu SEO on your own domain
+
+Clean URLs, unique page titles and meta descriptions, Open Graph tags and product schema for every category and product page, so your menu can rank for the products people search.
+
+### Migrations to Dutchie Pro
+
+We move dispensaries from Dutchie Plus and older menu setups to Dutchie Pro, and map every old URL to its new page with permanent redirects so existing rankings carry over.
 
 ### Revenue attribution, end to end
 
-GA4 + Dutchie tracking ties each search, review and SMS send to transactions.
+GA4 and Dutchie tracking tie each search, review and SMS send to the orders it produced, so we report on transactions, not just traffic.
 
-### Menu & eCommerce optimization
+## How a Dutchie Pro build works
 
-Category structure, product copy and promo placement tuned for Dutchie storefronts. See [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/).
+### 1. Audit your store and search footprint
 
-### Listed in the Dutchie integrations marketplace
+We review your current Dutchie setup, website, Google Business Profile and local search, see which pages already rank, and list the fixes that move orders first.
 
-Find Terrayn under Marketing partners at [dutchie.com/business/integrations](https://dutchie.com/business/integrations).
+### 2. Plan the reverse proxy and URLs
 
-## How we work with Dutchie retailers
+We choose where your shop lives on your domain and map every existing URL to its new page with permanent redirects, so nothing you have built in search is lost.
 
-### 1. Audit your store and footprint
+### 3. Design and build
 
-We review your Dutchie storefront, menu, website, Google Business Profile, and local search footprint, then list the fixes that move orders first.
+We build your site and Dutchie Pro storefront in your brand, set titles, meta descriptions and product schema across categories and products, and connect GA4 and Dutchie tracking.
 
-### 2. Connect the tracking
+### 4. Launch and report on orders
 
-We set up GA4 and Dutchie tracking so every search, review, and SMS send can be tied to a transaction.
+We launch, submit your sitemap to Google Search Console, and send a live dashboard with rankings, Google Business Profile actions, traffic and attributed revenue, reviewed with you every month.
 
-### 3. Build and tune
+## Dutchie Pro FAQs
 
-We fix what is broken right away, then build or rework your Dutchie Plus site and tune categories, product copy, and promos.
+### What is Dutchie Pro?
 
-### 4. Report on orders
+Dutchie Pro is the short name for Dutchie E-Commerce Pro, Dutchie's most customizable online store. It serves your menu on your own domain through a reverse proxy and gives you control of URLs, metadata, Open Graph tags and product schema on menu pages.
 
-You get a live reporting dashboard with rankings, Google Business Profile actions, traffic, and attributed revenue, reviewed with you every month.
+### How is Dutchie Pro different from an embedded menu?
 
-## Dutchie partnership FAQs
+An embedded menu loads from Dutchie's domain inside a frame on your page, so search engines credit those menu pages to Dutchie instead of your site. Dutchie Pro serves the menu through a reverse proxy on your own domain, so your product and category pages can be indexed and rank as part of your website.
 
-### What does being a Dutchie Preferred Marketing Partner mean?
+### How is Dutchie Pro different from Dutchie Plus?
 
-Dutchie recommends a select group of marketing partners to its retailers, and Terrayn is one of them. You can find us under Marketing partners in the Dutchie integrations marketplace.
+Dutchie Plus is Dutchie's API option, which needs a fully custom headless build to display the menu. Dutchie Pro gives you a customizable storefront on your own domain without a full headless build, and keeps shopping, payments, loyalty and marketing on one platform.
 
-### Do you build Dutchie Plus websites?
+### Can you move our site to Dutchie Pro?
 
-Yes. We build custom sites with embedded Dutchie menus, designed to turn mobile traffic into carts. Website builds are a flat $3,000 and take about 2 weeks once we have your assets. See [Website Design & Development](/services/website-design-development/).
+Yes. We migrate dispensaries from Dutchie Plus and older menu setups to Dutchie Pro. Your E-Commerce Pro plan is set up with Dutchie, and we handle the build, the reverse proxy and the redirects so your existing rankings carry over.
 
-### How do you tie marketing to Dutchie sales?
+### How much does a Dutchie Pro website build cost?
 
-GA4 and Dutchie tracking connect each search, review, and SMS send to the orders it produced, so we report on transactions and revenue, not just traffic.
+Our website builds are a flat $3,000 and take about 2 weeks once we have your assets. See [Website Design & Development](/services/website-design-development/).
+
+### Is Terrayn a Dutchie partner?
+
+Yes. Terrayn is a Dutchie Preferred Marketing Partner. You can find us under Marketing partners in the [Dutchie integrations marketplace](https://dutchie.com/business/integrations).
 
 ### Do you work with Dutchie Loyalty?
 
@@ -99,12 +119,12 @@ Website and CRM work usually shows results in 14 to 30 days. HyperLocal and orga
 
 ## Pairs well with
 
-- [HyperLocal](/services/hyperlocal/), so map searches land on your Dutchie menu
+- [HyperLocal](/services/hyperlocal/), so map searches land on your Dutchie Pro menu
 - [eCommerce & Menu Optimization](/services/ecommerce-menu-optimization/), for category, product, and promo work on your storefront
 - [SMS & Loyalty Programs](/services/sms-loyalty-programs/), to bring Dutchie customers back
 
-## Run your store on Dutchie?
+## Moving to Dutchie Pro?
 
-Book a strategy session and we'll show you where your menu, site, and local search are leaving orders on the table. See all of our [partners](/partners/).
+Book a strategy session and we'll map your Dutchie Pro build, from the reverse-proxy setup to the product pages you want ranking. See all of our [partners](/partners/).
 
 [Book a Strategy Session](/strategy-session/)
