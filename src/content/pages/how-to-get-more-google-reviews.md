@@ -60,7 +60,7 @@ A Google review QR code lets a customer point their phone camera at a printed co
 
 Always test the code with a couple of different phones before you print a batch.
 
-<figure><img src="/assets/images/blog/how-to-get-more-google-reviews-happy-customer-smartphone.webp" alt="A smiling woman sitting on a sofa at home, holding a smartphone in one hand and looking at the screen" width="1200" height="800" loading="lazy"><figcaption>Happy customers are often glad to leave a review when asking is easy. Photo: Helena Lopes / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/how-to-get-more-google-reviews-hero.webp" alt="A person holding a smartphone over a cardboard package on a wooden table, photographing the QR code label on the box" width="1600" height="900" loading="lazy"><figcaption>A QR code or short link turns "sure, I'll leave a review" into an actual review. Photo: Kampus Production / Pexels</figcaption></figure>
 
 ## When to ask: timing your review request
 
