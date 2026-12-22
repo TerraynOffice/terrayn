@@ -507,5 +507,45 @@
   "alt": "A white service van parked at the curb in front of a two-story suburban house, with a driver visible in the cab",
   "lane": "local",
   "author": "Kevin Haller"
+ },
+ "/how-to-get-more-google-reviews/": {
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "image": "/assets/images/blog/how-to-get-more-google-reviews-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "A person holding a smartphone over a cardboard package on a wooden table, photographing the QR code label on the box",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/contractor-website-design/": {
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "image": "/assets/images/blog/contractor-website-design-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "Two renovation workers in white hard hats inside a house under renovation, one holding a long pole overhead while the other works from scaffolding",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/loyalty-program-for-small-business/": {
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "image": "/assets/images/blog/loyalty-program-for-small-business-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "A close-up of a barista handing a lidded paper coffee cup across the counter to a customer",
+  "lane": "local",
+  "author": "Kevin Haller"
+ },
+ "/local-pack-ranking/": {
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "image": "/assets/images/blog/local-pack-ranking-hero.webp",
+  "w": 1600,
+  "h": 900,
+  "alt": "An aerial drone view over a small town, showing streets lined with houses and buildings with colorful roofs, trees and hills in the distance",
+  "lane": "local",
+  "author": "Kevin Haller"
  }
 }

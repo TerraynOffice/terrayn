@@ -483,6 +483,8 @@ a.hero-card:first-child .ico, a.hero-card:first-child .hero-card-title, a.hero-c
 .prose .btn { text-decoration: none; }
 .prose .btn-primary, .prose .btn-primary:hover { color: var(--bg); }
 .prose .btn-secondary { color: var(--cream-ink); border-color: #c9d3bd; }
+.prose .cta-inline .btn-secondary { color: var(--ink); border-color: rgba(255,255,255,.35); }
+.prose .cta-inline .btn-secondary:hover { border-color: var(--accent); color: var(--ink); }
 .prose .or-divider { text-align: center; font-weight: 600; color: #8a8a86; margin: .4em 0; }
 .prose-section.faq h2 { margin-bottom: .4em; }
 .prose details.acc { border-color: #c9d3bd; }

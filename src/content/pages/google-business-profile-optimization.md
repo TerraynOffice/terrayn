@@ -35,7 +35,7 @@ This guide walks through the steps in order, explains what Google actually says 
 
 When someone searches for a business near them, Google says local results are mainly based on **relevance** (how well your profile matches the search), **distance** (how far you are from the searcher) and **prominence** (how well known you are, based on information such as links and reviews). Google also says there is [no way to request or pay for a better local ranking](https://support.google.com/business/answer/7091).
 
-That means optimization has a specific meaning: you cannot change how far away you are, but you can give Google complete and accurate information, earn reviews and keep everything consistent. The steps below cover those.
+That means optimization has a specific meaning: you cannot change how far away you are, but you can give Google complete and accurate information, earn reviews and keep everything consistent. The steps below cover those. For why competitors sometimes outrank you anyway, see [why competitors show in the map pack](/local-pack-ranking/).
 
 <div class="cta-inline cta-mid"><p class="cta-line">Would you like us to review your profile with you? Book a strategy session and we will go through it together.</p><p class="cta-actions"><a class="btn btn-primary" href="/strategy-session/">Book a Strategy Session</a></p></div>
 
@@ -79,7 +79,7 @@ Upload photos of your crew, your trucks, your tools and finished jobs. Real imag
 
 ### Step 8: Earn reviews and reply to them
 
-Google notes that more reviews and positive ratings can help your local ranking, and that replying to reviews shows customers you value their feedback. Ask every satisfied customer, make it easy with a direct link and reply to every review, including the critical ones.
+Google notes that more reviews and positive ratings can help your local ranking, and that replying to reviews shows customers you value their feedback. Ask every satisfied customer, make it easy with a direct link and reply to every review, including the critical ones. Our guide on [how to get more Google reviews](/how-to-get-more-google-reviews/) has scripts and templates you can copy.
 
 ### Step 9: Make your website match your profile
 

@@ -112,7 +112,7 @@ Customers who need something nearby often start on Google, so show them what you
 
 Two practical notes from Google's documentation. First, [pickup information](https://support.google.com/merchants/answer/16970567) is driven by your product and local inventory data, so your stock levels must be accurate. Second, Google says the pickup time in your data must always match what your website says, so keep the two in sync.
 
-Also keep your Business Profile current. Google lets retail businesses in eligible regions showcase in-store products on their profile, and it says [complete, accurate information makes a business more likely to appear in local results](https://support.google.com/business/answer/7091). Our [Google Business Profile optimization guide](/google-business-profile-optimization/) walks through each setting.
+Also keep your Business Profile current. Google lets retail businesses in eligible regions showcase in-store products on their profile, and it says [complete, accurate information makes a business more likely to appear in local results](https://support.google.com/business/answer/7091). Our [Google Business Profile optimization guide](/google-business-profile-optimization/) walks through each setting, and our guide to [local pack ranking](/local-pack-ranking/) explains how Google decides who appears in the map pack.
 
 On your own site, add a short "Pick up in store" note to product pages and your store page so customers know the option exists.
 

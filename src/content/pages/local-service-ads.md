@@ -112,7 +112,7 @@ They are a weaker fit if you cannot keep up with calls, your margins are thin or
 - **Answer fast.** Pick up, or call back quickly.
 - **Turn on message and booking leads.** Google says more ways to contact you can raise the likelihood of getting a lead, especially at night and on weekends.
 - **Add real photos.** Higher-quality profiles with images may rank higher and pay lower costs per lead, according to Google.
-- **Keep reviews coming.** Rating and review count are part of profile quality. Ask every happy customer.
+- **Keep reviews coming.** Rating and review count are part of profile quality. Ask every happy customer, using [these review request scripts](/how-to-get-more-google-reviews/).
 - **Keep your hours, service area and job types accurate.**
 - **Report poor leads.** Use the feedback survey so Google can send you fewer leads you do not want.
 - **Check results weekly.** Look at leads, booked jobs and cost per job, not just lead counts.

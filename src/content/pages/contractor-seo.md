@@ -63,7 +63,7 @@ If you serve several towns, a page for each can help, but only if it is genuinel
 
 ### 4. Earn reviews and reply to them
 
-Ask every happy customer for a review while the job is fresh. Google notes that more reviews and positive ratings can help your local ranking, and that [replying to reviews shows you value feedback](https://support.google.com/business/answer/7091). Reply to the bad ones calmly, too.
+Ask every happy customer for a review while the job is fresh. Google notes that more reviews and positive ratings can help your local ranking, and that [replying to reviews shows you value feedback](https://support.google.com/business/answer/7091). Reply to the bad ones calmly, too. Our guide on [how to get more Google reviews](/how-to-get-more-google-reviews/) has request scripts and timing that stay within Google's rules.
 
 ### 5. Keep your business details consistent
 
@@ -71,7 +71,7 @@ Your name, address and phone number should match across your website, Business P
 
 ### 6. Make your site fast and easy to use on a phone
 
-Most homeowners will look at your site on a phone, often in a hurry. Put a tap-to-call button where people can reach it, keep forms short and make sure pages load quickly. You can also add [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) so search engines can read your details more easily.
+Most homeowners will look at your site on a phone, often in a hurry. Put a tap-to-call button where people can reach it, keep forms short and make sure pages load quickly. You can also add [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) so search engines can read your details more easily. Our guide to [contractor website design](/contractor-website-design/) covers what a site needs to turn visits into calls.
 
 ### 7. Publish content that answers real questions
 
