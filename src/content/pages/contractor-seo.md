@@ -41,7 +41,7 @@ When someone needs a contractor, they usually see three kinds of results, and ea
 
 Strong contractor SEO covers the first two so you are not depending on ads alone.
 
-<figure><img src="/assets/images/blog/contractor-seo-local-map-results-google-maps-phone.webp" alt="A hand holding a smartphone that shows a Google Maps view of a city with many location pins and a Latest in the area panel" width="1200" height="800" loading="lazy"><figcaption>Local map results and regular results are two separate chances to be seen. Photo: Nathan J Hilton / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/contractor-seo-local-map-results-google-maps-phone.webp" alt="A hand holding a smartphone that shows a Google Maps view of a city with many location pins and a Latest in the area panel" width="1200" height="800" loading="lazy"></figure>
 
 <div class="cta-inline cta-mid"><p class="cta-line">Want a straight answer on where your contracting business stands in search today? Book a call and bring your website address.</p><p class="cta-actions"><a class="btn btn-primary" href="/strategy-session/">Book a Strategy Session</a></p></div>
 
@@ -93,7 +93,7 @@ General contractors offer many services, so they tend to need more pages. Break 
 
 Specialty trades such as roofing, concrete, hauling or radon mitigation work the other way around. The services are narrower, and many customers search in the middle of a problem. That makes speed and clarity important: say what you do, where you do it and how to reach you right now. Seasonal demand also matters, so plan your content around when homeowners actually need you.
 
-<figure><img src="/assets/images/blog/contractor-seo-service-page-laptop-hard-hat-blueprint.webp" alt="A laptop on a concrete floor showing an architectural drawing of a house, next to a white hard hat and a rolled-up blueprint against a white wall" width="1200" height="800" loading="lazy"><figcaption>A focused service page shows search engines and homeowners exactly what you do. Photo: Thirdman / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/contractor-seo-service-page-laptop-hard-hat-blueprint.webp" alt="A laptop on a concrete floor showing an architectural drawing of a house, next to a white hard hat and a rolled-up blueprint against a white wall" width="1200" height="800" loading="lazy"></figure>
 
 ## Contractor SEO services: what to look for and what to avoid
 

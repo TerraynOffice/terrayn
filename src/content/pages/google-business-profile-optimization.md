@@ -53,7 +53,7 @@ Your name should match how your business appears on your truck, invoices and web
 
 Categories tell Google what kind of business you are, and Google says the categories you choose [affect your local ranking](https://support.google.com/business/answer/7249669). Choose one primary category that is as specific as possible. For example, a plumber should pick "Plumber" rather than a general category. You can add up to nine more, but Google asks you to choose the fewest categories that describe your core business and not to use them as keywords. Add a secondary category only if it matches a service you genuinely offer.
 
-<figure><img src="/assets/images/blog/google-business-profile-optimization-service-area.webp" alt="An aerial drone view of a suburban neighborhood with rows of houses, gardens and a road running through the middle" width="1200" height="800" loading="lazy"><figcaption>Service areas are chosen by city or postal code, not by drawing a radius. Photo: Altaf Shah / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/google-business-profile-optimization-service-area.webp" alt="An aerial drone view of a suburban neighborhood with rows of houses, gardens and a road running through the middle" width="1200" height="800" loading="lazy"></figure>
 
 ### Step 4: Set your service area correctly
 
@@ -75,7 +75,7 @@ Keep your hours accurate, including special hours for holidays, and list the ser
 
 Upload photos of your crew, your trucks, your tools and finished jobs. Real images help customers see what you do and who they would be letting into their home.
 
-<figure><img src="/assets/images/blog/google-business-profile-optimization-project-photos.webp" alt="A construction worker, seen from the legs down, uses a power screed to level freshly poured wet concrete inside wooden forms" width="1200" height="800" loading="lazy"><figcaption>Real photos of your crew and your work build trust faster than generic photos. Photo: Sài Gòn SMC / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/google-business-profile-optimization-project-photos.webp" alt="A construction worker, seen from the legs down, uses a power screed to level freshly poured wet concrete inside wooden forms" width="1200" height="800" loading="lazy"></figure>
 
 ### Step 8: Earn reviews and reply to them
 

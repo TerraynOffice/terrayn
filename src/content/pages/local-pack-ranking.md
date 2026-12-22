@@ -55,7 +55,7 @@ Distance is how far each business is from the person searching. If the searcher 
 
 Prominence means how well known a business is. Google says prominent places are more likely to show up in search results, and that this factor is also based on information such as how many websites link to your business and how many reviews you have. Google adds that more reviews and positive ratings can help your local ranking.
 
-<figure><img src="/assets/images/blog/local-pack-ranking-google-maps-smartphone-car.webp" alt="A smartphone mounted in a car showing a Google Maps view with the prompt Explore nearby" width="1200" height="800" loading="lazy"><figcaption>Most local searches happen on a phone, often while people are out and ready to call. Photo: AS Photography / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/local-pack-ranking-google-maps-smartphone-car.webp" alt="A smartphone mounted in a car showing a Google Maps view with the prompt Explore nearby" width="1200" height="800" loading="lazy"></figure>
 
 ## Why competitors show in the map pack and you don't
 
@@ -137,7 +137,7 @@ Your website should clearly describe your services and service area, load well o
 
 Look for legitimate local links and mentions, such as local business associations, suppliers, sponsorships and community involvement.
 
-<figure><img src="/assets/images/blog/local-pack-ranking-k9-nanni-wall-mural.webp" alt="A large white K9 Nanni bone logo painted on a bright red brick wall, with tree shadows and blue sky above" width="1200" height="800" loading="lazy"><figcaption>A clear, recognizable local business is easier for customers to find and remember. Photo: K9 Nanni</figcaption></figure>
+<figure><img src="/assets/images/blog/local-pack-ranking-k9-nanni-wall-mural.webp" alt="A large white K9 Nanni bone logo painted on a bright red brick wall, with tree shadows and blue sky above" width="1200" height="800" loading="lazy"><figcaption>A clear, recognizable local business is easier for customers to find and remember.</figcaption></figure>
 
 ## What not to do
 

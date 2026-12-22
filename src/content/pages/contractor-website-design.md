@@ -62,7 +62,7 @@ Large photos and heavy plugins can slow a site down. Compress images, keep the d
 
 Every page should lead to a call or a form. Avoid sending visitors in several directions at once with too many competing buttons.
 
-<figure><img src="/assets/images/blog/contractor-website-design-laptop-business-website.webp" alt="An open laptop on a wooden desk displaying a business website, with a notebook, a coffee cup and a glass jar beside it" width="1200" height="800" loading="lazy"><figcaption>A clear homepage tells visitors what you do, where you work and how to reach you. Photo: Thirdman / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/contractor-website-design-laptop-business-website.webp" alt="An open laptop on a wooden desk displaying a business website, with a notebook, a coffee cup and a glass jar beside it" width="1200" height="800" loading="lazy"></figure>
 
 ## The pages a website for contractors should have
 
@@ -94,7 +94,7 @@ Collect your best reviews in one place, and show a few on the homepage and servi
 
 Make the form short: name, phone, email, type of project and a message. Let people attach photos if that helps you quote. Tell them when to expect a reply.
 
-<figure><img src="/assets/images/blog/contractor-website-design-contractor-clipboard-doorway.webp" alt="A worker in a yellow hard hat and high-visibility vest standing in a residential doorway, holding a clipboard with paperwork" width="1200" height="800" loading="lazy"><figcaption>Estimate requests and quote forms should be short and easy to finish on a phone. Photo: RDNE Stock project / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/contractor-website-design-contractor-clipboard-doorway.webp" alt="A worker in a yellow hard hat and high-visibility vest standing in a residential doorway, holding a clipboard with paperwork" width="1200" height="800" loading="lazy"></figure>
 
 ## Trust signals that help visitors pick up the phone
 

@@ -48,7 +48,7 @@ Curbside pickup is a close cousin. The order is the same, but your staff bring i
 
 BOPIS is not free, though. It costs staff time and requires accurate inventory. The next section covers what to sort out first.
 
-<figure><img src="/assets/images/blog/bopis-local-retail-boutique-interior.webp" alt="Inside a small clothing boutique, with racks of clothes and accessories, shelves of home goods and a red New Arrivals sign" width="1200" height="800" loading="lazy"><figcaption>A tidy, well-stocked shop is what pickup customers walk into. Photo: Rachel Claire / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/bopis-local-retail-boutique-interior.webp" alt="Inside a small clothing boutique, with racks of clothes and accessories, shelves of home goods and a red New Arrivals sign" width="1200" height="800" loading="lazy"></figure>
 
 ## What to have in place before you launch BOPIS
 
@@ -104,7 +104,7 @@ Place a handful of test orders yourself, or ask staff and friendly customers to 
 
 Many shops start with counter pickup and add curbside later, if customers ask for it and you have a place for them to park. If you add it, keep it simple: mark one or two spaces, post a sign with a phone number to call on arrival, and assign someone to bring orders out. Make sure the staff member on curbside duty is not also the only person covering the register.
 
-<figure><img src="/assets/images/blog/bopis-curbside-pickup-customer-in-car.webp" alt="A smiling customer sitting in a car gives a thumbs-up while holding a kraft paper shopping bag out of the open driver-side window" width="1200" height="800" loading="lazy"><figcaption>Curbside pickup can start as a simple handoff at the curb. Photo: Kampus Production / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/bopis-curbside-pickup-customer-in-car.webp" alt="A smiling customer sitting in a car gives a thumbs-up while holding a kraft paper shopping bag out of the open driver-side window" width="1200" height="800" loading="lazy"></figure>
 
 ## Get your pickup option found on Google
 

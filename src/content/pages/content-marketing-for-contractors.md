@@ -37,7 +37,7 @@ It is not daily social media posting, viral videos or hiring a writer to produce
 
 Homeowners usually do some homework before they call. If your site answers their questions clearly, you are more likely to be the company they call. That same content can also help your pages show up when people search for those questions.
 
-<figure><img src="/assets/images/blog/content-marketing-for-contractors-homeowner-questions.webp" alt="A man holding floor plans points toward the ceiling of an unfinished room while a woman beside him looks on, with tools and a stepladder nearby" width="1200" height="800" loading="lazy"><figcaption>Homeowners ask questions before they hire, and your answers can live on your website. Photo: Tima Miroshnichenko / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/content-marketing-for-contractors-homeowner-questions.webp" alt="A man holding floor plans points toward the ceiling of an unfinished room while a woman beside him looks on, with tools and a stepladder nearby" width="1200" height="800" loading="lazy"></figure>
 
 <div class="cta-inline cta-mid"><p class="cta-line">Short on time and not sure where to start? Book a call and we will map out a simple publishing plan for your trade.</p><p class="cta-actions"><a class="btn btn-primary" href="/strategy-session/">Book a Strategy Session</a></p></div>
 
@@ -91,7 +91,7 @@ Roofers can explain how to spot storm damage and what an inspection involves. Co
 
 ## A 30-minute-a-week routine when you have no marketing team
 
-<figure><img src="/assets/images/blog/content-marketing-for-contractors-weekly-routine-checklist.webp" alt="A hand holding a pen checks off items on a handwritten checklist in an open notebook" width="1200" height="800" loading="lazy"><figcaption>Capture one customer question a week and you will never run out of topics. Photo: Jakub Zerdzicki / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/content-marketing-for-contractors-weekly-routine-checklist.webp" alt="A hand holding a pen checks off items on a handwritten checklist in an open notebook" width="1200" height="800" loading="lazy"></figure>
 
 1. **Capture one question (5 minutes).** Write down the best question a customer asked this week.
 2. **Draft the answer (15 minutes).** Write it the way you would explain it on the job. Short sentences and plain words work well. If writing is not your thing, record yourself answering and clean up the transcript.

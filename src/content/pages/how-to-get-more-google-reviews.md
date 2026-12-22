@@ -60,7 +60,7 @@ A Google review QR code lets a customer point their phone camera at a printed co
 
 Always test the code with a couple of different phones before you print a batch.
 
-<figure><img src="/assets/images/blog/how-to-get-more-google-reviews-hero.webp" alt="A person holding a smartphone over a cardboard package on a wooden table, photographing the QR code label on the box" width="1600" height="900" loading="lazy"><figcaption>A QR code or short link turns "sure, I'll leave a review" into an actual review. Photo: Kampus Production / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/how-to-get-more-google-reviews-hero.webp" alt="A person holding a smartphone over a cardboard package on a wooden table, photographing the QR code label on the box" width="1600" height="900" loading="lazy"></figure>
 
 ## When to ask: timing your review request
 
@@ -110,7 +110,7 @@ Use these review request templates as a starting point and adjust the wording so
 
 "Enjoyed working with us? Scan the code to leave a Google review. Thank you for your support."
 
-<figure><img src="/assets/images/blog/how-to-get-more-google-reviews-text-message-review-request.webp" alt="Two hands with red nail polish holding a smartphone that shows a messaging app conversation on the screen" width="1200" height="800" loading="lazy"><figcaption>A short follow-up text with your review link makes it easy to say yes. Photo: Darina Belonogova / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/how-to-get-more-google-reviews-text-message-review-request.webp" alt="Two hands with red nail polish holding a smartphone that shows a messaging app conversation on the screen" width="1200" height="800" loading="lazy"></figure>
 
 <div class="cta-inline cta-mid"><p class="cta-line">Not sure which of these scripts fits your business? Book a strategy session and we will help you pick one and set it up so your team actually uses it.</p><p class="cta-actions"><a class="btn btn-primary" href="/strategy-session/">Book a Strategy Session</a></p></div>
 

@@ -65,7 +65,7 @@ With Google local services ads, you set a weekly budget and a bidding mode, and 
 - If you reach your monthly max, your ad stops showing for the rest of the month unless you adjust your budget.
 - A missed call during your business hours can count as a valid lead if the customer stays on the line for more than 20 seconds.
 
-<figure><img src="/assets/images/blog/local-service-ads-incoming-call.webp" alt="A mechanic in blue coveralls standing in an auto repair workshop, looking down at a smartphone in his hand" width="1200" height="800" loading="lazy"><figcaption>In local service ads, how fast you answer matters as much as what you bid. Photo: Artem Podrez / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/local-service-ads-incoming-call.webp" alt="A mechanic in blue coveralls standing in an auto repair workshop, looking down at a smartphone in his hand" width="1200" height="800" loading="lazy"></figure>
 
 That last point matters: unanswered calls can still cost you money, and they can also hurt your responsiveness, which Google uses in ranking.
 
@@ -92,7 +92,7 @@ Rather than hunting for a universal number, work out your own cost per job:
 
 **Hypothetical example, for illustration only:** if a lead cost $50 and you booked one in four, each job would cost $200 in lead fees. That only makes sense if a typical job earns you well above $200 in profit. Plug in your own numbers.
 
-<figure><img src="/assets/images/blog/local-service-ads-budget-planning.webp" alt="Hands writing on a sheet of paper with a pen beside a calculator, notebook and keyboard on a dark desk" width="1200" height="800" loading="lazy"><figcaption>Do the math on cost per lead and cost per job before you set a budget. Photo: kaboompics / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/local-service-ads-budget-planning.webp" alt="Hands writing on a sheet of paper with a pen beside a calculator, notebook and keyboard on a dark desk" width="1200" height="800" loading="lazy"></figure>
 
 <div class="cta-inline cta-mid"><p class="cta-line">Want help running local service ads without the guesswork? Our Paid Advertising team sets up, watches and improves LSA campaigns for local businesses.</p><p class="cta-actions"><a class="btn btn-primary" href="/strategy-session/">Book an LSA Review</a> <a class="btn btn-secondary" href="/services/paid-advertising/">Explore Paid Advertising</a></p></div>
 

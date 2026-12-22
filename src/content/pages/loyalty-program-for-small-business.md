@@ -76,7 +76,7 @@ A text message loyalty program signs customers up by phone number, tracks their 
 - **Pros:** no card to lose, easy to send reminders, and messages reach customers directly.
 - **Cons:** customers must opt in to marketing texts, and you need to message at a sensible pace.
 
-<figure><img src="/assets/images/blog/loyalty-program-for-small-business-shop-counter-regular-customer.webp" alt="A shop assistant behind a wooden counter packing a customer's items into a patterned bag, with a tablet on the counter" width="1200" height="800" loading="lazy"><figcaption>The counter is where most loyalty sign-ups happen, so make joining quick. Photo: Tom Tillhub / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/loyalty-program-for-small-business-shop-counter-regular-customer.webp" alt="A shop assistant behind a wooden counter packing a customer's items into a patterned bag, with a tablet on the counter" width="1200" height="800" loading="lazy"></figure>
 
 ## How to choose the right model
 
@@ -123,7 +123,7 @@ Mention the program on receipts, signs, your website, social media and email. Te
 
 Check how many customers join, how many earn rewards and whether members come back more often. Adjust the reward or the messaging if sign-ups or redemptions are low.
 
-<figure><img src="/assets/images/blog/loyalty-program-for-small-business-barista-serving-customer.webp" alt="A barista in an apron smiling while serving a customer at a coffee shop counter, with another staff member working in the background" width="1200" height="800" loading="lazy"><figcaption>Friendly, familiar service is part of what brings regulars back. Photo: Vitaly Gariev / Pexels</figcaption></figure>
+<figure><img src="/assets/images/blog/loyalty-program-for-small-business-barista-serving-customer.webp" alt="A barista in an apron smiling while serving a customer at a coffee shop counter, with another staff member working in the background" width="1200" height="800" loading="lazy"></figure>
 
 <div class="cta-inline cta-mid"><p class="cta-line">Need help choosing a model or setting up the platform? Our SMS & Loyalty Programs service covers program design, enrollment, messaging and reporting.</p><p class="cta-actions"><a class="btn btn-primary" href="/strategy-session/">Book a Strategy Session</a> <a class="btn btn-secondary" href="/services/sms-loyalty-programs/">See SMS & Loyalty Programs</a></p></div>
 
